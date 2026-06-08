@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "run": {
+    "schema_version": "1.0",
+    "run_id": "20260603T105032Z-eb83767f",
+    "started_at": "2026-06-03T10:50:32.891888+00:00",
+    "ended_at": "2026-06-03T10:50:48.880370+00:00",
+    "script": {
+      "path": "/nfs100/xiaoyixiao/benchmarks/qwen35_openai_benchmark.py",
+      "argv": [
+        "benchmarks/qwen35_openai_benchmark.py",
+        "--batch-sizes",
+        "1",
+        "--prompt-lens",
+        "32",
+        "--gen-lens",
+        "8",
+        "--repeat-batches",
+        "1",
+        "--timeout-s",
+        "120",
+        "--output-dir",
+        "benchmark_results/structured_smoke"
+      ],
+      "git_commit": null
+    },
+    "model": {
+      "name": "Qwen/Qwen3.5-4B",
+      "path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "disable_thinking": true
+    },
+    "engines": [
+      {
+        "name": "sglang",
+        "base_url": "http://127.0.0.1:30000/v1",
+        "gpu_id": 1
+      },
+      {
+        "name": "vllm",
+        "base_url": "http://127.0.0.1:8000/v1",
+        "gpu_id": 7
+      }
+    ],
+    "workload": {
+      "batch_sizes": [
+        1
+      ],
+      "prompt_lens": [
+        32
+      ],
+      "gen_lens": [
+        8
+      ],
+      "repeat_batches": 1,
+      "timeout_s": 120.0,
+      "mem_interval_s": 0.2,
+      "stream": true,
+      "temperature": 0
+    },
+    "tokenizer": {
+      "model_path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "loaded": true
+    },
+    "environment": {
+      "hostname": "n30195-14",
+      "platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+      "python": "3.12.13",
+      "cuda_visible_devices": null,
+      "no_proxy": "127.0.0.1,localhost"
+    },
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 4,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 5,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 6,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      },
+      {
+        "index": 7,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "memory_total_mib": 40960,
+        "driver_version": "535.183.06"
+      }
+    ]
+  },
+  "case_results": [
+    {
+      "schema_version": "1.0",
+      "run_id": "20260603T105032Z-eb83767f",
+      "case_id": "20260603T105032Z-eb83767f-case-0001",
+      "engine": "sglang",
+      "base_url": "http://127.0.0.1:30000/v1",
+      "gpu_id": 1,
+      "batch_size": 1,
+      "prompt_len": 32,
+      "max_tokens": 8,
+      "total_requests": 1,
+      "ok_requests": 1,
+      "failed_requests": 0,
+      "wall_time_s": 0.4492238536477089,
+      "req_per_s": 2.2260616658709798,
+      "output_tok_per_s": 17.808493326967838,
+      "total_tok_per_s": 89.04246663483919,
+      "ttft_avg_ms": 272.4783420562744,
+      "ttft_p50_ms": 272.4783420562744,
+      "ttft_p90_ms": 272.4783420562744,
+      "ttft_p99_ms": 272.4783420562744,
+      "tpot_avg_ms": 24.704659623759134,
+      "tpot_p50_ms": 24.704659623759134,
+      "tpot_p90_ms": 24.704659623759134,
+      "tpot_p99_ms": 24.704659623759134,
+      "e2e_avg_ms": 445.41095942258835,
+      "e2e_p50_ms": 445.41095942258835,
+      "e2e_p90_ms": 445.41095942258835,
+      "e2e_p99_ms": 445.41095942258835,
+      "prompt_tokens_total": 32,
+      "output_tokens_total": 8,
+      "gpu_mem_start_mib": 29589,
+      "gpu_mem_peak_mib": 29589,
+      "gpu_mem_end_mib": 29589,
+      "gpu_mem_peak_delta_mib": 0,
+      "errors": ""
+    },
+    {
+      "schema_version": "1.0",
+      "run_id": "20260603T105032Z-eb83767f",
+      "case_id": "20260603T105032Z-eb83767f-case-0002",
+      "engine": "vllm",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "gpu_id": 7,
+      "batch_size": 1,
+      "prompt_len": 32,
+      "max_tokens": 8,
+      "total_requests": 1,
+      "ok_requests": 1,
+      "failed_requests": 0,
+      "wall_time_s": 0.14057569950819016,
+      "req_per_s": 7.113605007825257,
+      "output_tok_per_s": 56.90884006260205,
+      "total_tok_per_s": 284.54420031301026,
+      "ttft_avg_ms": 80.11388033628464,
+      "ttft_p50_ms": 80.11388033628464,
+      "ttft_p90_ms": 80.11388033628464,
+      "ttft_p99_ms": 80.11388033628464,
+      "tpot_avg_ms": 8.124661232743945,
+      "tpot_p50_ms": 8.124661232743945,
+      "tpot_p90_ms": 8.124661232743945,
+      "tpot_p99_ms": 8.124661232743945,
+      "e2e_avg_ms": 136.98650896549225,
+      "e2e_p50_ms": 136.98650896549225,
+      "e2e_p90_ms": 136.98650896549225,
+      "e2e_p99_ms": 136.98650896549225,
+      "prompt_tokens_total": 32,
+      "output_tokens_total": 8,
+      "gpu_mem_start_mib": 32034,
+      "gpu_mem_peak_mib": 32034,
+      "gpu_mem_end_mib": 32034,
+      "gpu_mem_peak_delta_mib": 0,
+      "errors": ""
+    }
+  ],
+  "requests_jsonl": "qwen35_benchmark_20260603_105048.requests.jsonl"
+}

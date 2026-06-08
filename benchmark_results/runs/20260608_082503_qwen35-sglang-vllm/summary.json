@@ -1,0 +1,5882 @@
+[
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 10.08363789319992,
+    "req_per_s": 0.4958527917163545,
+    "output_tok_per_s": 14.875583751490636,
+    "total_tok_per_s": 78.344741091184,
+    "ttft_avg_ms": 945.3469559550285,
+    "ttft_p50_ms": 49.59338903427124,
+    "ttft_p90_ms": 3666.6311249136925,
+    "ttft_p99_ms": 3666.6311249136925,
+    "tpot_avg_ms": 36.831344047497055,
+    "tpot_p50_ms": 24.57219542100512,
+    "tpot_p90_ms": 85.79702418425987,
+    "tpot_p99_ms": 85.79702418425987,
+    "e2e_avg_ms": 2013.4559333324432,
+    "e2e_p50_ms": 765.125960111618,
+    "e2e_p90_ms": 6154.744826257229,
+    "e2e_p99_ms": 6154.744826257229,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "1": 39491
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39491
+    },
+    "gpu_mem_end_mib": {
+      "1": 39491
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.818071484565735,
+    "req_per_s": 1.3095616517951856,
+    "output_tok_per_s": 39.28684955385557,
+    "total_tok_per_s": 206.91074098363933,
+    "ttft_avg_ms": 49.35109466314316,
+    "ttft_p50_ms": 49.120329320430756,
+    "ttft_p90_ms": 50.36894977092743,
+    "ttft_p99_ms": 50.36894977092743,
+    "tpot_avg_ms": 24.521198252151752,
+    "tpot_p50_ms": 24.491408775592674,
+    "tpot_p90_ms": 24.694087690320508,
+    "tpot_p99_ms": 24.694087690320508,
+    "e2e_avg_ms": 760.465843975544,
+    "e2e_p50_ms": 759.3606114387512,
+    "e2e_p90_ms": 766.4974927902222,
+    "e2e_p99_ms": 766.4974927902222,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.81793225556612,
+    "req_per_s": 1.3096094077391123,
+    "output_tok_per_s": 39.28828223217337,
+    "total_tok_per_s": 206.91828642277974,
+    "ttft_avg_ms": 49.25016611814499,
+    "ttft_p50_ms": 48.795439302921295,
+    "ttft_p90_ms": 51.29699409008026,
+    "ttft_p99_ms": 51.29699409008026,
+    "tpot_avg_ms": 24.52432646833617,
+    "tpot_p50_ms": 24.514836997821416,
+    "tpot_p90_ms": 24.554861002954944,
+    "tpot_p99_ms": 24.554861002954944,
+    "e2e_avg_ms": 760.455633699894,
+    "e2e_p50_ms": 759.5211043953896,
+    "e2e_p90_ms": 763.3879631757736,
+    "e2e_p99_ms": 763.3879631757736,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.304730087518692,
+    "req_per_s": 1.161513009723235,
+    "output_tok_per_s": 39.49144233058998,
+    "total_tok_per_s": 634.1861033088862,
+    "ttft_avg_ms": 54.60011661052704,
+    "ttft_p50_ms": 53.686127066612244,
+    "ttft_p90_ms": 58.232761919498444,
+    "ttft_p99_ms": 58.232761919498444,
+    "tpot_avg_ms": 24.33773103085431,
+    "tpot_p50_ms": 24.327452887188304,
+    "tpot_p90_ms": 24.39785161704728,
+    "tpot_p99_ms": 24.39785161704728,
+    "e2e_avg_ms": 857.7452406287193,
+    "e2e_p50_ms": 856.2110066413879,
+    "e2e_p90_ms": 863.3618652820587,
+    "e2e_p99_ms": 863.3618652820587,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.326806575059891,
+    "req_per_s": 1.1555866695822405,
+    "output_tok_per_s": 39.28994676579618,
+    "total_tok_per_s": 630.9503215919034,
+    "ttft_avg_ms": 54.394109547138214,
+    "ttft_p50_ms": 54.24156039953232,
+    "ttft_p90_ms": 55.74048310518265,
+    "ttft_p99_ms": 55.74048310518265,
+    "tpot_avg_ms": 24.486362663182348,
+    "tpot_p50_ms": 24.498517088817827,
+    "tpot_p90_ms": 24.525057637330256,
+    "tpot_p99_ms": 24.525057637330256,
+    "e2e_avg_ms": 862.4440774321556,
+    "e2e_p50_ms": 862.8627583384514,
+    "e2e_p90_ms": 864.191547036171,
+    "e2e_p99_ms": 864.191547036171,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.33350296318531,
+    "req_per_s": 1.1538009879021256,
+    "output_tok_per_s": 39.22923358867227,
+    "total_tok_per_s": 629.9753393945606,
+    "ttft_avg_ms": 54.43731248378754,
+    "ttft_p50_ms": 54.270945489406586,
+    "ttft_p90_ms": 55.62300980091095,
+    "ttft_p99_ms": 55.62300980091095,
+    "tpot_avg_ms": 24.51883414478013,
+    "tpot_p50_ms": 24.50878376310522,
+    "tpot_p90_ms": 24.567951307152256,
+    "tpot_p99_ms": 24.567951307152256,
+    "e2e_avg_ms": 863.5588392615318,
+    "e2e_p50_ms": 863.5823801159859,
+    "e2e_p90_ms": 865.0133386254311,
+    "e2e_p99_ms": 865.0133386254311,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.707917809486389,
+    "req_per_s": 1.0620406307699488,
+    "output_tok_per_s": 36.109381446178254,
+    "total_tok_per_s": 2211.168593263033,
+    "ttft_avg_ms": 128.41120660305023,
+    "ttft_p50_ms": 127.50206887722015,
+    "ttft_p90_ms": 132.3421075940132,
+    "ttft_p99_ms": 132.3421075940132,
+    "tpot_avg_ms": 24.544042755257,
+    "tpot_p50_ms": 24.512317596059855,
+    "tpot_p90_ms": 24.62814319314379,
+    "tpot_p99_ms": 24.62814319314379,
+    "e2e_avg_ms": 938.3646175265312,
+    "e2e_p50_ms": 939.154677093029,
+    "e2e_p90_ms": 941.2485882639885,
+    "e2e_p99_ms": 941.2485882639885,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.7100745216012,
+    "req_per_s": 1.0615543293570309,
+    "output_tok_per_s": 36.09284719813905,
+    "total_tok_per_s": 2210.1561137213384,
+    "ttft_avg_ms": 127.84059196710587,
+    "ttft_p50_ms": 127.75630503892899,
+    "ttft_p90_ms": 129.31982427835464,
+    "ttft_p99_ms": 129.31982427835464,
+    "tpot_avg_ms": 24.572738192298196,
+    "tpot_p50_ms": 24.544711817394603,
+    "tpot_p90_ms": 24.687606051112667,
+    "tpot_p99_ms": 24.687606051112667,
+    "e2e_avg_ms": 938.7409523129463,
+    "e2e_p50_ms": 937.8049820661545,
+    "e2e_p90_ms": 944.0108239650726,
+    "e2e_p99_ms": 944.0108239650726,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.719393230974674,
+    "req_per_s": 1.0594582301774784,
+    "output_tok_per_s": 36.02157982603427,
+    "total_tok_per_s": 2205.79203522951,
+    "ttft_avg_ms": 127.3556262254715,
+    "ttft_p50_ms": 127.36863642930984,
+    "ttft_p90_ms": 127.58708745241165,
+    "ttft_p99_ms": 127.58708745241165,
+    "tpot_avg_ms": 24.646623703566465,
+    "tpot_p50_ms": 24.41630286700798,
+    "tpot_p90_ms": 25.542565818988916,
+    "tpot_p99_ms": 25.542565818988916,
+    "e2e_avg_ms": 940.6942084431648,
+    "e2e_p50_ms": 933.2511648535728,
+    "e2e_p90_ms": 970.4917594790459,
+    "e2e_p99_ms": 970.4917594790459,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.537188060581684,
+    "req_per_s": 1.102004134110981,
+    "output_tok_per_s": 34.162128157440414,
+    "total_tok_per_s": 9061.779994794597,
+    "ttft_avg_ms": 169.22579407691956,
+    "ttft_p50_ms": 93.32630783319473,
+    "ttft_p90_ms": 473.6566171050072,
+    "ttft_p99_ms": 473.6566171050072,
+    "tpot_avg_ms": 24.49279015262922,
+    "tpot_p50_ms": 24.500673512617748,
+    "tpot_p90_ms": 24.561433245738346,
+    "tpot_p99_ms": 24.561433245738346,
+    "e2e_avg_ms": 904.009498655796,
+    "e2e_p50_ms": 828.328974545002,
+    "e2e_p90_ms": 1208.6768224835396,
+    "e2e_p99_ms": 1208.6768224835396,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.242631554603577,
+    "req_per_s": 1.1785138387929588,
+    "output_tok_per_s": 36.53392900258172,
+    "total_tok_per_s": 9690.9192963945,
+    "ttft_avg_ms": 99.98786002397537,
+    "ttft_p50_ms": 95.63173353672028,
+    "ttft_p90_ms": 113.05920779705048,
+    "ttft_p99_ms": 113.05920779705048,
+    "tpot_avg_ms": 24.837824751933415,
+    "tpot_p50_ms": 24.547234922647476,
+    "tpot_p90_ms": 25.98220780491829,
+    "tpot_p99_ms": 25.98220780491829,
+    "e2e_avg_ms": 845.1226025819778,
+    "e2e_p50_ms": 832.0487812161446,
+    "e2e_p90_ms": 892.5254419445992,
+    "e2e_p99_ms": 892.5254419445992,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs1__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 4.21657507121563,
+    "req_per_s": 1.1857965091461091,
+    "output_tok_per_s": 36.759691783529384,
+    "total_tok_per_s": 9750.804694708455,
+    "ttft_avg_ms": 95.1266497373581,
+    "ttft_p50_ms": 94.89382803440094,
+    "ttft_p90_ms": 96.59308195114136,
+    "ttft_p99_ms": 96.59308195114136,
+    "tpot_avg_ms": 24.8243955274423,
+    "tpot_p50_ms": 24.82625221212705,
+    "tpot_p90_ms": 24.839438001314797,
+    "tpot_p99_ms": 24.839438001314797,
+    "e2e_avg_ms": 839.858515560627,
+    "e2e_p50_ms": 840.0769680738449,
+    "e2e_p90_ms": 841.1455899477005,
+    "e2e_p99_ms": 841.1455899477005,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.672043785452843,
+    "req_per_s": 2.1403908994039402,
+    "output_tok_per_s": 64.42576607205861,
+    "total_tok_per_s": 338.39580119576294,
+    "ttft_avg_ms": 104.10675704479218,
+    "ttft_p50_ms": 60.982078313827515,
+    "ttft_p90_ms": 239.36281353235245,
+    "ttft_p99_ms": 283.3804339170456,
+    "tpot_avg_ms": 27.843532764363562,
+    "tpot_p50_ms": 27.062750856081642,
+    "tpot_p90_ms": 34.148277136786234,
+    "tpot_p99_ms": 35.52736162111677,
+    "e2e_avg_ms": 914.2754822969437,
+    "e2e_p50_ms": 845.8776995539665,
+    "e2e_p90_ms": 1081.3300386071205,
+    "e2e_p99_ms": 1082.2584703564644,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 301,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.209710754454136,
+    "req_per_s": 2.3754601166883917,
+    "output_tok_per_s": 71.26380350065176,
+    "total_tok_per_s": 375.3226984367659,
+    "ttft_avg_ms": 69.88260075449944,
+    "ttft_p50_ms": 50.84819346666336,
+    "ttft_p90_ms": 89.69239145517349,
+    "ttft_p99_ms": 90.5868411064148,
+    "tpot_avg_ms": 26.48451353969245,
+    "tpot_p50_ms": 25.95697805799287,
+    "tpot_p90_ms": 27.163620138990467,
+    "tpot_p99_ms": 27.31626300976194,
+    "e2e_avg_ms": 837.9334934055805,
+    "e2e_p50_ms": 837.3186215758324,
+    "e2e_p90_ms": 841.9123589992523,
+    "e2e_p99_ms": 842.3417061567307,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 300,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.210240118205547,
+    "req_per_s": 2.3751614442983633,
+    "output_tok_per_s": 71.2548433289509,
+    "total_tok_per_s": 375.2755081991414,
+    "ttft_avg_ms": 69.5563904941082,
+    "ttft_p50_ms": 51.311276853084564,
+    "ttft_p90_ms": 89.34245258569717,
+    "ttft_p99_ms": 90.07886797189713,
+    "tpot_avg_ms": 26.500972694364087,
+    "tpot_p50_ms": 26.382682652309025,
+    "tpot_p90_ms": 27.140700611574896,
+    "tpot_p99_ms": 27.753482604848926,
+    "e2e_avg_ms": 838.0845986306667,
+    "e2e_p50_ms": 835.7487693428993,
+    "e2e_p90_ms": 853.3638343214989,
+    "e2e_p99_ms": 854.2396128177643,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 300,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.760412521660328,
+    "req_per_s": 2.100658284234623,
+    "output_tok_per_s": 71.42238166397719,
+    "total_tok_per_s": 1146.9594231921042,
+    "ttft_avg_ms": 75.47403052449226,
+    "ttft_p50_ms": 57.50215798616409,
+    "ttft_p90_ms": 95.15904635190964,
+    "ttft_p99_ms": 97.55821526050568,
+    "tpot_avg_ms": 26.44275027242574,
+    "tpot_p50_ms": 26.593483307144858,
+    "tpot_p90_ms": 27.462811632589858,
+    "tpot_p99_ms": 27.834943749687888,
+    "e2e_avg_ms": 948.0847895145416,
+    "e2e_p50_ms": 935.4035332798958,
+    "e2e_p90_ms": 975.143164396286,
+    "e2e_p99_ms": 976.0553017258644,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.6964027881622314,
+    "req_per_s": 2.12928925628058,
+    "output_tok_per_s": 72.39583471353971,
+    "total_tok_per_s": 1162.5919339291966,
+    "ttft_avg_ms": 74.46612417697906,
+    "ttft_p50_ms": 55.16384541988373,
+    "ttft_p90_ms": 94.73350644111633,
+    "ttft_p99_ms": 94.88264471292496,
+    "tpot_avg_ms": 26.085484140750133,
+    "tpot_p50_ms": 25.52945844151757,
+    "tpot_p90_ms": 26.7306004058231,
+    "tpot_p99_ms": 26.75436030734669,
+    "e2e_avg_ms": 935.2871008217335,
+    "e2e_p50_ms": 934.3306347727776,
+    "e2e_p90_ms": 937.1333941817284,
+    "e2e_p99_ms": 938.0577355623245,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.699050314724445,
+    "req_per_s": 2.1280895777312834,
+    "output_tok_per_s": 72.35504564286364,
+    "total_tok_per_s": 1161.936909441281,
+    "ttft_avg_ms": 74.6879793703556,
+    "ttft_p50_ms": 55.41716516017914,
+    "ttft_p90_ms": 95.20389139652252,
+    "ttft_p99_ms": 95.67053616046906,
+    "tpot_avg_ms": 26.085817407477986,
+    "tpot_p50_ms": 25.52772652019154,
+    "tpot_p90_ms": 26.7248476545016,
+    "tpot_p99_ms": 26.758950542319905,
+    "e2e_avg_ms": 935.5199538171291,
+    "e2e_p50_ms": 935.3885427117348,
+    "e2e_p90_ms": 937.6136586070061,
+    "e2e_p99_ms": 938.0855113267899,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.403089880943298,
+    "req_per_s": 1.8507928278724377,
+    "output_tok_per_s": 62.926956147662885,
+    "total_tok_per_s": 3853.3506676304155,
+    "ttft_avg_ms": 178.87194752693176,
+    "ttft_p50_ms": 130.23224472999573,
+    "ttft_p90_ms": 230.29261082410812,
+    "ttft_p99_ms": 231.29427433013916,
+    "tpot_avg_ms": 27.202937368190646,
+    "tpot_p50_ms": 25.72268360491955,
+    "tpot_p90_ms": 28.78444686983571,
+    "tpot_p99_ms": 28.78967175881068,
+    "e2e_avg_ms": 1076.5688806772232,
+    "e2e_p50_ms": 1076.483078300953,
+    "e2e_p90_ms": 1077.3998945951462,
+    "e2e_p99_ms": 1078.3057659864426,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.401167653501034,
+    "req_per_s": 1.8514515085488978,
+    "output_tok_per_s": 62.94935129066253,
+    "total_tok_per_s": 3854.722040798805,
+    "ttft_avg_ms": 178.9580687880516,
+    "ttft_p50_ms": 129.47096675634384,
+    "ttft_p90_ms": 229.62602972984314,
+    "ttft_p99_ms": 230.49664497375488,
+    "tpot_avg_ms": 27.185597067529507,
+    "tpot_p50_ms": 25.859256585439045,
+    "tpot_p90_ms": 28.798710216175426,
+    "tpot_p99_ms": 28.95227526173447,
+    "e2e_avg_ms": 1076.0827720165253,
+    "e2e_p50_ms": 1073.5044553875923,
+    "e2e_p90_ms": 1082.4117809534073,
+    "e2e_p99_ms": 1083.2777321338654,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.412369534373283,
+    "req_per_s": 1.8476195936902031,
+    "output_tok_per_s": 62.81906618546691,
+    "total_tok_per_s": 3846.743994063003,
+    "ttft_avg_ms": 179.4298119843006,
+    "ttft_p50_ms": 130.01322746276855,
+    "ttft_p90_ms": 230.2195504307747,
+    "ttft_p99_ms": 231.11531883478165,
+    "tpot_avg_ms": 27.23922056682182,
+    "tpot_p50_ms": 25.89559577631228,
+    "tpot_p90_ms": 28.84484827518463,
+    "tpot_p99_ms": 28.986382439281,
+    "e2e_avg_ms": 1078.3240906894207,
+    "e2e_p50_ms": 1078.4766599535942,
+    "e2e_p90_ms": 1084.3691378831863,
+    "e2e_p99_ms": 1085.10073274374,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.590969875454903,
+    "req_per_s": 2.1781889821285607,
+    "output_tok_per_s": 67.52385844598538,
+    "total_tok_per_s": 17911.248000043157,
+    "ttft_avg_ms": 115.93859866261482,
+    "ttft_p50_ms": 97.74386882781982,
+    "ttft_p90_ms": 138.20762932300568,
+    "ttft_p99_ms": 140.24433493614197,
+    "tpot_avg_ms": 26.593879784146942,
+    "tpot_p50_ms": 26.26414646704992,
+    "tpot_p90_ms": 27.347030490636826,
+    "tpot_p99_ms": 27.70590061942736,
+    "e2e_avg_ms": 913.7549921870232,
+    "e2e_p50_ms": 910.2392792701721,
+    "e2e_p90_ms": 925.5889281630516,
+    "e2e_p99_ms": 926.4723584055901,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.570674397051334,
+    "req_per_s": 2.187860943770414,
+    "output_tok_per_s": 67.82368925688283,
+    "total_tok_per_s": 17990.780540624113,
+    "ttft_avg_ms": 115.14119282364845,
+    "ttft_p50_ms": 96.11500799655914,
+    "ttft_p90_ms": 137.62352615594864,
+    "ttft_p99_ms": 140.25406539440155,
+    "tpot_avg_ms": 26.47730842232704,
+    "tpot_p50_ms": 25.890044371287026,
+    "tpot_p90_ms": 27.202851076920826,
+    "tpot_p99_ms": 27.337728689114254,
+    "e2e_avg_ms": 909.4604454934597,
+    "e2e_p50_ms": 909.7710698843002,
+    "e2e_p90_ms": 911.7318317294121,
+    "e2e_p99_ms": 912.3847782611847,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs2__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 4.574961982667446,
+    "req_per_s": 2.1858105133738115,
+    "output_tok_per_s": 67.76012591458814,
+    "total_tok_per_s": 17973.91985147285,
+    "ttft_avg_ms": 115.07816314697266,
+    "ttft_p50_ms": 97.12238609790802,
+    "ttft_p90_ms": 138.45819979906082,
+    "ttft_p99_ms": 139.51155543327332,
+    "tpot_avg_ms": 26.504995822906494,
+    "tpot_p50_ms": 25.825484097003937,
+    "tpot_p90_ms": 27.249239881833397,
+    "tpot_p99_ms": 27.26161281267802,
+    "e2e_avg_ms": 910.2280378341675,
+    "e2e_p50_ms": 909.4169959425926,
+    "e2e_p90_ms": 914.2760783433914,
+    "e2e_p99_ms": 914.9707704782486,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.248096480965614,
+    "req_per_s": 4.7079910001135135,
+    "output_tok_per_s": 141.2397300034054,
+    "total_tok_per_s": 743.8625780179351,
+    "ttft_avg_ms": 85.21981984376907,
+    "ttft_p50_ms": 94.92412954568863,
+    "ttft_p90_ms": 98.85876625776291,
+    "ttft_p99_ms": 100.60320049524307,
+    "tpot_avg_ms": 26.127833038054664,
+    "tpot_p50_ms": 25.889519473602032,
+    "tpot_p90_ms": 27.21084859864465,
+    "tpot_p99_ms": 27.430602702601202,
+    "e2e_avg_ms": 842.9269779473543,
+    "e2e_p50_ms": 842.4651175737381,
+    "e2e_p90_ms": 848.6077636480331,
+    "e2e_p99_ms": 850.8836105465889,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 600,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.268572643399239,
+    "req_per_s": 4.685406966407671,
+    "output_tok_per_s": 140.56220899223013,
+    "total_tok_per_s": 740.294300692412,
+    "ttft_avg_ms": 85.65434776246548,
+    "ttft_p50_ms": 95.24816274642944,
+    "ttft_p90_ms": 100.0514104962349,
+    "ttft_p99_ms": 101.13203525543213,
+    "tpot_avg_ms": 26.240509170396574,
+    "tpot_p50_ms": 25.904001346949876,
+    "tpot_p90_ms": 27.336516256990105,
+    "tpot_p99_ms": 27.385244338676845,
+    "e2e_avg_ms": 846.6291137039661,
+    "e2e_p50_ms": 846.3751003146172,
+    "e2e_p90_ms": 850.8598059415817,
+    "e2e_p99_ms": 851.8558815121651,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 600,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.265140913426876,
+    "req_per_s": 4.689176842209129,
+    "output_tok_per_s": 140.67530526627388,
+    "total_tok_per_s": 740.8899410690424,
+    "ttft_avg_ms": 84.56249348819256,
+    "ttft_p50_ms": 94.64936703443527,
+    "ttft_p90_ms": 97.30345755815506,
+    "ttft_p99_ms": 97.6698026061058,
+    "tpot_avg_ms": 26.253618287115263,
+    "tpot_p50_ms": 25.918399979328285,
+    "tpot_p90_ms": 27.396436138399714,
+    "tpot_p99_ms": 27.491905052086402,
+    "e2e_avg_ms": 845.9174238145351,
+    "e2e_p50_ms": 845.7415625452995,
+    "e2e_p90_ms": 850.1187339425087,
+    "e2e_p99_ms": 851.3466566801071,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 600,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 5.000033512711525,
+    "req_per_s": 3.999973190010475,
+    "output_tok_per_s": 135.99908846035615,
+    "total_tok_per_s": 2183.9853617457193,
+    "ttft_avg_ms": 121.62298858165741,
+    "ttft_p50_ms": 140.8683955669403,
+    "ttft_p90_ms": 146.02523297071457,
+    "ttft_p99_ms": 147.0259204506874,
+    "tpot_avg_ms": 26.409878276965838,
+    "tpot_p50_ms": 25.787199762734502,
+    "tpot_p90_ms": 28.29810660896879,
+    "tpot_p99_ms": 28.351003699230425,
+    "e2e_avg_ms": 993.14897172153,
+    "e2e_p50_ms": 993.2044595479965,
+    "e2e_p90_ms": 997.72659689188,
+    "e2e_p99_ms": 1000.6366521120071,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 5.00098130851984,
+    "req_per_s": 3.9992151072285207,
+    "output_tok_per_s": 135.9733136457697,
+    "total_tok_per_s": 2183.5714485467724,
+    "ttft_avg_ms": 123.62761832773685,
+    "ttft_p50_ms": 143.9276859164238,
+    "ttft_p90_ms": 147.328682243824,
+    "ttft_p99_ms": 149.53923225402832,
+    "tpot_avg_ms": 26.351654213486295,
+    "tpot_p50_ms": 25.7648073814132,
+    "tpot_p90_ms": 28.209604774460647,
+    "tpot_p99_ms": 28.312439042510405,
+    "e2e_avg_ms": 993.2322073727846,
+    "e2e_p50_ms": 993.9034134149551,
+    "e2e_p90_ms": 997.8604391217232,
+    "e2e_p99_ms": 998.329870402813,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.970906399190426,
+    "req_per_s": 4.023411103306481,
+    "output_tok_per_s": 136.79597751242036,
+    "total_tok_per_s": 2196.7824624053387,
+    "ttft_avg_ms": 119.47750523686409,
+    "ttft_p50_ms": 138.75527679920197,
+    "ttft_p90_ms": 143.05372536182404,
+    "ttft_p99_ms": 144.62269842624664,
+    "tpot_avg_ms": 26.286138763481922,
+    "tpot_p50_ms": 25.68288508689765,
+    "tpot_p90_ms": 28.150012321544416,
+    "tpot_p99_ms": 28.270899346380524,
+    "e2e_avg_ms": 986.9200844317675,
+    "e2e_p50_ms": 987.6061901450157,
+    "e2e_p90_ms": 988.8538271188736,
+    "e2e_p99_ms": 990.6082525849342,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 5.117863282561302,
+    "req_per_s": 3.907880866639864,
+    "output_tok_per_s": 132.86794946575537,
+    "total_tok_per_s": 8136.207964344197,
+    "ttft_avg_ms": 143.64305399358273,
+    "ttft_p50_ms": 118.56617033481598,
+    "ttft_p90_ms": 316.4098188281059,
+    "ttft_p99_ms": 362.3100593686104,
+    "tpot_avg_ms": 26.44904890295231,
+    "tpot_p50_ms": 25.776953633987542,
+    "tpot_p90_ms": 27.202035667318288,
+    "tpot_p99_ms": 32.550357733712055,
+    "e2e_avg_ms": 1016.461667791009,
+    "e2e_p50_ms": 969.3596288561821,
+    "e2e_p90_ms": 1210.7821553945541,
+    "e2e_p99_ms": 1214.0769958496094,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.867896109819412,
+    "req_per_s": 4.108551117115347,
+    "output_tok_per_s": 139.6907379819218,
+    "total_tok_per_s": 8554.003425834153,
+    "ttft_avg_ms": 106.67934790253639,
+    "ttft_p50_ms": 116.80395156145096,
+    "ttft_p90_ms": 124.69721585512161,
+    "ttft_p99_ms": 126.49372965097427,
+    "tpot_avg_ms": 26.045284183187917,
+    "tpot_p50_ms": 25.776303853049424,
+    "tpot_p90_ms": 27.038673559824627,
+    "tpot_p99_ms": 27.14192709236434,
+    "e2e_avg_ms": 966.1737259477377,
+    "e2e_p50_ms": 964.0408977866173,
+    "e2e_p90_ms": 976.3426408171654,
+    "e2e_p99_ms": 977.6052087545395,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.8497613444924355,
+    "req_per_s": 4.123914266979905,
+    "output_tok_per_s": 140.21308507731678,
+    "total_tok_per_s": 8585.989503852163,
+    "ttft_avg_ms": 103.56981828808784,
+    "ttft_p50_ms": 111.62085831165314,
+    "ttft_p90_ms": 122.47701734304428,
+    "ttft_p99_ms": 123.38965386152267,
+    "tpot_avg_ms": 26.03324323215268,
+    "tpot_p50_ms": 25.71015398610722,
+    "tpot_p90_ms": 27.034216983751815,
+    "tpot_p99_ms": 27.096446490649022,
+    "e2e_avg_ms": 962.6668449491262,
+    "e2e_p50_ms": 960.8078077435493,
+    "e2e_p90_ms": 970.8880856633186,
+    "e2e_p99_ms": 971.8403741717339,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.926968939602375,
+    "req_per_s": 4.059290863240975,
+    "output_tok_per_s": 125.83801676047025,
+    "total_tok_per_s": 33379.54876843054,
+    "ttft_avg_ms": 156.78468272089958,
+    "ttft_p50_ms": 155.02607077360153,
+    "ttft_p90_ms": 193.55323165655136,
+    "ttft_p99_ms": 196.94840908050537,
+    "tpot_avg_ms": 27.35112448533376,
+    "tpot_p50_ms": 27.571634203195572,
+    "tpot_p90_ms": 28.803904851277668,
+    "tpot_p99_ms": 29.07574251294136,
+    "e2e_avg_ms": 977.3184172809124,
+    "e2e_p50_ms": 980.5584475398064,
+    "e2e_p90_ms": 989.1609475016594,
+    "e2e_p99_ms": 990.070290863514,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.923822209239006,
+    "req_per_s": 4.061885086442037,
+    "output_tok_per_s": 125.91843767970313,
+    "total_tok_per_s": 33400.881065812864,
+    "ttft_avg_ms": 160.29528565704823,
+    "ttft_p50_ms": 171.97075486183167,
+    "ttft_p90_ms": 184.8258152604103,
+    "ttft_p99_ms": 196.53966277837753,
+    "tpot_avg_ms": 27.216084500153862,
+    "tpot_p50_ms": 26.506399363279343,
+    "tpot_p90_ms": 28.57370947798093,
+    "tpot_p99_ms": 29.866051922241848,
+    "e2e_avg_ms": 976.777820661664,
+    "e2e_p50_ms": 975.0185683369637,
+    "e2e_p90_ms": 1012.7537027001381,
+    "e2e_p99_ms": 1014.3844038248062,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs4__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 4.907430037856102,
+    "req_per_s": 4.075452904212437,
+    "output_tok_per_s": 126.33904003058555,
+    "total_tok_per_s": 33512.44923133887,
+    "ttft_avg_ms": 157.07548819482327,
+    "ttft_p50_ms": 155.57760000228882,
+    "ttft_p90_ms": 187.62122094631195,
+    "ttft_p99_ms": 196.83044403791428,
+    "tpot_avg_ms": 27.20139895876249,
+    "tpot_p50_ms": 27.57953355709712,
+    "tpot_p90_ms": 28.426619867483776,
+    "tpot_p99_ms": 29.03767575820287,
+    "e2e_avg_ms": 973.1174569576979,
+    "e2e_p50_ms": 971.9074741005898,
+    "e2e_p90_ms": 990.1630580425262,
+    "e2e_p99_ms": 990.8482208848,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 4.383226923644543,
+    "req_per_s": 9.125696820355586,
+    "output_tok_per_s": 260.9949290621698,
+    "total_tok_per_s": 1429.0841220676848,
+    "ttft_avg_ms": 101.89691931009293,
+    "ttft_p50_ms": 113.28010261058807,
+    "ttft_p90_ms": 131.7525878548622,
+    "ttft_p99_ms": 134.12726670503616,
+    "tpot_avg_ms": 27.05229506436093,
+    "tpot_p50_ms": 27.037230031243688,
+    "tpot_p90_ms": 28.660258342479835,
+    "tpot_p99_ms": 31.29468395792205,
+    "e2e_avg_ms": 850.1653546467423,
+    "e2e_p50_ms": 866.9455572962761,
+    "e2e_p90_ms": 915.4996648430824,
+    "e2e_p99_ms": 962.2738808393478,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1144,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 4.521593473851681,
+    "req_per_s": 8.846438812184136,
+    "output_tok_per_s": 253.00815002846628,
+    "total_tok_per_s": 1385.3523179880356,
+    "ttft_avg_ms": 139.9935830384493,
+    "ttft_p50_ms": 115.67162722349167,
+    "ttft_p90_ms": 289.02801871299744,
+    "ttft_p99_ms": 332.47020840644836,
+    "tpot_avg_ms": 26.685213702762947,
+    "tpot_p50_ms": 26.812400540401196,
+    "tpot_p90_ms": 28.150911988883184,
+    "tpot_p99_ms": 30.56296038216558,
+    "e2e_avg_ms": 878.1479394063354,
+    "e2e_p50_ms": 894.2439630627632,
+    "e2e_p90_ms": 1068.6241388320923,
+    "e2e_p99_ms": 1074.356622993946,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1144,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 4.324062526226044,
+    "req_per_s": 9.25056003639966,
+    "output_tok_per_s": 264.5660170410303,
+    "total_tok_per_s": 1448.6377017001869,
+    "ttft_avg_ms": 102.2717796266079,
+    "ttft_p50_ms": 113.65699023008347,
+    "ttft_p90_ms": 136.19711250066757,
+    "ttft_p99_ms": 140.94118773937225,
+    "tpot_avg_ms": 26.629703861886057,
+    "tpot_p50_ms": 26.78319118146239,
+    "tpot_p90_ms": 28.21620964798434,
+    "tpot_p99_ms": 30.535089558568494,
+    "e2e_avg_ms": 838.7498259544373,
+    "e2e_p50_ms": 861.9727715849876,
+    "e2e_p90_ms": 895.1310366392136,
+    "e2e_p99_ms": 939.8313239216805,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1144,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.415265120565891,
+    "req_per_s": 7.386526626016794,
+    "output_tok_per_s": 251.141905284571,
+    "total_tok_per_s": 4033.0435378051693,
+    "ttft_avg_ms": 212.91400082409382,
+    "ttft_p50_ms": 233.64488780498505,
+    "ttft_p90_ms": 243.43077093362808,
+    "ttft_p99_ms": 244.77046728134155,
+    "tpot_avg_ms": 25.987223586575553,
+    "tpot_p50_ms": 25.346047724738266,
+    "tpot_p90_ms": 30.445527398225032,
+    "tpot_p99_ms": 30.69262725837303,
+    "e2e_avg_ms": 1070.492379181087,
+    "e2e_p50_ms": 1071.435958147049,
+    "e2e_p90_ms": 1077.9870077967644,
+    "e2e_p99_ms": 1080.9795632958412,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.46614408493042,
+    "req_per_s": 7.317772707506149,
+    "output_tok_per_s": 248.80427205520905,
+    "total_tok_per_s": 3995.5038982983574,
+    "ttft_avg_ms": 212.41208147257566,
+    "ttft_p50_ms": 230.63543438911438,
+    "ttft_p90_ms": 246.00477516651154,
+    "ttft_p99_ms": 248.59382957220078,
+    "tpot_avg_ms": 26.309026557613503,
+    "tpot_p50_ms": 25.65485035831278,
+    "tpot_p90_ms": 30.818780263264973,
+    "tpot_p99_ms": 31.01536947669405,
+    "e2e_avg_ms": 1080.6099578738213,
+    "e2e_p50_ms": 1078.3470198512077,
+    "e2e_p90_ms": 1091.3302823901176,
+    "e2e_p99_ms": 1095.904417335987,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.461517244577408,
+    "req_per_s": 7.323972114107104,
+    "output_tok_per_s": 249.0150518796415,
+    "total_tok_per_s": 3998.8887743024784,
+    "ttft_avg_ms": 212.69718166440725,
+    "ttft_p50_ms": 230.54809868335724,
+    "ttft_p90_ms": 243.8254877924919,
+    "ttft_p99_ms": 245.40888518095016,
+    "tpot_avg_ms": 26.261358115483414,
+    "tpot_p50_ms": 25.633137786027156,
+    "tpot_p90_ms": 30.71458434516733,
+    "tpot_p99_ms": 31.075664993488427,
+    "e2e_avg_ms": 1079.32199947536,
+    "e2e_p50_ms": 1079.599805176258,
+    "e2e_p90_ms": 1088.9362692832947,
+    "e2e_p99_ms": 1094.4786667823792,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 6.948133155703545,
+    "req_per_s": 5.756942059632957,
+    "output_tok_per_s": 195.73603002752054,
+    "total_tok_per_s": 11985.953368155817,
+    "ttft_avg_ms": 459.8076121881604,
+    "ttft_p50_ms": 133.38448852300644,
+    "ttft_p90_ms": 2023.2598409056664,
+    "ttft_p99_ms": 2064.5201206207275,
+    "tpot_avg_ms": 27.782842844273105,
+    "tpot_p50_ms": 25.782023189645823,
+    "tpot_p90_ms": 27.249040928753942,
+    "tpot_p99_ms": 86.13030025453278,
+    "e2e_avg_ms": 1376.6414260491729,
+    "e2e_p50_ms": 986.7282509803772,
+    "e2e_p90_ms": 2917.0115664601326,
+    "e2e_p99_ms": 2923.0633229017258,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.138665035367012,
+    "req_per_s": 7.784122865510562,
+    "output_tok_per_s": 257.65446684839964,
+    "total_tok_per_s": 16199.538095414031,
+    "ttft_avg_ms": 109.10575240850449,
+    "ttft_p50_ms": 112.68457770347595,
+    "ttft_p90_ms": 124.8641312122345,
+    "ttft_p99_ms": 152.33679115772247,
+    "tpot_avg_ms": 28.097309368013434,
+    "tpot_p50_ms": 28.369198017048113,
+    "tpot_p90_ms": 29.812650247053664,
+    "tpot_p99_ms": 30.783099432786305,
+    "e2e_avg_ms": 1011.8324674665928,
+    "e2e_p50_ms": 1040.3032153844833,
+    "e2e_p90_ms": 1083.8788077235222,
+    "e2e_p99_ms": 1102.19257324934,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1324,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.03837076574564,
+    "req_per_s": 7.939074327746563,
+    "output_tok_per_s": 269.9285271433831,
+    "total_tok_per_s": 16529.152750368343,
+    "ttft_avg_ms": 131.38151094317436,
+    "ttft_p50_ms": 142.82874017953873,
+    "ttft_p90_ms": 146.339051425457,
+    "ttft_p99_ms": 148.75254034996033,
+    "tpot_avg_ms": 26.15653398362073,
+    "tpot_p50_ms": 25.8059510678956,
+    "tpot_p90_ms": 27.274685601393383,
+    "tpot_p99_ms": 28.33300061298139,
+    "e2e_avg_ms": 994.5471324026585,
+    "e2e_p50_ms": 995.2085688710213,
+    "e2e_p90_ms": 1008.2487538456917,
+    "e2e_p99_ms": 1014.594666659832,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.397411830723286,
+    "req_per_s": 7.410959410640295,
+    "output_tok_per_s": 229.73974172984916,
+    "total_tok_per_s": 60940.31923369515,
+    "ttft_avg_ms": 230.61645571142435,
+    "ttft_p50_ms": 224.80584681034088,
+    "ttft_p90_ms": 273.77138286828995,
+    "ttft_p99_ms": 281.6290780901909,
+    "tpot_avg_ms": 27.78978565086921,
+    "tpot_p50_ms": 27.94278661410014,
+    "tpot_p90_ms": 28.806510816017784,
+    "tpot_p99_ms": 29.839945087830227,
+    "e2e_avg_ms": 1064.3100252375007,
+    "e2e_p50_ms": 1066.230982542038,
+    "e2e_p90_ms": 1072.5631937384605,
+    "e2e_p99_ms": 1076.0858356952667,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1240,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.457309156656265,
+    "req_per_s": 7.329619571068666,
+    "output_tok_per_s": 227.21820670312866,
+    "total_tok_per_s": 60271.461732897646,
+    "ttft_avg_ms": 219.09045912325382,
+    "ttft_p50_ms": 211.1004963517189,
+    "ttft_p90_ms": 269.3900540471077,
+    "ttft_p99_ms": 300.4648983478546,
+    "tpot_avg_ms": 28.627058969189722,
+    "tpot_p50_ms": 28.558508555094402,
+    "tpot_p90_ms": 30.373398462931313,
+    "tpot_p99_ms": 31.596385935942337,
+    "e2e_avg_ms": 1077.9022281989455,
+    "e2e_p50_ms": 1068.383328616619,
+    "e2e_p90_ms": 1122.6415932178497,
+    "e2e_p99_ms": 1130.8029890060425,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1240,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs8__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.367473505437374,
+    "req_per_s": 7.452295751339821,
+    "output_tok_per_s": 231.02116829153445,
+    "total_tok_per_s": 61280.22796326735,
+    "ttft_avg_ms": 229.1197894141078,
+    "ttft_p50_ms": 221.89927101135254,
+    "ttft_p90_ms": 274.9481648206711,
+    "ttft_p99_ms": 287.7553775906563,
+    "tpot_avg_ms": 27.645988017320633,
+    "tpot_p50_ms": 27.72673269112905,
+    "tpot_p90_ms": 28.484420229991276,
+    "tpot_p99_ms": 29.386490831772484,
+    "e2e_avg_ms": 1058.4994299337268,
+    "e2e_p50_ms": 1058.6754381656647,
+    "e2e_p90_ms": 1074.5876356959343,
+    "e2e_p99_ms": 1076.8786817789078,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1240,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.261460565030575,
+    "req_per_s": 15.204903469524552,
+    "output_tok_per_s": 460.5185138332249,
+    "total_tok_per_s": 2406.7461579323676,
+    "ttft_avg_ms": 238.07560950517654,
+    "ttft_p50_ms": 195.4985111951828,
+    "ttft_p90_ms": 358.6037680506706,
+    "ttft_p99_ms": 374.7439831495285,
+    "tpot_avg_ms": 27.08289453866838,
+    "tpot_p50_ms": 27.134396135807037,
+    "tpot_p90_ms": 27.728161421315423,
+    "tpot_p99_ms": 37.18150456746419,
+    "e2e_avg_ms": 1031.6656071692705,
+    "e2e_p50_ms": 959.7916677594185,
+    "e2e_p90_ms": 1170.6813126802444,
+    "e2e_p99_ms": 1188.4035021066666,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2423,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 4.935943119227886,
+    "req_per_s": 16.207642200810884,
+    "output_tok_per_s": 496.35904239983336,
+    "total_tok_per_s": 2570.9372441036267,
+    "ttft_avg_ms": 169.6089587174356,
+    "ttft_p50_ms": 166.33185744285583,
+    "ttft_p90_ms": 209.53915268182755,
+    "ttft_p99_ms": 214.60990607738495,
+    "tpot_avg_ms": 26.87960078693584,
+    "tpot_p50_ms": 27.11972544590632,
+    "tpot_p90_ms": 27.455187837282814,
+    "tpot_p99_ms": 30.946704496939976,
+    "e2e_avg_ms": 966.252435464412,
+    "e2e_p50_ms": 968.2182222604752,
+    "e2e_p90_ms": 981.2578782439232,
+    "e2e_p99_ms": 992.381788790226,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2450,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 4.887926325201988,
+    "req_per_s": 16.36685880217192,
+    "output_tok_per_s": 495.91582170580915,
+    "total_tok_per_s": 2590.8737483838145,
+    "ttft_avg_ms": 166.41658153384924,
+    "ttft_p50_ms": 168.8695028424263,
+    "ttft_p90_ms": 196.98407500982285,
+    "ttft_p99_ms": 203.46925407648087,
+    "tpot_avg_ms": 26.917710019511052,
+    "tpot_p50_ms": 27.174630812529863,
+    "tpot_p90_ms": 27.4455349507003,
+    "tpot_p99_ms": 30.920213212569553,
+    "e2e_avg_ms": 955.3223235532641,
+    "e2e_p50_ms": 955.268919467926,
+    "e2e_p90_ms": 975.2599969506264,
+    "e2e_p99_ms": 989.54788595438,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2424,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.613372705876827,
+    "req_per_s": 14.251681509806987,
+    "output_tok_per_s": 484.5571713334376,
+    "total_tok_per_s": 7781.418104354616,
+    "ttft_avg_ms": 189.24878519028425,
+    "ttft_p50_ms": 180.71570247411728,
+    "ttft_p90_ms": 285.63254326581955,
+    "ttft_p99_ms": 362.0879724621773,
+    "tpot_avg_ms": 27.623532193176676,
+    "tpot_p50_ms": 27.077322882233247,
+    "tpot_p90_ms": 33.913933192238666,
+    "tpot_p99_ms": 34.45251692425121,
+    "e2e_avg_ms": 1100.8253475651145,
+    "e2e_p50_ms": 1050.9010329842567,
+    "e2e_p90_ms": 1232.6422482728958,
+    "e2e_p99_ms": 1250.2477392554283,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.275967143476009,
+    "req_per_s": 15.163096703307545,
+    "output_tok_per_s": 515.5452879124565,
+    "total_tok_per_s": 8279.05080000592,
+    "ttft_avg_ms": 141.68662382289767,
+    "ttft_p50_ms": 141.5509432554245,
+    "ttft_p90_ms": 173.27997088432312,
+    "ttft_p99_ms": 187.75275349617004,
+    "tpot_avg_ms": 26.994156366157714,
+    "tpot_p50_ms": 27.160129989638474,
+    "tpot_p90_ms": 27.629978051691346,
+    "tpot_p99_ms": 29.383252515937343,
+    "e2e_avg_ms": 1032.4937839061022,
+    "e2e_p50_ms": 1029.188148677349,
+    "e2e_p90_ms": 1055.5216521024704,
+    "e2e_p99_ms": 1072.004184126854,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.25856264680624,
+    "req_per_s": 15.213282673087022,
+    "output_tok_per_s": 517.2516108849587,
+    "total_tok_per_s": 8306.452339505513,
+    "ttft_avg_ms": 141.57719565555453,
+    "ttft_p50_ms": 143.09372007846832,
+    "ttft_p90_ms": 172.47043550014496,
+    "ttft_p99_ms": 180.83873391151428,
+    "tpot_avg_ms": 26.90070570079666,
+    "tpot_p50_ms": 27.108549845941138,
+    "tpot_p90_ms": 27.39666605537588,
+    "tpot_p99_ms": 29.280735462000877,
+    "e2e_avg_ms": 1029.3004837818444,
+    "e2e_p50_ms": 1029.5343771576881,
+    "e2e_p90_ms": 1050.0139817595482,
+    "e2e_p99_ms": 1053.5198375582695,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.459241725504398,
+    "req_per_s": 14.65404977879204,
+    "output_tok_per_s": 498.2376924789293,
+    "total_tok_per_s": 30509.731639445024,
+    "ttft_avg_ms": 159.11552868783474,
+    "ttft_p50_ms": 160.70888191461563,
+    "ttft_p90_ms": 202.7943879365921,
+    "ttft_p99_ms": 209.94112640619278,
+    "tpot_avg_ms": 27.56329559805718,
+    "tpot_p50_ms": 27.3344690601031,
+    "tpot_p90_ms": 28.787067216454133,
+    "tpot_p99_ms": 29.684014392621588,
+    "e2e_avg_ms": 1068.7042834237218,
+    "e2e_p50_ms": 1067.5876215100288,
+    "e2e_p90_ms": 1082.3935195803642,
+    "e2e_p99_ms": 1097.7440774440765,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.492493249475956,
+    "req_per_s": 14.565334241900594,
+    "output_tok_per_s": 495.2213642246202,
+    "total_tok_per_s": 30325.025891637037,
+    "ttft_avg_ms": 162.31636637821794,
+    "ttft_p50_ms": 165.42715579271317,
+    "ttft_p90_ms": 204.38753813505173,
+    "ttft_p99_ms": 218.41351687908173,
+    "tpot_avg_ms": 27.656458970159292,
+    "tpot_p50_ms": 27.5628718011307,
+    "tpot_p90_ms": 28.989188824639175,
+    "tpot_p99_ms": 29.91458141442501,
+    "e2e_avg_ms": 1074.9795123934746,
+    "e2e_p50_ms": 1072.6911053061485,
+    "e2e_p90_ms": 1095.0858443975449,
+    "e2e_p99_ms": 1111.0671237111092,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 5.508341498672962,
+    "req_per_s": 14.523427790247416,
+    "output_tok_per_s": 493.7965448684121,
+    "total_tok_per_s": 30237.77665929512,
+    "ttft_avg_ms": 160.67199120298028,
+    "ttft_p50_ms": 158.04505348205566,
+    "ttft_p90_ms": 198.0200931429863,
+    "ttft_p99_ms": 208.58484506607056,
+    "tpot_avg_ms": 27.79991590051037,
+    "tpot_p50_ms": 27.938754269571014,
+    "tpot_p90_ms": 29.49784944454829,
+    "tpot_p99_ms": 30.1712356282003,
+    "e2e_avg_ms": 1078.0692159198225,
+    "e2e_p50_ms": 1076.9663825631142,
+    "e2e_p90_ms": 1110.7176318764687,
+    "e2e_p99_ms": 1115.1930168271065,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 6.340965308248997,
+    "req_per_s": 12.616375600719271,
+    "output_tok_per_s": 391.1076436222974,
+    "total_tok_per_s": 103744.45656471458,
+    "ttft_avg_ms": 340.8536558970809,
+    "ttft_p50_ms": 365.0031164288521,
+    "ttft_p90_ms": 397.02894538640976,
+    "ttft_p99_ms": 431.5260946750641,
+    "tpot_avg_ms": 29.976175321886938,
+    "tpot_p50_ms": 29.448438684145607,
+    "tpot_p90_ms": 32.834348579247795,
+    "tpot_p99_ms": 37.20393031835556,
+    "e2e_avg_ms": 1240.138915553689,
+    "e2e_p50_ms": 1263.8740241527557,
+    "e2e_p90_ms": 1283.83419662714,
+    "e2e_p99_ms": 1294.6039959788322,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2480,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 6.52132973074913,
+    "req_per_s": 12.267436750328233,
+    "output_tok_per_s": 380.2905392601752,
+    "total_tok_per_s": 100875.13239794906,
+    "ttft_avg_ms": 348.0412447825074,
+    "ttft_p50_ms": 363.6418655514717,
+    "ttft_p90_ms": 416.11216217279434,
+    "ttft_p99_ms": 470.66978365182877,
+    "tpot_avg_ms": 30.90155207862457,
+    "tpot_p50_ms": 30.659973869721092,
+    "tpot_p90_ms": 34.632863849401474,
+    "tpot_p99_ms": 39.014945924282074,
+    "e2e_avg_ms": 1275.0878071412444,
+    "e2e_p50_ms": 1280.9630632400513,
+    "e2e_p90_ms": 1332.1481123566628,
+    "e2e_p99_ms": 1342.0628160238266,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2480,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__sglang-gpu1__bs16__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "sglang-gpu1",
+    "engine": "sglang",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:30000/v1",
+    "gpu_ids": "1",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 6.3828058913350105,
+    "req_per_s": 12.53367270789233,
+    "output_tok_per_s": 388.54385394466226,
+    "total_tok_per_s": 103064.39067699864,
+    "ttft_avg_ms": 362.65770476311445,
+    "ttft_p50_ms": 374.4099587202072,
+    "ttft_p90_ms": 410.39425134658813,
+    "ttft_p99_ms": 444.2155882716179,
+    "tpot_avg_ms": 29.47770070284605,
+    "tpot_p50_ms": 28.893152624368668,
+    "tpot_p90_ms": 32.06788972020149,
+    "tpot_p99_ms": 35.55421854058902,
+    "e2e_avg_ms": 1246.988725848496,
+    "e2e_p50_ms": 1252.552255988121,
+    "e2e_p90_ms": 1323.680318892002,
+    "e2e_p99_ms": 1340.6156599521637,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2480,
+    "gpu_mem_start_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_mib": {
+      "1": 39490
+    },
+    "gpu_mem_end_mib": {
+      "1": 39490
+    },
+    "gpu_mem_peak_delta_mib": {
+      "1": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.411364182829857,
+    "req_per_s": 1.4656893055177442,
+    "output_tok_per_s": 43.970679165532324,
+    "total_tok_per_s": 231.57891027180358,
+    "ttft_avg_ms": 428.4401759505272,
+    "ttft_p50_ms": 44.3270280957222,
+    "ttft_p90_ms": 1967.1368077397346,
+    "ttft_p99_ms": 1967.1368077397346,
+    "tpot_avg_ms": 8.649293513133609,
+    "tpot_p50_ms": 8.661354667153853,
+    "tpot_p90_ms": 8.666334994908038,
+    "tpot_p99_ms": 8.666334994908038,
+    "e2e_avg_ms": 679.2696878314018,
+    "e2e_p50_ms": 295.5063134431839,
+    "e2e_p90_ms": 2216.556452214718,
+    "e2e_p99_ms": 2216.556452214718,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.5025568827986717,
+    "req_per_s": 3.3276610404838514,
+    "output_tok_per_s": 99.82983121451554,
+    "total_tok_per_s": 525.7704443964485,
+    "ttft_avg_ms": 46.39596790075302,
+    "ttft_p50_ms": 41.15627706050873,
+    "ttft_p90_ms": 68.15053522586823,
+    "ttft_p99_ms": 68.15053522586823,
+    "tpot_avg_ms": 8.658065107362024,
+    "tpot_p50_ms": 8.660826960514331,
+    "tpot_p90_ms": 8.661325121748035,
+    "tpot_p99_ms": 8.661325121748035,
+    "e2e_avg_ms": 297.4798560142517,
+    "e2e_p50_ms": 292.32025891542435,
+    "e2e_p90_ms": 318.9389631152153,
+    "e2e_p99_ms": 318.9389631152153,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.5033520832657814,
+    "req_per_s": 3.3259008689024694,
+    "output_tok_per_s": 99.77702606707409,
+    "total_tok_per_s": 525.4923372865902,
+    "ttft_avg_ms": 46.53326719999313,
+    "ttft_p50_ms": 42.448170483112335,
+    "ttft_p90_ms": 65.43812900781631,
+    "ttft_p99_ms": 65.43812900781631,
+    "tpot_avg_ms": 8.657782344982541,
+    "tpot_p50_ms": 8.658655501645187,
+    "tpot_p90_ms": 8.661490576020602,
+    "tpot_p99_ms": 8.661490576020602,
+    "e2e_avg_ms": 297.60895520448685,
+    "e2e_p50_ms": 293.48862916231155,
+    "e2e_p90_ms": 316.3314610719681,
+    "e2e_p99_ms": 316.3314610719681,
+    "prompt_tokens_total": 640,
+    "output_tokens_total": 150,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.7479156479239464,
+    "req_per_s": 2.8605499389736884,
+    "output_tok_per_s": 97.25869792510541,
+    "total_tok_per_s": 1561.860266679634,
+    "ttft_avg_ms": 62.266625463962555,
+    "ttft_p50_ms": 58.17805975675583,
+    "ttft_p90_ms": 82.78445899486542,
+    "ttft_p99_ms": 82.78445899486542,
+    "tpot_avg_ms": 8.61301426634644,
+    "tpot_p50_ms": 8.613103041143127,
+    "tpot_p90_ms": 8.61496523474202,
+    "tpot_p99_ms": 8.61496523474202,
+    "e2e_avg_ms": 346.4960962533951,
+    "e2e_p50_ms": 342.41046011447906,
+    "e2e_p90_ms": 366.9385388493538,
+    "e2e_p99_ms": 366.9385388493538,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.7691609635949135,
+    "req_per_s": 2.82619846519791,
+    "output_tok_per_s": 96.09074781672894,
+    "total_tok_per_s": 1543.104361998059,
+    "ttft_avg_ms": 66.48008674383163,
+    "ttft_p50_ms": 59.191226959228516,
+    "ttft_p90_ms": 79.55753803253174,
+    "ttft_p99_ms": 79.55753803253174,
+    "tpot_avg_ms": 8.61384877652833,
+    "tpot_p50_ms": 8.613214574076911,
+    "tpot_p90_ms": 8.62448098081531,
+    "tpot_p99_ms": 8.62448098081531,
+    "e2e_avg_ms": 350.7370963692665,
+    "e2e_p50_ms": 343.4380739927292,
+    "e2e_p90_ms": 363.51631581783295,
+    "e2e_p99_ms": 363.51631581783295,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.7474317401647568,
+    "req_per_s": 2.8613420971331185,
+    "output_tok_per_s": 97.28563130252603,
+    "total_tok_per_s": 1562.2927850346828,
+    "ttft_avg_ms": 62.2286319732666,
+    "ttft_p50_ms": 57.906121015548706,
+    "ttft_p90_ms": 81.12843334674835,
+    "ttft_p99_ms": 81.12843334674835,
+    "tpot_avg_ms": 8.61020309455467,
+    "tpot_p50_ms": 8.610862448359981,
+    "tpot_p90_ms": 8.614493816187887,
+    "tpot_p99_ms": 8.614493816187887,
+    "e2e_avg_ms": 346.3653340935707,
+    "e2e_p50_ms": 341.993048787117,
+    "e2e_p90_ms": 365.04048109054565,
+    "e2e_p99_ms": 365.04048109054565,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 170,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.9505547061562538,
+    "req_per_s": 2.5633733748759893,
+    "output_tok_per_s": 79.46457462115566,
+    "total_tok_per_s": 5329.253246367181,
+    "ttft_avg_ms": 127.50618755817413,
+    "ttft_p50_ms": 122.37957119941711,
+    "ttft_p90_ms": 149.4060754776001,
+    "ttft_p99_ms": 149.4060754776001,
+    "tpot_avg_ms": 8.64870215455691,
+    "tpot_p50_ms": 8.64675541718801,
+    "tpot_p90_ms": 8.653685450553894,
+    "tpot_p99_ms": 8.653685450553894,
+    "e2e_avg_ms": 386.96725219488144,
+    "e2e_p50_ms": 381.74431025981903,
+    "e2e_p90_ms": 408.7788015604019,
+    "e2e_p99_ms": 408.7788015604019,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.9350499957799911,
+    "req_per_s": 2.5839125660340216,
+    "output_tok_per_s": 80.10128954705468,
+    "total_tok_per_s": 5371.954224784731,
+    "ttft_avg_ms": 124.10997152328491,
+    "ttft_p50_ms": 121.62726372480392,
+    "ttft_p90_ms": 134.6614733338356,
+    "ttft_p99_ms": 134.6614733338356,
+    "tpot_avg_ms": 8.657571425040564,
+    "tpot_p50_ms": 8.651371051867804,
+    "tpot_p90_ms": 8.681022872527441,
+    "tpot_p99_ms": 8.681022872527441,
+    "e2e_avg_ms": 383.8371142745018,
+    "e2e_p50_ms": 381.3836798071861,
+    "e2e_p90_ms": 395.0921595096588,
+    "e2e_p99_ms": 395.0921595096588,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 1.9323351457715034,
+    "req_per_s": 2.5875428550484196,
+    "output_tok_per_s": 80.213828506501,
+    "total_tok_per_s": 5379.501595645665,
+    "ttft_avg_ms": 123.83667826652527,
+    "ttft_p50_ms": 121.3027611374855,
+    "ttft_p90_ms": 134.41260159015656,
+    "ttft_p99_ms": 134.41260159015656,
+    "tpot_avg_ms": 8.654014070828756,
+    "tpot_p50_ms": 8.652325471242268,
+    "tpot_p90_ms": 8.659420907497406,
+    "tpot_p99_ms": 8.659420907497406,
+    "e2e_avg_ms": 383.45710039138794,
+    "e2e_p50_ms": 380.8690011501312,
+    "e2e_p90_ms": 393.9823657274246,
+    "e2e_p99_ms": 393.9823657274246,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.486721321940422,
+    "req_per_s": 1.4340119379593583,
+    "output_tok_per_s": 44.454370076740105,
+    "total_tok_per_s": 11791.880165839802,
+    "ttft_avg_ms": 438.3726865053177,
+    "ttft_p50_ms": 438.4371414780617,
+    "ttft_p90_ms": 444.33409720659256,
+    "ttft_p99_ms": 444.33409720659256,
+    "tpot_avg_ms": 8.51970116297404,
+    "tpot_p50_ms": 8.521185566981634,
+    "tpot_p90_ms": 8.523975064357122,
+    "tpot_p99_ms": 8.523975064357122,
+    "e2e_avg_ms": 693.9637213945389,
+    "e2e_p50_ms": 694.1543072462082,
+    "e2e_p90_ms": 699.5973289012909,
+    "e2e_p99_ms": 699.5973289012909,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.4938308373093605,
+    "req_per_s": 1.4310939003133185,
+    "output_tok_per_s": 44.36391090971287,
+    "total_tok_per_s": 11767.885142276418,
+    "ttft_avg_ms": 439.9916887283325,
+    "ttft_p50_ms": 439.92482870817184,
+    "ttft_p90_ms": 445.6375241279602,
+    "ttft_p99_ms": 445.6375241279602,
+    "tpot_avg_ms": 8.514258166154226,
+    "tpot_p50_ms": 8.513689786195755,
+    "tpot_p90_ms": 8.520321547985077,
+    "tpot_p99_ms": 8.520321547985077,
+    "e2e_avg_ms": 695.4194337129593,
+    "e2e_p50_ms": 695.3998357057571,
+    "e2e_p90_ms": 700.8872032165527,
+    "e2e_p99_ms": 700.8872032165527,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs1__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 1,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 5,
+    "ok_requests": 5,
+    "failed_requests": 0,
+    "wall_time_s": 3.497715584933758,
+    "req_per_s": 1.4295044518591677,
+    "output_tok_per_s": 44.3146380076342,
+    "total_tok_per_s": 11754.815107637936,
+    "ttft_avg_ms": 440.68669229745865,
+    "ttft_p50_ms": 440.38066267967224,
+    "ttft_p90_ms": 445.21161168813705,
+    "ttft_p99_ms": 445.21161168813705,
+    "tpot_avg_ms": 8.516329377889633,
+    "tpot_p50_ms": 8.516891300678253,
+    "tpot_p90_ms": 8.523668597141901,
+    "tpot_p99_ms": 8.523668597141901,
+    "e2e_avg_ms": 696.1765736341476,
+    "e2e_p50_ms": 695.9192231297493,
+    "e2e_p90_ms": 700.4072368144989,
+    "e2e_p99_ms": 700.4072368144989,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 155,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.703337699174881,
+    "req_per_s": 5.870826439668499,
+    "output_tok_per_s": 181.99561962972348,
+    "total_tok_per_s": 933.4614039072914,
+    "ttft_avg_ms": 74.43356961011887,
+    "ttft_p50_ms": 70.14927268028259,
+    "ttft_p90_ms": 101.68354213237762,
+    "ttft_p99_ms": 102.73762047290802,
+    "tpot_avg_ms": 8.739457353949547,
+    "tpot_p50_ms": 8.627834667762121,
+    "tpot_p90_ms": 8.83542572458585,
+    "tpot_p99_ms": 8.996670693159103,
+    "e2e_avg_ms": 336.61729022860527,
+    "e2e_p50_ms": 328.91691476106644,
+    "e2e_p90_ms": 360.51858216524124,
+    "e2e_p99_ms": 372.6377412676811,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.6950764581561089,
+    "req_per_s": 5.899438902524741,
+    "output_tok_per_s": 182.88260597826698,
+    "total_tok_per_s": 938.0107855014338,
+    "ttft_avg_ms": 73.21666181087494,
+    "ttft_p50_ms": 70.62473893165588,
+    "ttft_p90_ms": 95.59071063995361,
+    "ttft_p99_ms": 96.85368835926056,
+    "tpot_avg_ms": 8.719206228852272,
+    "tpot_p50_ms": 8.613636096318563,
+    "tpot_p90_ms": 8.830668777227402,
+    "tpot_p99_ms": 8.8334692021211,
+    "e2e_avg_ms": 334.7928486764431,
+    "e2e_p50_ms": 329.03119921684265,
+    "e2e_p90_ms": 353.8065254688263,
+    "e2e_p99_ms": 361.7737516760826,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.7021570578217506,
+    "req_per_s": 5.874898531864618,
+    "output_tok_per_s": 182.12185448780315,
+    "total_tok_per_s": 934.1088665664743,
+    "ttft_avg_ms": 73.69087636470795,
+    "ttft_p50_ms": 70.48951834440231,
+    "ttft_p90_ms": 97.73746132850647,
+    "ttft_p99_ms": 99.07428920269012,
+    "tpot_avg_ms": 8.722111955285072,
+    "tpot_p50_ms": 8.623472352822622,
+    "tpot_p90_ms": 8.83374388019244,
+    "tpot_p99_ms": 8.83465309937795,
+    "e2e_avg_ms": 335.3542350232601,
+    "e2e_p50_ms": 329.0993198752403,
+    "e2e_p90_ms": 356.0052737593651,
+    "e2e_p99_ms": 364.1138821840286,
+    "prompt_tokens_total": 1280,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.9501215890049934,
+    "req_per_s": 5.127885387445138,
+    "output_tok_per_s": 174.34810317313472,
+    "total_tok_per_s": 2799.8254215450456,
+    "ttft_avg_ms": 99.00006130337715,
+    "ttft_p50_ms": 94.15994584560394,
+    "ttft_p90_ms": 126.54108554124832,
+    "ttft_p99_ms": 128.0682310461998,
+    "tpot_avg_ms": 8.695970407941124,
+    "tpot_p50_ms": 8.604811448039431,
+    "tpot_p90_ms": 8.795673648516336,
+    "tpot_p99_ms": 8.797842219020382,
+    "e2e_avg_ms": 385.96708476543427,
+    "e2e_p50_ms": 379.5792758464813,
+    "e2e_p90_ms": 410.14690697193146,
+    "e2e_p99_ms": 417.7526608109474,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.951718270778656,
+    "req_per_s": 5.123690314181671,
+    "output_tok_per_s": 174.2054706821768,
+    "total_tok_per_s": 2797.5349115431923,
+    "ttft_avg_ms": 99.40765798091888,
+    "ttft_p50_ms": 94.71790492534637,
+    "ttft_p90_ms": 126.50854885578156,
+    "ttft_p99_ms": 127.83706188201904,
+    "tpot_avg_ms": 8.696221379619656,
+    "tpot_p50_ms": 8.606483538945517,
+    "tpot_p90_ms": 8.793964304707268,
+    "tpot_p99_ms": 8.799550659728773,
+    "e2e_avg_ms": 386.38296350836754,
+    "e2e_p50_ms": 379.69624251127243,
+    "e2e_p90_ms": 410.0126177072525,
+    "e2e_p99_ms": 417.5761044025421,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 1.9547205418348312,
+    "req_per_s": 5.115820796876331,
+    "output_tok_per_s": 173.93790709379525,
+    "total_tok_per_s": 2793.238155094477,
+    "ttft_avg_ms": 100.03659054636955,
+    "ttft_p50_ms": 95.2705517411232,
+    "ttft_p90_ms": 125.32512843608856,
+    "ttft_p99_ms": 126.7714872956276,
+    "tpot_avg_ms": 8.6946142893849,
+    "tpot_p50_ms": 8.606347170743074,
+    "tpot_p90_ms": 8.795966930461653,
+    "tpot_p99_ms": 8.79972315195835,
+    "e2e_avg_ms": 386.95886209607124,
+    "e2e_p50_ms": 380.7935640215874,
+    "e2e_p90_ms": 409.0368524193764,
+    "e2e_p99_ms": 416.66194051504135,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 340,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 2.4342807233333588,
+    "req_per_s": 4.107989643161039,
+    "output_tok_per_s": 133.50966340273376,
+    "total_tok_per_s": 8546.672452596542,
+    "ttft_avg_ms": 200.50144419074059,
+    "ttft_p50_ms": 196.4382454752922,
+    "ttft_p90_ms": 219.77531909942627,
+    "ttft_p99_ms": 231.0030162334442,
+    "tpot_avg_ms": 8.928727785294706,
+    "tpot_p50_ms": 8.897498746713003,
+    "tpot_p90_ms": 8.970551192760468,
+    "tpot_p99_ms": 8.98281101024512,
+    "e2e_avg_ms": 481.814456731081,
+    "e2e_p50_ms": 492.4323409795761,
+    "e2e_p90_ms": 497.9279786348343,
+    "e2e_p99_ms": 515.8035084605217,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 325,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 2.4322491362690926,
+    "req_per_s": 4.111420927602561,
+    "output_tok_per_s": 133.62118014708324,
+    "total_tok_per_s": 8553.811239877128,
+    "ttft_avg_ms": 200.00940039753914,
+    "ttft_p50_ms": 196.432463824749,
+    "ttft_p90_ms": 216.05420112609863,
+    "ttft_p99_ms": 228.62950712442398,
+    "tpot_avg_ms": 8.928605446761305,
+    "tpot_p50_ms": 8.900267879168194,
+    "tpot_p90_ms": 8.968683354782335,
+    "tpot_p99_ms": 8.975922384045342,
+    "e2e_avg_ms": 481.3159316778183,
+    "e2e_p50_ms": 492.2269955277443,
+    "e2e_p90_ms": 495.35422027111053,
+    "e2e_p99_ms": 511.690191924572,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 325,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 2.435297816991806,
+    "req_per_s": 4.106273955582348,
+    "output_tok_per_s": 133.4539035564263,
+    "total_tok_per_s": 8543.102964589074,
+    "ttft_avg_ms": 200.7272571325302,
+    "ttft_p50_ms": 196.7530995607376,
+    "ttft_p90_ms": 219.43062543869019,
+    "ttft_p99_ms": 230.585515499115,
+    "tpot_avg_ms": 8.929414634000173,
+    "tpot_p50_ms": 8.898444970448812,
+    "tpot_p90_ms": 8.968144655227661,
+    "tpot_p99_ms": 8.971445939757606,
+    "e2e_avg_ms": 482.0569857954979,
+    "e2e_p50_ms": 492.81081557273865,
+    "e2e_p90_ms": 497.53886461257935,
+    "e2e_p99_ms": 515.2279436588287,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 325,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.253935746848583,
+    "req_per_s": 1.9033350390701298,
+    "output_tok_per_s": 59.003386211174025,
+    "total_tok_per_s": 15651.124026273677,
+    "ttft_avg_ms": 647.8146769106388,
+    "ttft_p50_ms": 533.8901504874229,
+    "ttft_p90_ms": 770.8766162395477,
+    "ttft_p99_ms": 827.6088833808899,
+    "tpot_avg_ms": 13.20437659819921,
+    "tpot_p50_ms": 8.881448954343796,
+    "tpot_p90_ms": 17.5507145623366,
+    "tpot_p99_ms": 17.552732179562252,
+    "e2e_avg_ms": 1043.945974856615,
+    "e2e_p50_ms": 1035.5258360505104,
+    "e2e_p90_ms": 1060.4721158742905,
+    "e2e_p99_ms": 1094.0523520112038,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.262027069926262,
+    "req_per_s": 1.900408315485943,
+    "output_tok_per_s": 58.91265778006424,
+    "total_tok_per_s": 15627.05757824091,
+    "ttft_avg_ms": 648.8319471478462,
+    "ttft_p50_ms": 536.6124510765076,
+    "ttft_p90_ms": 771.5510204434395,
+    "ttft_p99_ms": 830.3127288818359,
+    "tpot_avg_ms": 13.21926546593507,
+    "tpot_p50_ms": 8.87263516585032,
+    "tpot_p90_ms": 17.592313637336094,
+    "tpot_p99_ms": 17.596393575270973,
+    "e2e_avg_ms": 1045.4099111258984,
+    "e2e_p50_ms": 1037.1706411242485,
+    "e2e_p90_ms": 1063.016451895237,
+    "e2e_p99_ms": 1096.3686779141426,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs2__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 2,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 10,
+    "ok_requests": 10,
+    "failed_requests": 0,
+    "wall_time_s": 5.269586347043514,
+    "req_per_s": 1.8976821597411475,
+    "output_tok_per_s": 58.82814695197557,
+    "total_tok_per_s": 15604.640399551456,
+    "ttft_avg_ms": 649.9149583280087,
+    "ttft_p50_ms": 537.701278924942,
+    "ttft_p90_ms": 773.8298550248146,
+    "ttft_p99_ms": 832.756869494915,
+    "tpot_avg_ms": 13.23738694190979,
+    "tpot_p50_ms": 8.8798888027668,
+    "tpot_p90_ms": 17.624244590600334,
+    "tpot_p99_ms": 17.636811981598537,
+    "e2e_avg_ms": 1047.0365665853024,
+    "e2e_p50_ms": 1038.8485342264175,
+    "e2e_p90_ms": 1064.847894012928,
+    "e2e_p99_ms": 1098.5914468765259,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 310,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 1.8553854450583458,
+    "req_per_s": 10.779431332324085,
+    "output_tok_per_s": 326.07779780280356,
+    "total_tok_per_s": 1705.8450083402865,
+    "ttft_avg_ms": 96.94364815950394,
+    "ttft_p50_ms": 94.7682186961174,
+    "ttft_p90_ms": 112.39053308963776,
+    "ttft_p99_ms": 116.47458374500275,
+    "tpot_avg_ms": 9.127530644851168,
+    "tpot_p50_ms": 9.16431792851152,
+    "tpot_p90_ms": 9.20517768325477,
+    "tpot_p99_ms": 9.222463287156204,
+    "e2e_avg_ms": 363.88730369508266,
+    "e2e_p50_ms": 362.79312521219254,
+    "e2e_p90_ms": 378.29985469579697,
+    "e2e_p99_ms": 382.01531022787094,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 605,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 1.8336567133665085,
+    "req_per_s": 10.907167003621376,
+    "output_tok_per_s": 329.9418018595466,
+    "total_tok_per_s": 1726.0591783230827,
+    "ttft_avg_ms": 93.03656108677387,
+    "ttft_p50_ms": 91.59432351589203,
+    "ttft_p90_ms": 106.3731238245964,
+    "ttft_p99_ms": 107.6093390583992,
+    "tpot_avg_ms": 9.129350750182551,
+    "tpot_p50_ms": 9.162781053575975,
+    "tpot_p90_ms": 9.204810035639795,
+    "tpot_p99_ms": 9.289439896057392,
+    "e2e_avg_ms": 360.03186479210854,
+    "e2e_p50_ms": 358.4764748811722,
+    "e2e_p90_ms": 372.5925460457802,
+    "e2e_p99_ms": 375.31115859746933,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 605,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 1.8326692059636116,
+    "req_per_s": 10.913044173448675,
+    "output_tok_per_s": 330.1195862468224,
+    "total_tok_per_s": 1726.9892404482528,
+    "ttft_avg_ms": 92.29045324027538,
+    "ttft_p50_ms": 91.36928617954254,
+    "ttft_p90_ms": 102.10658609867096,
+    "ttft_p99_ms": 104.07567769289017,
+    "tpot_avg_ms": 9.132865469517379,
+    "tpot_p50_ms": 9.170768589809024,
+    "tpot_p90_ms": 9.214919959676678,
+    "tpot_p99_ms": 9.260615911977045,
+    "e2e_avg_ms": 359.3868974596262,
+    "e2e_p50_ms": 359.08886045217514,
+    "e2e_p90_ms": 368.1914955377579,
+    "e2e_p99_ms": 371.1569160223007,
+    "prompt_tokens_total": 2560,
+    "output_tokens_total": 605,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 2.187749907374382,
+    "req_per_s": 9.141812751350043,
+    "output_tok_per_s": 310.8216335459014,
+    "total_tok_per_s": 4991.429762237123,
+    "ttft_avg_ms": 122.82767705619335,
+    "ttft_p50_ms": 118.80636215209961,
+    "ttft_p90_ms": 171.0650697350502,
+    "ttft_p99_ms": 174.58250373601913,
+    "tpot_avg_ms": 9.356295023903703,
+    "tpot_p50_ms": 9.156377026529022,
+    "tpot_p90_ms": 9.974413071617935,
+    "tpot_p99_ms": 9.985304691574791,
+    "e2e_avg_ms": 431.5854128450155,
+    "e2e_p50_ms": 421.9683036208153,
+    "e2e_p90_ms": 472.5809618830681,
+    "e2e_p99_ms": 476.3374626636505,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 2.1758724972605705,
+    "req_per_s": 9.191715059214202,
+    "output_tok_per_s": 312.51831201328287,
+    "total_tok_per_s": 5018.676422330955,
+    "ttft_avg_ms": 120.57634443044662,
+    "ttft_p50_ms": 119.05220150947571,
+    "ttft_p90_ms": 157.08938241004944,
+    "ttft_p99_ms": 160.66920012235641,
+    "tpot_avg_ms": 9.361305347446239,
+    "tpot_p50_ms": 9.164108697212104,
+    "tpot_p90_ms": 9.970844920837518,
+    "tpot_p99_ms": 9.97839213320703,
+    "e2e_avg_ms": 429.4994208961725,
+    "e2e_p50_ms": 422.4698320031166,
+    "e2e_p90_ms": 459.9017724394798,
+    "e2e_p99_ms": 463.3311629295349,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 2.1805716156959534,
+    "req_per_s": 9.17190696973132,
+    "output_tok_per_s": 311.8448369708649,
+    "total_tok_per_s": 5007.8612054733,
+    "ttft_avg_ms": 121.5345274657011,
+    "ttft_p50_ms": 119.26133185625076,
+    "ttft_p90_ms": 163.13689202070236,
+    "ttft_p99_ms": 163.7999340891838,
+    "tpot_avg_ms": 9.359425204721365,
+    "tpot_p50_ms": 9.156524683489945,
+    "tpot_p90_ms": 9.97340227618362,
+    "tpot_p99_ms": 9.974145753817126,
+    "e2e_avg_ms": 430.3955592215061,
+    "e2e_p50_ms": 422.84175008535385,
+    "e2e_p90_ms": 465.60750156641006,
+    "e2e_p99_ms": 467.83412247896194,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 680,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 3.888152092695236,
+    "req_per_s": 5.143831702873578,
+    "output_tok_per_s": 167.9461050988223,
+    "total_tok_per_s": 10702.513432583908,
+    "ttft_avg_ms": 333.06496627628803,
+    "ttft_p50_ms": 270.60819417238235,
+    "ttft_p90_ms": 363.52313309907913,
+    "ttft_p99_ms": 962.1911197900772,
+    "tpot_avg_ms": 13.798683248460293,
+    "tpot_p50_ms": 12.059131264686584,
+    "tpot_p90_ms": 15.57819161451224,
+    "tpot_p99_ms": 32.99225494265556,
+    "e2e_avg_ms": 769.8045641183853,
+    "e2e_p50_ms": 670.7354485988617,
+    "e2e_p90_ms": 1278.641752898693,
+    "e2e_p99_ms": 1375.030055642128,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 653,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 3.3361598029732704,
+    "req_per_s": 5.994916665015714,
+    "output_tok_per_s": 195.73402911276307,
+    "total_tok_per_s": 12473.323359064945,
+    "ttft_avg_ms": 277.07009837031364,
+    "ttft_p50_ms": 270.7739993929863,
+    "ttft_p90_ms": 363.73140662908554,
+    "ttft_p99_ms": 403.6446735262871,
+    "tpot_avg_ms": 12.062625045126135,
+    "tpot_p50_ms": 12.049017598231632,
+    "tpot_p90_ms": 14.631093045075735,
+    "tpot_p99_ms": 15.589003084283886,
+    "e2e_avg_ms": 659.2863269150257,
+    "e2e_p50_ms": 667.7912846207619,
+    "e2e_p90_ms": 777.8304368257523,
+    "e2e_p99_ms": 819.7697103023529,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 653,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 3.343787908554077,
+    "req_per_s": 5.981240601066834,
+    "output_tok_per_s": 195.28750562483214,
+    "total_tok_per_s": 12444.868256609709,
+    "ttft_avg_ms": 276.02502405643463,
+    "ttft_p50_ms": 273.522786796093,
+    "ttft_p90_ms": 364.96586352586746,
+    "ttft_p99_ms": 405.01370280981064,
+    "tpot_avg_ms": 12.143097593251502,
+    "tpot_p50_ms": 12.04267218708992,
+    "tpot_p90_ms": 14.645505448182423,
+    "tpot_p99_ms": 16.365121259833828,
+    "e2e_avg_ms": 660.905883461237,
+    "e2e_p50_ms": 668.6999350786209,
+    "e2e_p90_ms": 754.014402627945,
+    "e2e_p99_ms": 822.1873044967651,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 653,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 8.900184638798237,
+    "req_per_s": 2.247144392130334,
+    "output_tok_per_s": 69.66147615604035,
+    "total_tok_per_s": 18478.268336487738,
+    "ttft_avg_ms": 895.6299483776093,
+    "ttft_p50_ms": 925.7824271917343,
+    "ttft_p90_ms": 1125.808760523796,
+    "ttft_p99_ms": 1606.764942407608,
+    "tpot_avg_ms": 28.993192774554096,
+    "tpot_p50_ms": 29.68540365497271,
+    "tpot_p90_ms": 40.83247159918149,
+    "tpot_p99_ms": 40.88838001092275,
+    "e2e_avg_ms": 1765.425731614232,
+    "e2e_p50_ms": 1749.0756437182426,
+    "e2e_p90_ms": 1839.0418216586113,
+    "e2e_p99_ms": 2472.7524369955063,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 8.934869155287743,
+    "req_per_s": 2.238421139963063,
+    "output_tok_per_s": 69.39105533885495,
+    "total_tok_per_s": 18406.53703391627,
+    "ttft_avg_ms": 933.6670316755772,
+    "ttft_p50_ms": 1049.0221306681633,
+    "ttft_p90_ms": 1127.2425130009651,
+    "ttft_p99_ms": 1601.3324484229088,
+    "tpot_avg_ms": 27.95774072408676,
+    "tpot_p50_ms": 29.711594184239704,
+    "tpot_p90_ms": 40.84492822488149,
+    "tpot_p99_ms": 40.85874184966087,
+    "e2e_avg_ms": 1772.39925339818,
+    "e2e_p50_ms": 1757.8421980142593,
+    "e2e_p90_ms": 1817.367248237133,
+    "e2e_p99_ms": 2309.421166777611,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs4__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 4,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 20,
+    "ok_requests": 20,
+    "failed_requests": 0,
+    "wall_time_s": 8.943248577415943,
+    "req_per_s": 2.2363238399193404,
+    "output_tok_per_s": 69.32603903749956,
+    "total_tok_per_s": 18389.290935656736,
+    "ttft_avg_ms": 927.2085212171078,
+    "ttft_p50_ms": 970.8370417356491,
+    "ttft_p90_ms": 1128.543145954609,
+    "ttft_p99_ms": 1613.403007388115,
+    "tpot_avg_ms": 28.234343441824116,
+    "tpot_p50_ms": 29.72907995184263,
+    "tpot_p90_ms": 40.84017972151439,
+    "tpot_p99_ms": 40.92523033420245,
+    "e2e_avg_ms": 1774.2388244718313,
+    "e2e_p50_ms": 1758.28368216753,
+    "e2e_p90_ms": 1843.801572918892,
+    "e2e_p99_ms": 2323.331758379936,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 620,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 1.9702708274126053,
+    "req_per_s": 20.30177752391975,
+    "output_tok_per_s": 598.9024369556327,
+    "total_tok_per_s": 3197.5299600173607,
+    "ttft_avg_ms": 107.42919109761715,
+    "ttft_p50_ms": 112.47611045837402,
+    "ttft_p90_ms": 119.26796287298203,
+    "ttft_p99_ms": 126.13184005022049,
+    "tpot_avg_ms": 9.686272680245597,
+    "tpot_p50_ms": 9.662124103513259,
+    "tpot_p90_ms": 9.77034096060128,
+    "tpot_p99_ms": 11.005445030228845,
+    "e2e_avg_ms": 383.6152233183384,
+    "e2e_p50_ms": 389.5275145769119,
+    "e2e_p90_ms": 400.295190513134,
+    "e2e_p99_ms": 410.37334501743317,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1180,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 1.9912368133664131,
+    "req_per_s": 20.088017523327842,
+    "output_tok_per_s": 583.5569090526739,
+    "total_tok_per_s": 3154.8231520386375,
+    "ttft_avg_ms": 107.39300474524498,
+    "ttft_p50_ms": 109.12729799747467,
+    "ttft_p90_ms": 126.18014216423035,
+    "ttft_p99_ms": 134.96485352516174,
+    "tpot_avg_ms": 9.848542539295794,
+    "tpot_p50_ms": 9.72967903161871,
+    "tpot_p90_ms": 10.209002628408628,
+    "tpot_p99_ms": 11.20022808512052,
+    "e2e_avg_ms": 383.85262079536915,
+    "e2e_p50_ms": 392.61896908283234,
+    "e2e_p90_ms": 409.3979075551033,
+    "e2e_p99_ms": 415.07068276405334,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1162,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 1.942646861076355,
+    "req_per_s": 20.590463867343008,
+    "output_tok_per_s": 585.283935429225,
+    "total_tok_per_s": 3220.86331044913,
+    "ttft_avg_ms": 100.25780852884054,
+    "ttft_p50_ms": 104.36690598726273,
+    "ttft_p90_ms": 128.36892157793045,
+    "ttft_p99_ms": 138.71793448925018,
+    "tpot_avg_ms": 10.004679288158473,
+    "tpot_p50_ms": 9.895448088645935,
+    "tpot_p90_ms": 10.252319276332855,
+    "tpot_p99_ms": 11.036073853229654,
+    "e2e_avg_ms": 374.7968129813671,
+    "e2e_p50_ms": 367.3478811979294,
+    "e2e_p90_ms": 409.0161994099617,
+    "e2e_p99_ms": 420.97257822752,
+    "prompt_tokens_total": 5120,
+    "output_tokens_total": 1137,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 2.7360718697309494,
+    "req_per_s": 14.619499013355005,
+    "output_tok_per_s": 497.0629664540702,
+    "total_tok_per_s": 7982.246461291833,
+    "ttft_avg_ms": 180.1398079842329,
+    "ttft_p50_ms": 194.58196312189102,
+    "ttft_p90_ms": 222.0643013715744,
+    "ttft_p99_ms": 250.99244713783264,
+    "tpot_avg_ms": 10.88627018598896,
+    "tpot_p50_ms": 11.65332171049985,
+    "tpot_p90_ms": 12.75353223988504,
+    "tpot_p99_ms": 12.938998413808418,
+    "e2e_avg_ms": 539.3867241218686,
+    "e2e_p50_ms": 534.834623336792,
+    "e2e_p90_ms": 567.564345896244,
+    "e2e_p99_ms": 574.4859650731087,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 2.7396919801831245,
+    "req_per_s": 14.600181439858925,
+    "output_tok_per_s": 496.40616895520344,
+    "total_tok_per_s": 7971.6990661629725,
+    "ttft_avg_ms": 180.25233950465918,
+    "ttft_p50_ms": 192.10275262594223,
+    "ttft_p90_ms": 213.18504959344864,
+    "ttft_p99_ms": 259.4069838523865,
+    "tpot_avg_ms": 10.915203115931064,
+    "tpot_p50_ms": 11.640884885282226,
+    "tpot_p90_ms": 12.803100726821205,
+    "tpot_p99_ms": 12.964944044748941,
+    "e2e_avg_ms": 540.4540423303843,
+    "e2e_p50_ms": 535.3128165006638,
+    "e2e_p90_ms": 574.7896134853363,
+    "e2e_p99_ms": 583.9307680726051,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 2.7523183450102806,
+    "req_per_s": 14.53320255359145,
+    "output_tok_per_s": 494.1288868221093,
+    "total_tok_per_s": 7935.128594260931,
+    "ttft_avg_ms": 183.75980108976364,
+    "ttft_p50_ms": 196.253702044487,
+    "ttft_p90_ms": 225.57470947504044,
+    "ttft_p99_ms": 253.69549542665482,
+    "tpot_avg_ms": 10.869664727061084,
+    "tpot_p50_ms": 11.661101697069226,
+    "tpot_p90_ms": 12.840614851677056,
+    "tpot_p99_ms": 12.959575336990934,
+    "e2e_avg_ms": 542.4587370827794,
+    "e2e_p50_ms": 543.2303175330162,
+    "e2e_p90_ms": 567.1934932470322,
+    "e2e_p99_ms": 574.6901854872704,
+    "prompt_tokens_total": 20480,
+    "output_tokens_total": 1360,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.1041310131549835,
+    "req_per_s": 7.836789435245131,
+    "output_tok_per_s": 255.87117506075353,
+    "total_tok_per_s": 16305.615938442781,
+    "ttft_avg_ms": 364.5725131034851,
+    "ttft_p50_ms": 347.6519361138344,
+    "ttft_p90_ms": 492.45811253786087,
+    "ttft_p99_ms": 761.7998346686363,
+    "tpot_avg_ms": 20.37339051112984,
+    "tpot_p50_ms": 20.80008229522994,
+    "tpot_p90_ms": 24.649847863298472,
+    "tpot_p99_ms": 27.651779353618622,
+    "e2e_avg_ms": 1010.5012133717537,
+    "e2e_p50_ms": 1010.5276852846146,
+    "e2e_p90_ms": 1150.0474140048027,
+    "e2e_p99_ms": 1482.2407513856888,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1306,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.103550381958485,
+    "req_per_s": 7.837681027193078,
+    "output_tok_per_s": 255.900285537854,
+    "total_tok_per_s": 16307.471029229277,
+    "ttft_avg_ms": 364.23610113561153,
+    "ttft_p50_ms": 347.67353534698486,
+    "ttft_p90_ms": 492.93284863233566,
+    "ttft_p99_ms": 764.5217627286911,
+    "tpot_avg_ms": 20.375484456731513,
+    "tpot_p50_ms": 20.78379081054167,
+    "tpot_p90_ms": 24.60790109453779,
+    "tpot_p99_ms": 27.715229739745457,
+    "e2e_avg_ms": 1010.2176187559961,
+    "e2e_p50_ms": 1011.0330209136009,
+    "e2e_p90_ms": 1150.6257057189941,
+    "e2e_p99_ms": 1484.4233840703964,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1306,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 5.095034167170525,
+    "req_per_s": 7.850781503632898,
+    "output_tok_per_s": 256.3280160936141,
+    "total_tok_per_s": 16334.728535533788,
+    "ttft_avg_ms": 362.86386251449585,
+    "ttft_p50_ms": 347.4373444914818,
+    "ttft_p90_ms": 492.1323210000992,
+    "ttft_p99_ms": 757.7992305159569,
+    "tpot_avg_ms": 20.371134545315396,
+    "tpot_p50_ms": 20.791366470582556,
+    "tpot_p90_ms": 24.606331957109045,
+    "tpot_p99_ms": 27.689662079016365,
+    "e2e_avg_ms": 1008.704762533307,
+    "e2e_p50_ms": 1010.3736817836761,
+    "e2e_p90_ms": 1149.5117768645287,
+    "e2e_p99_ms": 1476.4520972967148,
+    "prompt_tokens_total": 81920,
+    "output_tokens_total": 1306,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 16.490096285939217,
+    "req_per_s": 2.4256983892875885,
+    "output_tok_per_s": 75.25729252764742,
+    "total_tok_per_s": 19946.578497571572,
+    "ttft_avg_ms": 1182.687490992248,
+    "ttft_p50_ms": 1078.228384256363,
+    "ttft_p90_ms": 1745.6702962517738,
+    "ttft_p99_ms": 3218.0331870913506,
+    "tpot_avg_ms": 69.4018973406124,
+    "tpot_p50_ms": 71.8973696231842,
+    "tpot_p90_ms": 87.78146182497343,
+    "tpot_p99_ms": 89.58631753921509,
+    "e2e_avg_ms": 3266.61120057106,
+    "e2e_p50_ms": 3237.301617860794,
+    "e2e_p90_ms": 3815.059535205364,
+    "e2e_p99_ms": 5354.307763278484,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1241,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 16.418575279414654,
+    "req_per_s": 2.436264981539011,
+    "output_tok_per_s": 75.58512105224781,
+    "total_tok_per_s": 20033.467849819823,
+    "ttft_avg_ms": 1165.3991410508752,
+    "ttft_p50_ms": 1079.8454284667969,
+    "ttft_p90_ms": 1650.7712081074715,
+    "ttft_p99_ms": 3127.8370022773743,
+    "tpot_avg_ms": 69.49352683078858,
+    "tpot_p50_ms": 71.95641895135243,
+    "tpot_p90_ms": 87.90839513142903,
+    "tpot_p99_ms": 89.64927171667416,
+    "e2e_avg_ms": 3252.0736860111356,
+    "e2e_p50_ms": 3239.959552884102,
+    "e2e_p90_ms": 3722.4666327238083,
+    "e2e_p99_ms": 5268.3084309101105,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1241,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs8__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 8,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 40,
+    "ok_requests": 40,
+    "failed_requests": 0,
+    "wall_time_s": 16.433327734470367,
+    "req_per_s": 2.434077908401744,
+    "output_tok_per_s": 75.5172671081641,
+    "total_tok_per_s": 20015.48349273525,
+    "ttft_avg_ms": 1166.8773734942079,
+    "ttft_p50_ms": 1081.1617597937584,
+    "ttft_p90_ms": 1648.84552359581,
+    "ttft_p99_ms": 3130.9660151600838,
+    "tpot_avg_ms": 69.54631741789561,
+    "tpot_p50_ms": 72.0450647175312,
+    "tpot_p90_ms": 87.9416860640049,
+    "tpot_p99_ms": 89.75309282541275,
+    "e2e_avg_ms": 3255.1377419382334,
+    "e2e_p50_ms": 3244.1463321447372,
+    "e2e_p90_ms": 3722.007140517235,
+    "e2e_p99_ms": 5271.099783480167,
+    "prompt_tokens_total": 327680,
+    "output_tokens_total": 1241,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt128__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 2.6281522065401077,
+    "req_per_s": 30.439637324246856,
+    "output_tok_per_s": 915.0915970601711,
+    "total_tok_per_s": 4811.365174563769,
+    "ttft_avg_ms": 195.6348530948162,
+    "ttft_p50_ms": 198.25659692287445,
+    "ttft_p90_ms": 208.23954790830612,
+    "ttft_p99_ms": 217.39398688077927,
+    "tpot_avg_ms": 10.595727812006386,
+    "tpot_p50_ms": 10.464732759985429,
+    "tpot_p90_ms": 10.895850586480108,
+    "tpot_p99_ms": 12.164999544620514,
+    "e2e_avg_ms": 503.6651857197285,
+    "e2e_p50_ms": 503.799244761467,
+    "e2e_p90_ms": 518.3979347348213,
+    "e2e_p99_ms": 521.9999328255653,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2405,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt128__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 2.624298132956028,
+    "req_per_s": 30.484341316010248,
+    "output_tok_per_s": 916.435510812558,
+    "total_tok_per_s": 4818.43119926187,
+    "ttft_avg_ms": 194.46907732635736,
+    "ttft_p50_ms": 197.37163186073303,
+    "ttft_p90_ms": 206.9508135318756,
+    "ttft_p99_ms": 212.60272711515427,
+    "tpot_avg_ms": 10.625376284079648,
+    "tpot_p50_ms": 10.492045560787464,
+    "tpot_p90_ms": 10.804814511332017,
+    "tpot_p99_ms": 12.034411480029425,
+    "e2e_avg_ms": 503.3607020042836,
+    "e2e_p50_ms": 503.0500292778015,
+    "e2e_p90_ms": 515.4251903295517,
+    "e2e_p99_ms": 523.0589732527733,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2405,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt128__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 128,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 2.6304887533187866,
+    "req_per_s": 30.41259914115469,
+    "output_tok_per_s": 914.2787616809628,
+    "total_tok_per_s": 4807.091451748763,
+    "ttft_avg_ms": 195.16935432329774,
+    "ttft_p50_ms": 200.61154663562775,
+    "ttft_p90_ms": 212.01054006814957,
+    "ttft_p99_ms": 218.95035356283188,
+    "tpot_avg_ms": 10.649553467680153,
+    "tpot_p50_ms": 10.530062533658127,
+    "tpot_p90_ms": 11.0375151552003,
+    "tpot_p99_ms": 12.05626701315244,
+    "e2e_avg_ms": 504.75688176229596,
+    "e2e_p50_ms": 506.9616809487343,
+    "e2e_p90_ms": 522.327832877636,
+    "e2e_p99_ms": 530.7733118534088,
+    "prompt_tokens_total": 10240,
+    "output_tokens_total": 2405,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt512__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 3.741980105638504,
+    "req_per_s": 21.37905540423748,
+    "output_tok_per_s": 726.8878837440743,
+    "total_tok_per_s": 11672.964250713665,
+    "ttft_avg_ms": 284.52563965693116,
+    "ttft_p50_ms": 315.20652770996094,
+    "ttft_p90_ms": 392.7314803004265,
+    "ttft_p99_ms": 438.77772986888885,
+    "tpot_avg_ms": 13.69263572674809,
+    "tpot_p50_ms": 14.735723535219828,
+    "tpot_p90_ms": 17.197261705543056,
+    "tpot_p99_ms": 18.331972712820225,
+    "e2e_avg_ms": 736.3826186396182,
+    "e2e_p50_ms": 728.3480241894722,
+    "e2e_p90_ms": 770.7922905683517,
+    "e2e_p99_ms": 775.8117318153381,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt512__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 3.7530012354254723,
+    "req_per_s": 21.31627329212177,
+    "output_tok_per_s": 724.7532919321402,
+    "total_tok_per_s": 11638.685217498487,
+    "ttft_avg_ms": 284.52754504978657,
+    "ttft_p50_ms": 301.2912943959236,
+    "ttft_p90_ms": 392.64342933893204,
+    "ttft_p99_ms": 437.0579198002815,
+    "tpot_avg_ms": 13.728957516000126,
+    "tpot_p50_ms": 12.981387250351183,
+    "tpot_p90_ms": 17.208126006704386,
+    "tpot_p99_ms": 18.33790405230089,
+    "e2e_avg_ms": 737.5831430777907,
+    "e2e_p50_ms": 730.1773577928543,
+    "e2e_p90_ms": 770.2082693576813,
+    "e2e_p99_ms": 775.8931741118431,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt512__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 512,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 3.7396955266594887,
+    "req_per_s": 21.392115863362974,
+    "output_tok_per_s": 727.3319393543411,
+    "total_tok_per_s": 11680.095261396184,
+    "ttft_avg_ms": 281.9127041846514,
+    "ttft_p50_ms": 300.60815811157227,
+    "ttft_p90_ms": 390.86316525936127,
+    "ttft_p99_ms": 437.1180534362793,
+    "tpot_avg_ms": 13.745989760553295,
+    "tpot_p50_ms": 13.212126764384184,
+    "tpot_p90_ms": 17.21160181544044,
+    "tpot_p99_ms": 18.318416042761367,
+    "e2e_avg_ms": 735.5303662829101,
+    "e2e_p50_ms": 731.6838726401329,
+    "e2e_p90_ms": 769.220195710659,
+    "e2e_p99_ms": 773.4239175915718,
+    "prompt_tokens_total": 40960,
+    "output_tokens_total": 2720,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt2048__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 8.817681856453419,
+    "req_per_s": 9.072679339349287,
+    "output_tok_per_s": 297.58388233065665,
+    "total_tok_per_s": 18878.431169317995,
+    "ttft_avg_ms": 552.2549283690751,
+    "ttft_p50_ms": 460.6640115380287,
+    "ttft_p90_ms": 840.8483639359474,
+    "ttft_p99_ms": 1470.8136767148972,
+    "tpot_avg_ms": 37.38849731640199,
+    "tpot_p50_ms": 39.61498546414077,
+    "tpot_p90_ms": 43.8785528143247,
+    "tpot_p99_ms": 49.88386183977127,
+    "e2e_avg_ms": 1740.7404784113169,
+    "e2e_p50_ms": 1735.1460233330727,
+    "e2e_p90_ms": 2189.3705800175667,
+    "e2e_p99_ms": 2737.166240811348,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2624,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt2048__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 8.83191442489624,
+    "req_per_s": 9.058058779927531,
+    "output_tok_per_s": 297.10432798162304,
+    "total_tok_per_s": 18848.008709273206,
+    "ttft_avg_ms": 554.5764295384288,
+    "ttft_p50_ms": 462.2434824705124,
+    "ttft_p90_ms": 846.7758446931839,
+    "ttft_p99_ms": 1480.4752096533775,
+    "tpot_avg_ms": 37.39985345183716,
+    "tpot_p50_ms": 39.60311063565314,
+    "tpot_p90_ms": 43.87589702100465,
+    "tpot_p99_ms": 49.91666028896967,
+    "e2e_avg_ms": 1743.4138486161828,
+    "e2e_p50_ms": 1737.6092001795769,
+    "e2e_p90_ms": 2198.7195312976837,
+    "e2e_p99_ms": 2745.938666164875,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2624,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt2048__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 2048,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 8.867131516337395,
+    "req_per_s": 9.02208339332767,
+    "output_tok_per_s": 295.81155925873094,
+    "total_tok_per_s": 18773.038348793798,
+    "ttft_avg_ms": 563.4269625879824,
+    "ttft_p50_ms": 461.2306281924248,
+    "ttft_p90_ms": 910.1865068078041,
+    "ttft_p99_ms": 1463.1625637412071,
+    "tpot_avg_ms": 37.23378271596921,
+    "tpot_p50_ms": 38.95691881577174,
+    "tpot_p90_ms": 44.14866051890633,
+    "tpot_p99_ms": 50.206366926431656,
+    "e2e_avg_ms": 1744.908608775586,
+    "e2e_p50_ms": 1742.4433082342148,
+    "e2e_p90_ms": 2259.29643958807,
+    "e2e_p99_ms": 2641.8548226356506,
+    "prompt_tokens_total": 163840,
+    "output_tokens_total": 2623,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt8192__gen64",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 64,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 32.286712020635605,
+    "req_per_s": 2.47779953402716,
+    "output_tok_per_s": 76.44011562473789,
+    "total_tok_per_s": 20374.57389837523,
+    "ttft_avg_ms": 3354.824131447822,
+    "ttft_p50_ms": 3299.0404069423676,
+    "ttft_p90_ms": 3681.3290491700172,
+    "ttft_p99_ms": 5981.7046374082565,
+    "tpot_avg_ms": 97.30193521206577,
+    "tpot_p50_ms": 102.45846534768741,
+    "tpot_p90_ms": 102.81957015395164,
+    "tpot_p99_ms": 102.86115556955338,
+    "e2e_avg_ms": 6258.217266295105,
+    "e2e_p50_ms": 6369.617447257042,
+    "e2e_p90_ms": 6757.827788591385,
+    "e2e_p99_ms": 9055.412620306015,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2468,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt8192__gen256",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 256,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 32.36921405792236,
+    "req_per_s": 2.471484165690455,
+    "output_tok_per_s": 76.24528651155053,
+    "total_tok_per_s": 20322.64357184776,
+    "ttft_avg_ms": 3362.6787949353456,
+    "ttft_p50_ms": 3307.390548288822,
+    "ttft_p90_ms": 3692.891463637352,
+    "ttft_p99_ms": 5991.618178784847,
+    "tpot_avg_ms": 97.56831289475991,
+    "tpot_p50_ms": 102.79166822632153,
+    "tpot_p90_ms": 103.04249227046967,
+    "tpot_p99_ms": 103.36614102125168,
+    "e2e_avg_ms": 6274.032159242779,
+    "e2e_p50_ms": 6388.020761311054,
+    "e2e_p90_ms": 6777.949720621109,
+    "e2e_p99_ms": 9075.641006231308,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2468,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  },
+  {
+    "run_id": "20260608_082503_qwen35-sglang-vllm",
+    "case_id": "qwen3.5-4b__vllm-gpu7__bs16__prompt8192__gen512",
+    "model_id": "qwen3.5-4b",
+    "model_name": "Qwen/Qwen3.5-4B",
+    "engine_id": "vllm-gpu7",
+    "engine": "vllm",
+    "engine_type": "openai_chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "gpu_ids": "7",
+    "batch_size": 16,
+    "prompt_len": 8192,
+    "max_tokens": 512,
+    "repeat_batches": 5,
+    "total_requests": 80,
+    "ok_requests": 80,
+    "failed_requests": 0,
+    "wall_time_s": 32.42998443543911,
+    "req_per_s": 2.4668528644921865,
+    "output_tok_per_s": 76.10241086958396,
+    "total_tok_per_s": 20284.561076789578,
+    "ttft_avg_ms": 3371.96154166013,
+    "ttft_p50_ms": 3310.630612075329,
+    "ttft_p90_ms": 3697.1479281783104,
+    "ttft_p99_ms": 6034.610256552696,
+    "tpot_avg_ms": 97.68005078141061,
+    "tpot_p50_ms": 102.91499892870586,
+    "tpot_p90_ms": 103.14833571513495,
+    "tpot_p99_ms": 103.19213792681694,
+    "e2e_avg_ms": 6286.6475264541805,
+    "e2e_p50_ms": 6396.213389933109,
+    "e2e_p90_ms": 6785.6610044837,
+    "e2e_p99_ms": 9124.118752777576,
+    "prompt_tokens_total": 655360,
+    "output_tokens_total": 2468,
+    "gpu_mem_start_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_mib": {
+      "7": 35726
+    },
+    "gpu_mem_end_mib": {
+      "7": 35726
+    },
+    "gpu_mem_peak_delta_mib": {
+      "7": 0
+    },
+    "errors": ""
+  }
+]
