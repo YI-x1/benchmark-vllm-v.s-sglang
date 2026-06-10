@@ -503,3 +503,146 @@ benchmark_results/runs/<run_id>/
 - `summary.json`：case 聚合结果的 JSON 版本，方便 Canvas 或其他程序消费。
 
 这种结构相比旧脚本的单个 CSV/JSON 更适合入库复用：`run.json` 对应一次实验，`cases.jsonl` 对应实验矩阵中的配置点，`requests.jsonl` 和 `gpu_samples.jsonl` 保留了后续做统计分析、异常诊断和可视化所需的原始明细。
+
+## 13. vLLM Prefix Cache 与 Chunked Prefill 实验
+
+新的结构化 runner 支持按请求生成 prompt 场景、warmup wave、vLLM prefix cache counter 差分，以及可选的 `/reset_prefix_cache`。相关配置文件是：
+
+```text
+/nfs100/xiaoyixiao/benchmarks/configs/qwen35_vllm_prefix_cache.py
+/nfs100/xiaoyixiao/benchmarks/configs/qwen35_vllm_chunked_prefill.py
+```
+
+### 13.1 Prefix cache on/off
+
+同一份配置通过 `VLLM_PREFIX_CACHE_MODE` 选择本次 run 记录为 `on` 还是 `off`。启动 vLLM 时必须使用匹配的开关。
+
+Prefix cache 开启：
+
+```bash
+cd /nfs100/xiaoyixiao
+source .venvs/vllm/bin/activate
+export CUDA_VISIBLE_DEVICES=7
+export HF_HOME=/nfs100/xiaoyixiao/.cache/huggingface
+export NO_PROXY=127.0.0.1,localhost
+export no_proxy=127.0.0.1,localhost
+
+vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B \
+  --served-model-name Qwen/Qwen3.5-4B \
+  --host 0.0.0.0 \
+  --port 8000 \
+  --trust-remote-code \
+  --max-model-len 32768 \
+  --gpu-memory-utilization 0.80 \
+  --enable-prefix-caching \
+  --enable-chunked-prefill
+```
+
+运行 benchmark：
+
+```bash
+cd /nfs100/xiaoyixiao
+source .venvs/opencompass/bin/activate
+export VLLM_PREFIX_CACHE_MODE=on
+export NO_PROXY=127.0.0.1,localhost
+export no_proxy=127.0.0.1,localhost
+
+python benchmarks/serving_benchmark.py \
+  benchmarks/configs/qwen35_vllm_prefix_cache.py
+```
+
+Prefix cache 关闭时，先停止上面的 vLLM 服务，再用 `--no-enable-prefix-caching` 重启，并把 benchmark 环境变量改成 `off`：
+
+```bash
+vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B \
+  --served-model-name Qwen/Qwen3.5-4B \
+  --host 0.0.0.0 \
+  --port 8000 \
+  --trust-remote-code \
+  --max-model-len 32768 \
+  --gpu-memory-utilization 0.80 \
+  --no-enable-prefix-caching \
+  --enable-chunked-prefill
+```
+
+```bash
+export VLLM_PREFIX_CACHE_MODE=off
+
+python benchmarks/serving_benchmark.py \
+  benchmarks/configs/qwen35_vllm_prefix_cache.py
+```
+
+这个配置包含三种 prompt 场景：
+
+- `shared-prefix`：共享一段系统提示/历史上下文，后缀按请求变化，用来模拟共享 system prompt 或多轮对话历史。
+- `unique-prefix`：每个请求从开头就不同，作为 prefix cache 对照组。
+- `identical`：保留旧 runner 的完全相同 prompt 行为，便于和历史数据对齐。
+
+### 13.2 Chunked prefill on/off
+
+Chunked prefill 实验使用长 prompt，并默认用 `unique_prefix` 场景降低 prefix cache 对 TTFT 的干扰。同样先重启 vLLM，再运行同一份配置。
+
+开启 chunked prefill：
+
+```bash
+vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B \
+  --served-model-name Qwen/Qwen3.5-4B \
+  --host 0.0.0.0 \
+  --port 8000 \
+  --trust-remote-code \
+  --max-model-len 32768 \
+  --gpu-memory-utilization 0.80 \
+  --enable-prefix-caching \
+  --enable-chunked-prefill
+```
+
+```bash
+export VLLM_CHUNKED_PREFILL_MODE=on
+
+python benchmarks/serving_benchmark.py \
+  benchmarks/configs/qwen35_vllm_chunked_prefill.py
+```
+
+关闭 chunked prefill：
+
+```bash
+vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B \
+  --served-model-name Qwen/Qwen3.5-4B \
+  --host 0.0.0.0 \
+  --port 8000 \
+  --trust-remote-code \
+  --max-model-len 32768 \
+  --gpu-memory-utilization 0.80 \
+  --no-enable-prefix-caching \
+  --no-enable-chunked-prefill
+```
+
+注意：Qwen3.5 这类带 Mamba/GDN 组件的模型在 vLLM 中如果开启 prefix caching，会默认使用 `mamba_cache_mode=align`；该模式要求 chunked prefill。因此本实验关闭 chunked prefill 时也关闭 prefix caching，避免服务启动阶段校验失败。
+
+```bash
+export VLLM_CHUNKED_PREFILL_MODE=off
+
+python benchmarks/serving_benchmark.py \
+  benchmarks/configs/qwen35_vllm_chunked_prefill.py
+```
+
+### 13.3 新增结果字段
+
+`cases.jsonl`、`summary.csv` 和 `summary.json` 增加了这些字段：
+
+- `prompt_scenario_id`：本 case 使用的 prompt 场景。
+- `shared_prefix_tokens`：理论共享前缀 token 数；`unique_prefix` 为 `0`。
+- `warmup_requests`：进入正式计时前用于预热或建 cache 的请求数。
+- `cache_reset`：本 case 是否成功调用 vLLM `/reset_prefix_cache`。
+- `prefix_cache_queries_delta`：正式 measured wave 期间 vLLM 查询 prefix cache 的 token 数增量。
+- `prefix_cache_hits_delta`：正式 measured wave 期间命中的 cached token 数增量。
+- `prefix_cache_hit_rate`：`prefix_cache_hits_delta / prefix_cache_queries_delta`，按 token 计。
+- `metrics_error`：读取 `/metrics` 或 reset cache 失败时的诊断信息。
+
+`requests.jsonl` 增加：
+
+- `batch_index` 和 `request_index_in_batch`：定位请求属于哪个 wave。
+- `is_warmup`：区分 warmup 请求和正式 measured 请求。
+- `prompt_scenario_id`：便于按 prompt 场景过滤请求明细。
+
+TTFT、TPOT、E2E、吞吐和 GPU memory 的含义保持不变；case 级吞吐和延迟只统计 `is_warmup=false` 的正式请求。prefix cache counter 也是在 warmup 之后、正式请求之前采样一次，在正式请求完成后再采样一次，因此表示 measured wave 的 cache 命中情况。

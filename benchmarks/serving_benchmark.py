@@ -22,6 +22,7 @@ import sys
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict, dataclass, field
@@ -102,13 +103,24 @@ class RunSettings:
     name: str
     output_dir: Path
     repeat_batches: int = 3
+    warmup_batches: int = 0
     timeout_s: float = 300.0
     mem_interval_s: float = 0.2
     disable_thinking: bool = True
     temperature: float = 0.0
     health_check: bool = True
+    reset_prefix_cache: bool = False
+    collect_server_metrics: bool = True
     request_headers: dict[str, str] = field(default_factory=dict)
     extra_body: dict[str, Any] = field(default_factory=dict)
+
+
+@dataclass(frozen=True)
+class PromptScenario:
+    id: str
+    mode: str = "identical"
+    shared_prefix_tokens: int | None = None
+    metadata: dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -116,6 +128,7 @@ class PromptSettings:
     prefix: str
     unit: str
     question: str
+    scenarios: tuple[PromptScenario, ...] = field(default_factory=tuple)
 
 
 @dataclass
@@ -135,6 +148,10 @@ class RequestRecord:
     request_id: str
     model_id: str
     engine_id: str
+    prompt_scenario_id: str
+    batch_index: int
+    request_index_in_batch: int
+    is_warmup: bool
     ok: bool
     error: str
     ttft_s: float | None
@@ -167,10 +184,14 @@ class CaseSummary:
     engine_type: str
     base_url: str
     gpu_ids: str
+    prompt_scenario_id: str
+    shared_prefix_tokens: int
     batch_size: int
     prompt_len: int
     max_tokens: int
     repeat_batches: int
+    warmup_requests: int
+    cache_reset: bool
     total_requests: int
     ok_requests: int
     failed_requests: int
@@ -196,6 +217,10 @@ class CaseSummary:
     gpu_mem_peak_mib: dict[str, int]
     gpu_mem_end_mib: dict[str, int]
     gpu_mem_peak_delta_mib: dict[str, int]
+    prefix_cache_queries_delta: int | None
+    prefix_cache_hits_delta: int | None
+    prefix_cache_hit_rate: float | None
+    metrics_error: str
     errors: str
 
 
@@ -232,6 +257,72 @@ class TokenCounter:
         token_ids = self.tokenizer.encode(text, add_special_tokens=False)
         token_ids = token_ids[:target_tokens]
         return self.tokenizer.decode(token_ids, skip_special_tokens=True)
+
+    def truncate_to_tokens(self, text: str, target_tokens: int) -> str:
+        if self.tokenizer is None:
+            return text[: max(1, target_tokens * 2)]
+        token_ids = self.tokenizer.encode(text, add_special_tokens=False)
+        token_ids = token_ids[:target_tokens]
+        return self.tokenizer.decode(token_ids, skip_special_tokens=True)
+
+    def make_request_prompt(
+        self,
+        target_tokens: int,
+        prompt: PromptSettings,
+        scenario: PromptScenario,
+        request_index: int,
+    ) -> str:
+        if scenario.mode == "identical":
+            return self.make_prompt(target_tokens, prompt)
+
+        if scenario.mode == "unique_prefix":
+            text = (
+                f"请求编号：{request_index:05d}\n"
+                f"独立会话标识：session-{request_index:05d}\n"
+                f"{prompt.prefix}{prompt.unit}{prompt.question}"
+            )
+            while self.count(text) < target_tokens:
+                text += f"\n独立补充材料 {request_index:05d}：{prompt.unit}"
+            return self.truncate_to_tokens(text, target_tokens)
+
+        if scenario.mode == "shared_prefix":
+            default_shared = max(1, int(target_tokens * 0.75))
+            requested_shared = scenario.shared_prefix_tokens or default_shared
+            if target_tokens > 16:
+                shared_target = min(requested_shared, target_tokens - 16)
+            else:
+                shared_target = max(1, target_tokens // 2)
+            shared = self.make_prompt(shared_target, prompt)
+            text = (
+                shared
+                + f"\n\n对话轮次：{request_index:05d}\n"
+                + f"用户问题变体：请回答第 {request_index % 97} 个性能分析问题。"
+            )
+            while self.count(text) < target_tokens:
+                text += f"\n本轮新增信息 {request_index:05d}：{prompt.unit}"
+            return self.truncate_to_tokens(text, target_tokens)
+
+        raise ValueError(f"unsupported prompt scenario mode {scenario.mode!r}")
+
+    def shared_prefix_token_count(
+        self,
+        target_tokens: int,
+        prompt: PromptSettings,
+        scenario: PromptScenario,
+    ) -> int:
+        if scenario.mode == "identical":
+            return target_tokens
+        if scenario.mode == "unique_prefix":
+            return 0
+        if scenario.mode == "shared_prefix":
+            default_shared = max(1, int(target_tokens * 0.75))
+            requested_shared = scenario.shared_prefix_tokens or default_shared
+            if target_tokens > 16:
+                shared_target = min(requested_shared, target_tokens - 16)
+            else:
+                shared_target = max(1, target_tokens // 2)
+            return self.count(self.make_prompt(shared_target, prompt))
+        raise ValueError(f"unsupported prompt scenario mode {scenario.mode!r}")
 
 
 class GpuMemorySampler:
@@ -342,16 +433,21 @@ def parse_config(raw: dict[str, Any]) -> BenchmarkConfig:
         name=read_optional_str(run_raw, "name", "serving-benchmark"),
         output_dir=Path(read_optional_str(run_raw, "output_dir", "benchmark_results/runs")),
         repeat_batches=int(run_raw.get("repeat_batches", 3)),
+        warmup_batches=int(run_raw.get("warmup_batches", 0)),
         timeout_s=float(run_raw.get("timeout_s", 300)),
         mem_interval_s=float(run_raw.get("mem_interval_s", 0.2)),
         disable_thinking=bool(run_raw.get("disable_thinking", True)),
         temperature=float(run_raw.get("temperature", 0)),
         health_check=bool(run_raw.get("health_check", True)),
+        reset_prefix_cache=bool(run_raw.get("reset_prefix_cache", False)),
+        collect_server_metrics=bool(run_raw.get("collect_server_metrics", True)),
         request_headers=dict(run_raw.get("request_headers") or {}),
         extra_body=dict(run_raw.get("extra_body") or {}),
     )
     if run.repeat_batches <= 0:
         raise ValueError("run.repeat_batches must be positive")
+    if run.warmup_batches < 0:
+        raise ValueError("run.warmup_batches must be non-negative")
 
     models = [
         ModelConfig(
@@ -388,6 +484,39 @@ def parse_config(raw: dict[str, Any]) -> BenchmarkConfig:
         prompt_lens=tuple(read_int_list(matrix_raw, "prompt_lens")),
         gen_lens=tuple(read_int_list(matrix_raw, "gen_lens")),
     )
+    scenario_raw = prompt_raw.get("scenarios")
+    if scenario_raw is None:
+        scenarios = (PromptScenario(id="identical", mode="identical"),)
+    else:
+        if not isinstance(scenario_raw, list) or not scenario_raw:
+            raise TypeError("prompt.scenarios must be a non-empty list")
+        scenarios = tuple(
+            PromptScenario(
+                id=read_optional_str(item, "id", ""),
+                mode=read_optional_str(item, "mode", "identical"),
+                shared_prefix_tokens=(
+                    None
+                    if item.get("shared_prefix_tokens") is None
+                    else int(item["shared_prefix_tokens"])
+                ),
+                metadata=dict(item.get("metadata") or {}),
+            )
+            for item in scenario_raw
+        )
+    valid_modes = {"identical", "shared_prefix", "unique_prefix"}
+    for scenario in scenarios:
+        if not scenario.id:
+            raise ValueError("each prompt scenario must define id")
+        if scenario.mode not in valid_modes:
+            raise ValueError(
+                f"prompt scenario {scenario.id!r} uses unsupported mode {scenario.mode!r}"
+            )
+        if (
+            scenario.shared_prefix_tokens is not None
+            and scenario.shared_prefix_tokens <= 0
+        ):
+            raise ValueError("prompt scenario shared_prefix_tokens must be positive")
+
     prompt = PromptSettings(
         prefix=read_optional_str(
             prompt_raw,
@@ -405,6 +534,7 @@ def parse_config(raw: dict[str, Any]) -> BenchmarkConfig:
             "question",
             "\n\n问题：请用一句话概括材料的核心观点。",
         ),
+        scenarios=scenarios,
     )
     return BenchmarkConfig(
         run=run,
@@ -439,12 +569,83 @@ def check_models(engine: EngineConfig, timeout_s: float) -> None:
             raise RuntimeError(f"{engine.id} /models returned {resp.status}")
 
 
+def engine_root_url(engine: EngineConfig) -> str:
+    parsed = urllib.parse.urlsplit(engine.base_url)
+    path = parsed.path.rstrip("/")
+    if path.endswith("/v1"):
+        path = path[:-3]
+    return urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, path, "", "")).rstrip("/")
+
+
+def reset_prefix_cache(engine: EngineConfig, timeout_s: float) -> tuple[bool, str]:
+    if engine.engine.lower() != "vllm":
+        return False, ""
+    req = urllib.request.Request(
+        f"{engine_root_url(engine)}/reset_prefix_cache",
+        data=b"",
+        method="POST",
+    )
+    opener = no_proxy_opener()
+    try:
+        with opener.open(req, timeout=timeout_s) as resp:
+            if resp.status == 200:
+                return True, ""
+            return False, f"reset_prefix_cache returned HTTP {resp.status}"
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:300]
+        return False, f"reset_prefix_cache HTTP {exc.code}: {body}"
+    except Exception as exc:
+        return False, f"reset_prefix_cache failed: {exc!r}"
+
+
+def parse_prometheus_counter(metrics_text: str, metric_name: str) -> int | None:
+    pattern = re.compile(
+        rf"^{re.escape(metric_name)}(?:\{{[^}}]*\}})?\s+([-+0-9.eE]+)$",
+        re.MULTILINE,
+    )
+    values = [float(match.group(1)) for match in pattern.finditer(metrics_text)]
+    if not values:
+        return None
+    return int(sum(values))
+
+
+def fetch_prefix_cache_metrics(
+    engine: EngineConfig,
+    timeout_s: float,
+) -> tuple[int | None, int | None, str]:
+    if engine.engine.lower() != "vllm":
+        return None, None, ""
+    opener = no_proxy_opener()
+    try:
+        with opener.open(f"{engine_root_url(engine)}/metrics", timeout=timeout_s) as resp:
+            text = resp.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:300]
+        return None, None, f"metrics HTTP {exc.code}: {body}"
+    except Exception as exc:
+        return None, None, f"metrics failed: {exc!r}"
+
+    queries = parse_prometheus_counter(text, "vllm:prefix_cache_queries")
+    hits = parse_prometheus_counter(text, "vllm:prefix_cache_hits")
+    if queries is None or hits is None:
+        return (
+            queries,
+            hits,
+            "metrics missing vllm:prefix_cache_queries or vllm:prefix_cache_hits",
+        )
+    return queries, hits, ""
+
+
 def stream_chat_completion(
     run_id: str,
     case_id: str,
     request_id: str,
     model: ModelConfig,
     engine: EngineConfig,
+    prompt_scenario_id: str,
+    batch_index: int,
+    request_index_in_batch: int,
+    is_warmup: bool,
     prompt: str,
     max_tokens: int,
     prompt_tokens: int,
@@ -534,6 +735,10 @@ def stream_chat_completion(
         request_id=request_id,
         model_id=model.id,
         engine_id=engine.id,
+        prompt_scenario_id=prompt_scenario_id,
+        batch_index=batch_index,
+        request_index_in_batch=request_index_in_batch,
+        is_warmup=is_warmup,
         ok=ok,
         error="" if ok else error,
         ttft_s=ttft_s,
@@ -572,6 +777,7 @@ def summarize_latency(values: list[float]) -> tuple[float | None, ...]:
 def make_case_id(
     model: ModelConfig,
     engine: EngineConfig,
+    scenario: PromptScenario,
     batch_size: int,
     prompt_len: int,
     gen_len: int,
@@ -580,6 +786,7 @@ def make_case_id(
         [
             slugify(model.id),
             slugify(engine.id),
+            slugify(scenario.id),
             f"bs{batch_size}",
             f"prompt{prompt_len}",
             f"gen{gen_len}",
@@ -591,48 +798,111 @@ def run_case(
     run_id: str,
     model: ModelConfig,
     engine: EngineConfig,
+    scenario: PromptScenario,
     batch_size: int,
     prompt_len: int,
     gen_len: int,
     repeat_batches: int,
-    prompt: str,
-    prompt_tokens: int,
+    prompt_settings: PromptSettings,
     token_counter: TokenCounter,
     run: RunSettings,
 ) -> tuple[CaseSummary, list[RequestRecord], list[GpuSample]]:
-    case_id = make_case_id(model, engine, batch_size, prompt_len, gen_len)
+    case_id = make_case_id(model, engine, scenario, batch_size, prompt_len, gen_len)
     total_requests = batch_size * repeat_batches
+    warmup_requests = batch_size * run.warmup_batches
+    shared_prefix_tokens = token_counter.shared_prefix_token_count(
+        prompt_len,
+        prompt_settings,
+        scenario,
+    )
     sampler = GpuMemorySampler(run_id, case_id, engine.gpu_ids, run.mem_interval_s)
     sampler.start()
-    started = time.perf_counter()
     records: list[RequestRecord] = []
+    metrics_errors: list[str] = []
 
-    with ThreadPoolExecutor(max_workers=batch_size) as executor:
-        futures = [
-            executor.submit(
-                stream_chat_completion,
-                run_id,
-                case_id,
-                f"{case_id}__req{request_index:05d}",
-                model,
-                engine,
-                prompt,
-                gen_len,
-                prompt_tokens,
-                token_counter,
-                run,
-            )
-            for request_index in range(total_requests)
-        ]
-        for future in as_completed(futures):
-            records.append(future.result())
+    if run.reset_prefix_cache:
+        cache_reset, reset_error = reset_prefix_cache(
+            engine,
+            timeout_s=min(run.timeout_s, 20),
+        )
+        if reset_error:
+            metrics_errors.append(reset_error)
+    else:
+        cache_reset = False
+
+    def run_batch(batch_index: int, is_warmup: bool) -> None:
+        with ThreadPoolExecutor(max_workers=batch_size) as executor:
+            futures = []
+            for request_index_in_batch in range(batch_size):
+                absolute_request_index = batch_index * batch_size + request_index_in_batch
+                request_prompt = token_counter.make_request_prompt(
+                    prompt_len,
+                    prompt_settings,
+                    scenario,
+                    absolute_request_index,
+                )
+                prompt_tokens = token_counter.count(request_prompt)
+                request_id = (
+                    f"{case_id}__batch{batch_index:03d}"
+                    f"__req{request_index_in_batch:03d}"
+                )
+                futures.append(
+                    executor.submit(
+                        stream_chat_completion,
+                        run_id,
+                        case_id,
+                        request_id,
+                        model,
+                        engine,
+                        scenario.id,
+                        batch_index,
+                        request_index_in_batch,
+                        is_warmup,
+                        request_prompt,
+                        gen_len,
+                        prompt_tokens,
+                        token_counter,
+                        run,
+                    )
+                )
+            for future in as_completed(futures):
+                records.append(future.result())
+
+    for batch_index in range(run.warmup_batches):
+        run_batch(batch_index=batch_index, is_warmup=True)
+
+    metrics_before_queries: int | None = None
+    metrics_before_hits: int | None = None
+    if run.collect_server_metrics:
+        metrics_before_queries, metrics_before_hits, metrics_error = fetch_prefix_cache_metrics(
+            engine,
+            timeout_s=min(run.timeout_s, 20),
+        )
+        if metrics_error:
+            metrics_errors.append(metrics_error)
+
+    started = time.perf_counter()
+    for repeat_index in range(repeat_batches):
+        run_batch(batch_index=run.warmup_batches + repeat_index, is_warmup=False)
 
     wall_time = time.perf_counter() - started
+
+    metrics_after_queries: int | None = None
+    metrics_after_hits: int | None = None
+    if run.collect_server_metrics:
+        metrics_after_queries, metrics_after_hits, metrics_error = fetch_prefix_cache_metrics(
+            engine,
+            timeout_s=min(run.timeout_s, 20),
+        )
+        if metrics_error:
+            metrics_errors.append(metrics_error)
+
     sampler.stop()
     mem_start, mem_peak, mem_end, mem_delta = sampler.summary()
 
-    ok = [item for item in records if item.ok]
-    errors = [item.error for item in records if not item.ok]
+    measured = [item for item in records if not item.is_warmup]
+    ok = [item for item in measured if item.ok]
+    errors = [item.error for item in measured if not item.ok]
     ttfts = [item.ttft_s for item in ok if item.ttft_s is not None]
     tpots = [item.tpot_s for item in ok if item.tpot_s is not None]
     e2es = [item.e2e_s for item in ok]
@@ -641,6 +911,18 @@ def run_case(
     ttft_avg, ttft_p50, ttft_p90, ttft_p99 = summarize_latency(ttfts)
     tpot_avg, tpot_p50, tpot_p90, tpot_p99 = summarize_latency(tpots)
     e2e_avg, e2e_p50, e2e_p90, e2e_p99 = summarize_latency(e2es)
+    if metrics_before_queries is None or metrics_after_queries is None:
+        prefix_cache_queries_delta = None
+    else:
+        prefix_cache_queries_delta = metrics_after_queries - metrics_before_queries
+    if metrics_before_hits is None or metrics_after_hits is None:
+        prefix_cache_hits_delta = None
+    else:
+        prefix_cache_hits_delta = metrics_after_hits - metrics_before_hits
+    if prefix_cache_queries_delta and prefix_cache_hits_delta is not None:
+        prefix_cache_hit_rate = prefix_cache_hits_delta / prefix_cache_queries_delta
+    else:
+        prefix_cache_hit_rate = None
 
     summary = CaseSummary(
         run_id=run_id,
@@ -652,10 +934,14 @@ def run_case(
         engine_type=engine.type,
         base_url=engine.base_url,
         gpu_ids=",".join(str(item) for item in engine.gpu_ids),
+        prompt_scenario_id=scenario.id,
+        shared_prefix_tokens=shared_prefix_tokens,
         batch_size=batch_size,
         prompt_len=prompt_len,
         max_tokens=gen_len,
         repeat_batches=repeat_batches,
+        warmup_requests=warmup_requests,
+        cache_reset=cache_reset,
         total_requests=total_requests,
         ok_requests=len(ok),
         failed_requests=len(errors),
@@ -683,6 +969,10 @@ def run_case(
         gpu_mem_peak_mib=mem_peak,
         gpu_mem_end_mib=mem_end,
         gpu_mem_peak_delta_mib=mem_delta,
+        prefix_cache_queries_delta=prefix_cache_queries_delta,
+        prefix_cache_hits_delta=prefix_cache_hits_delta,
+        prefix_cache_hit_rate=prefix_cache_hit_rate,
+        metrics_error=" | ".join(metrics_errors[:3]),
         errors=" | ".join(errors[:3]),
     )
     return summary, records, sampler.samples
@@ -787,6 +1077,7 @@ def count_cases(config: BenchmarkConfig) -> int:
     return (
         len(config.models)
         * len(config.engines)
+        * len(config.prompt.scenarios)
         * len(config.matrix.batch_sizes)
         * len(config.matrix.prompt_lens)
         * len(config.matrix.gen_lens)
@@ -827,15 +1118,6 @@ def run_benchmark(config: BenchmarkConfig, config_path: Path, dry_run: bool) -> 
         model.id: TokenCounter(model.tokenizer_path or model.local_path)
         for model in config.models
     }
-    prompts: dict[tuple[str, int], str] = {}
-    prompt_token_counts: dict[tuple[str, int], int] = {}
-    for model in config.models:
-        token_counter = token_counters[model.id]
-        for prompt_len in config.matrix.prompt_lens:
-            prompt_text = token_counter.make_prompt(prompt_len, config.prompt)
-            prompts[(model.id, prompt_len)] = prompt_text
-            prompt_token_counts[(model.id, prompt_len)] = token_counter.count(prompt_text)
-
     cases: list[CaseSummary] = []
     writer = OutputWriter(run_dir)
     case_index = 0
@@ -843,39 +1125,42 @@ def run_benchmark(config: BenchmarkConfig, config_path: Path, dry_run: bool) -> 
         for model in config.models:
             token_counter = token_counters[model.id]
             for engine in config.engines:
-                for batch_size in config.matrix.batch_sizes:
-                    for prompt_len in config.matrix.prompt_lens:
-                        for gen_len in config.matrix.gen_lens:
-                            case_index += 1
-                            print(
-                                f"[{case_index}/{run_metadata['total_cases']}] "
-                                f"model={model.id} engine={engine.id} "
-                                f"bs={batch_size} prompt={prompt_len} gen={gen_len}",
-                                flush=True,
-                            )
-                            summary, requests, gpu_samples = run_case(
-                                run_id=run_id,
-                                model=model,
-                                engine=engine,
-                                batch_size=batch_size,
-                                prompt_len=prompt_len,
-                                gen_len=gen_len,
-                                repeat_batches=config.run.repeat_batches,
-                                prompt=prompts[(model.id, prompt_len)],
-                                prompt_tokens=prompt_token_counts[(model.id, prompt_len)],
-                                token_counter=token_counter,
-                                run=config.run,
-                            )
-                            writer.write_case(summary, requests, gpu_samples)
-                            cases.append(summary)
-                            print(
-                                f"  ok={summary.ok_requests}/{summary.total_requests} "
-                                f"req/s={summary.req_per_s:.3f} "
-                                f"out_tok/s={summary.output_tok_per_s:.1f} "
-                                f"ttft_p50_ms={summary.ttft_p50_ms} "
-                                f"tpot_p50_ms={summary.tpot_p50_ms}",
-                                flush=True,
-                            )
+                for scenario in config.prompt.scenarios:
+                    for batch_size in config.matrix.batch_sizes:
+                        for prompt_len in config.matrix.prompt_lens:
+                            for gen_len in config.matrix.gen_lens:
+                                case_index += 1
+                                print(
+                                    f"[{case_index}/{run_metadata['total_cases']}] "
+                                    f"model={model.id} engine={engine.id} "
+                                    f"scenario={scenario.id} bs={batch_size} "
+                                    f"prompt={prompt_len} gen={gen_len}",
+                                    flush=True,
+                                )
+                                summary, requests, gpu_samples = run_case(
+                                    run_id=run_id,
+                                    model=model,
+                                    engine=engine,
+                                    scenario=scenario,
+                                    batch_size=batch_size,
+                                    prompt_len=prompt_len,
+                                    gen_len=gen_len,
+                                    repeat_batches=config.run.repeat_batches,
+                                    prompt_settings=config.prompt,
+                                    token_counter=token_counter,
+                                    run=config.run,
+                                )
+                                writer.write_case(summary, requests, gpu_samples)
+                                cases.append(summary)
+                                print(
+                                    f"  ok={summary.ok_requests}/{summary.total_requests} "
+                                    f"req/s={summary.req_per_s:.3f} "
+                                    f"out_tok/s={summary.output_tok_per_s:.1f} "
+                                    f"ttft_p50_ms={summary.ttft_p50_ms} "
+                                    f"tpot_p50_ms={summary.tpot_p50_ms} "
+                                    f"prefix_hit_rate={summary.prefix_cache_hit_rate}",
+                                    flush=True,
+                                )
     except Exception:
         run_metadata["status"] = "failed"
         run_metadata["ended_at"] = utc_now_iso()
