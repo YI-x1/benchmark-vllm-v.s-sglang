@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "查一下 00700, 09988 的最新股价。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "get_stock_quotes",
+        "description": "Get latest stock quotes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbols": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "market": {
+              "type": "string",
+              "enum": [
+                "US",
+                "CN",
+                "HK"
+              ]
+            }
+          },
+          "required": [
+            "symbols",
+            "market"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

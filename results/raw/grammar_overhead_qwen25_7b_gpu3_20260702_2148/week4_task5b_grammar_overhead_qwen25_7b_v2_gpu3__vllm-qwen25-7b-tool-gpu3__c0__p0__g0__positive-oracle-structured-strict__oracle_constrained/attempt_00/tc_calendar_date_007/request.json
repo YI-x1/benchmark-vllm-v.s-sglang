@@ -1,0 +1,63 @@
+{
+  "case": {
+    "case_id": "tc_calendar_date_007",
+    "category": "date_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "帮我在 2026-06-30 09:30 安排一个预算讨论，时长 120 分钟。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_calendar_event",
+          "description": "Create a calendar event.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "start_time": {
+                "type": "string"
+              },
+              "duration_minutes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "timezone": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "start_time",
+              "duration_minutes"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_calendar_event",
+      "arguments": {
+        "title": "预算讨论",
+        "start_time": "2026-06-30 09:30",
+        "duration_minutes": 120
+      }
+    },
+    "semantic_match_fields": [
+      "start_time"
+    ],
+    "notes": "Calendar date/time."
+  }
+}

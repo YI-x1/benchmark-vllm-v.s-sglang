@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b5fd8e506a72ac89",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ba5b32baaad992b1",
+            "function": {
+              "arguments": "{\n  \"expression\": \"3.14159 * 2\",\n  \"precision\": 6\n}",
+              "name": "calculate"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101358,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 197,
+    "total_tokens": 223,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

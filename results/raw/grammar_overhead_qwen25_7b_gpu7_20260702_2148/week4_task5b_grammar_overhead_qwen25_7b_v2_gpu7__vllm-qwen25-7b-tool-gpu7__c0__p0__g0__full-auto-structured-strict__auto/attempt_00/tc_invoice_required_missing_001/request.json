@@ -1,0 +1,79 @@
+{
+  "case": {
+    "case_id": "tc_invoice_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我开张发票。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_invoice",
+          "description": "Create an invoice with line items.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "customer": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string",
+                "enum": [
+                  "CNY",
+                  "USD",
+                  "EUR"
+                ]
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "quantity": {
+                      "type": "integer"
+                    },
+                    "unit_price": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "quantity",
+                    "unit_price"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "customer",
+              "currency",
+              "items"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing customer/items."
+  }
+}

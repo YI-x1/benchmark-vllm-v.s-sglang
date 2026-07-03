@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-a171274b67663a2f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "为了帮你查询从西安到青岛的机票，我需要知道具体的日期以及你希望的出行时间段（早晨、下午、晚上或任何时间）。请提供这些信息。\n如果后天是指两天后的明天，那么请确认一下出发的具体日期。假设今天是2023年4月5日，那么后天就是2023年4月7日。你可以告诉我是否是这个日期吗？同时，请告诉我你希望的出行时间段。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101001,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 458,
+    "total_tokens": 555,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

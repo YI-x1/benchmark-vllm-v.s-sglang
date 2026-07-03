@@ -1,0 +1,62 @@
+{
+  "case": {
+    "case_id": "tc_calendar_date_006",
+    "category": "date_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "帮我在 后天 11:00 安排一个招聘面试，时长 45 分钟。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_calendar_event",
+          "description": "Create a calendar event.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "start_time": {
+                "type": "string"
+              },
+              "duration_minutes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "timezone": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "start_time",
+              "duration_minutes"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_calendar_event",
+      "arguments": {
+        "title": "招聘面试",
+        "start_time": "后天 11:00",
+        "duration_minutes": 45
+      }
+    },
+    "semantic_match_fields": [
+      "start_time"
+    ],
+    "notes": "Calendar date/time."
+  }
+}

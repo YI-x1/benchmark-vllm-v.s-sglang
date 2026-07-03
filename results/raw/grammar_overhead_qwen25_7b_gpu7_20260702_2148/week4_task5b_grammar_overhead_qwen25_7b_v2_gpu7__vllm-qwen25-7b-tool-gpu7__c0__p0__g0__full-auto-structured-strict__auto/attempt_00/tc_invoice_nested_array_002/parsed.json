@@ -1,0 +1,39 @@
+{
+  "case_id": "tc_invoice_nested_array_002",
+  "category": "nested_array",
+  "should_call": true,
+  "predicted_tool": "create_invoice",
+  "predicted_args": {
+    "customer": "Globex",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "consulting",
+        "quantity": 3,
+        "unit_price": 120
+      },
+      {
+        "name": "support",
+        "quantity": 2,
+        "unit_price": 80
+      }
+    ]
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 306,
+  "completion_tokens": 74,
+  "total_tokens": 380,
+  "output_tokens_per_second": 79.45102322757938,
+  "total_tokens_per_second": 407.99174089838067,
+  "elapsed_ms": 931.3914030790329,
+  "error": ""
+}

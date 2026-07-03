@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-b2d430dcd0b1b3af",
+  "object": "chat.completion",
+  "created": 1783000640,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9c7c0d39d9f8980b",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\n \"city\": \"San Francisco\",\n \"date\": \"today\",\n \"unit\": \"fahrenheit\"\n}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 214,
+    "total_tokens": 237,
+    "completion_tokens": 23,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

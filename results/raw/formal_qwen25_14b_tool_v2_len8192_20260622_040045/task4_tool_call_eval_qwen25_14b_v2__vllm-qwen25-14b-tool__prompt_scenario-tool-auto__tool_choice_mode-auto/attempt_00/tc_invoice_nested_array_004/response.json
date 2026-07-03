@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b2a30bb6c92c6bb2",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": null,
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-91c3ec87edd1af30",
+            "function": {
+              "arguments": "{\"customer\": \"Umbrella\", \"currency\": \"CNY\", \"items\": [{\"name\": \"服务费\", \"quantity\": 1, \"unit_price\": 1000}, {\"name\": \"培训费\", \"quantity\": 2, \"unit_price\": 300}]}",
+              "name": "create_invoice"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101103,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 306,
+    "total_tokens": 384,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

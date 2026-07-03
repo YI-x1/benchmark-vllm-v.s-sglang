@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-ad990e6fb320d280",
+  "object": "chat.completion",
+  "created": 1783000528,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8fe8c8e42664785d",
+            "type": "function",
+            "function": {
+              "name": "get_stock_quotes",
+              "arguments": "{\"symbols\": [\"AAPL\", \"MSFT\", \"NVDA\"], \"market\": \"US\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 217,
+    "total_tokens": 253,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b9b4ea1f30662fd2",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是250欧元等于多少人民币。我需要使用提供的convert_currency函数来转换货币。首先，确认参数：金额是250，来源货币是EUR，目标货币是CNY。检查函数的参数要求，确保这三个参数都正确且在枚举范围内。EUR和CNY都是支持的货币代码，所以没问题。接下来，构造工具调用的JSON对象，填入对应的名称和参数。最后，确保格式正确，用XML标签包裹工具调用部分。这样应该就能正确返回结果了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a899fce64f765ffc",
+            "function": {
+              "arguments": "{\"amount\": 250, \"from_currency\": \"EUR\", \"to_currency\": \"CNY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107436,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 246,
+    "total_tokens": 401,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

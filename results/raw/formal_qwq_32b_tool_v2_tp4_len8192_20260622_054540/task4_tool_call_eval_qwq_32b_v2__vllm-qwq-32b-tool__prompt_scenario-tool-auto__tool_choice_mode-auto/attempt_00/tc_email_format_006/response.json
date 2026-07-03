@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b67dd10b69c08f63",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给team@example.com发一封邮件，主题是发布通知，正文内容是“今晚十点进行版本发布”。我需要先确认用户的需求是否明确。看起来用户已经提供了所有必要的信息：收件人、主题和正文。接下来我要检查是否有需要调用的工具。根据提供的工具，有一个send_email函数，参数包括to、subject和body，都是必填的。用户的需求正好符合这个函数的参数要求，所以应该直接调用这个函数。需要确保参数的格式正确，比如to是字符串，subject和body也是字符串。用户提供的信息都没有问题，所以直接构造JSON对象，填入对应的参数，然后返回正确的tool_call结构。不需要其他额外操作，因为用户没有提到附件或其他复杂需求。确认无误后，就可以生成相应的tool_call了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ba888cdaa53f2b67",
+            "function": {
+              "arguments": "{\"to\": \"team@example.com\", \"subject\": \"发布通知\", \"body\": \"今晚十点进行版本发布\"}",
+              "name": "send_email"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107800,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 210,
+    "total_tokens": 423,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a6f562965fe7186d",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，我现在需要解决用户的问题：“算一下 82 减 17 后除以 5。”首先，我要理解用户的需求。用户希望先进行减法运算，然后将结果除以5。让我先分解步骤。\n\n首先，计算82减去17。82减17等于多少呢？嗯，82减去10是72，再减去7就是65，所以结果应该是65。接下来，我需要将65除以5。65除以5等于13，因为5乘13是65。所以整个表达式的结果应该是13。\n\n不过，我需要确认用户是否需要更精确的结果或者是否有小数位的要求。用户没有特别说明精度，所以可能只需要整数结果。但根据提供的函数参数，有一个precision参数，范围是0到6。这里的结果是整数，所以precision设为0应该没问题。\n\n接下来，我需要调用提供的calculate函数。函数需要expression参数，所以正确的表达式应该是“(82 - 17) / 5”。注意要加上括号确保先执行减法。然后precision参数可以设为0，因为结果没有小数部分。\n\n检查一下参数是否正确：expression是字符串类型，没问题。precision在0到6之间，这里0是有效的。所以函数调用应该正确。确认无误后，就可以生成对应的tool_call了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9ca88e15760624d2",
+            "function": {
+              "arguments": "{\"expression\": \"(82 - 17) / 5\", \"precision\": 0}",
+              "name": "calculate"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107845,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 334,
+    "prompt_tokens": 201,
+    "total_tokens": 535,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

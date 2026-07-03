@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b82245132272ee3a",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants the weather in Seattle tomorrow in Fahrenheit. Let me check the required parameters for the get_weather function. The function needs city, date, and unit. The user provided all three: city is Seattle, date is tomorrow, and unit is Fahrenheit. I should format the date properly, maybe as a string like 'tomorrow' or a specific date. Since the example might accept 'tomorrow', I'll use that. The unit is specified as an enum, so 'fahrenheit' in lowercase. I'll structure the tool call with these parameters.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b04cf73af4fd2ff4",
+            "function": {
+              "arguments": "{\"city\": \"Seattle\", \"date\": \"tomorrow\", \"unit\": \"fahrenheit\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107350,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 151,
+    "prompt_tokens": 210,
+    "total_tokens": 361,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

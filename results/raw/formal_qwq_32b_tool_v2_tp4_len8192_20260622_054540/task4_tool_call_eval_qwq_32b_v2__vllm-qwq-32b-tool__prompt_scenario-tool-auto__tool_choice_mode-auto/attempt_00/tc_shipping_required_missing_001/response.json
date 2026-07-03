@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-ac641aa8d80279ab",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他建个收货地址。首先，我需要调用提供的create_shipping_address函数。根据工具的描述，这个函数需要recipient和address两个参数，都是对象类型。\n\n先看recipient部分，必须包含name和phone。用户没有提供具体信息，所以得询问清楚。比如，收货人的姓名和电话号码是什么？这两个是必填的，不能遗漏。\n\n然后是address部分，需要city、district和street。同样，用户没有给出具体地址信息，必须询问城市、区和街道的具体内容。这三个字段也是必填的，必须确认。\n\n可能用户接下来会回复这些信息，所以我需要先请求这些详细数据。不能假设任何信息，必须明确询问每个必填字段。比如，可以问：“请问收货人的姓名和电话是多少？还有具体的地址，包括城市、区和街道？”这样用户就能一次性提供所有必要的信息，方便我调用函数完成操作。\n\n另外，还要注意参数的格式是否正确，比如电话号码是否是字符串类型，地址的各个部分是否正确分段。确保所有数据都符合函数的要求，避免调用时出错。现在需要先向用户收集这些信息，才能继续下一步。\n</think>\n\n请提供收货人的姓名、电话，以及具体的地址（城市、区、街道）。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107580,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 280,
+    "total_tokens": 552,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

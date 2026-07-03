@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-b6b408146737c888",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我提醒他给客户回电话。首先，我需要确定是否需要使用提供的工具函数create_reminder。这个函数需要title、due_at和可选的priority参数。\n\n用户的信息中提到了任务内容“给客户回电话”，但没有具体说明截止时间。因此，我需要进一步询问用户希望设置提醒的具体时间。此外，优先级也没有提到，但可能用户会希望指定，不过可能在时间确认后才能确定优先级。\n\n由于缺少due_at参数，必须询问用户才能完成函数调用。因此，我应该先请求用户提供提醒的时间。这样可以确保创建的提醒信息完整，符合函数的要求。同时，保持回复简洁，避免假设时间或优先级。\n</think>\n\n我需要您提供提醒的截止时间以便创建提醒。例如： \"明天下午3点\" 或 \"下周一会前\"。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107613,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 179,
+    "prompt_tokens": 214,
+    "total_tokens": 393,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_restaurant_search_004",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_restaurants",
+  "predicted_args": {
+    "city": "深圳",
+    "cuisine": "粤菜",
+    "max_price_per_person": 180
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 332,
+  "completion_tokens": 26,
+  "total_tokens": 358,
+  "output_tokens_per_second": 74.84945332175865,
+  "total_tokens_per_second": 1030.6193957380613,
+  "elapsed_ms": 347.3639264702797,
+  "error": ""
+}

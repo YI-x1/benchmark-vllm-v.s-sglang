@@ -1,0 +1,56 @@
+{
+  "task": "week3_task3_chunked_prefill",
+  "description": "Measure vLLM chunked prefill on/off with systematic server parameter switching.",
+  "execution_mode": "delegated_sweep",
+  "model_config": "configs/models/qwen35_4b.json",
+  "output_root": "results",
+  "client": {
+    "type": "vllm_bench_sweep_serve",
+    "config": "configs/clients/vllm_bench.json",
+    "section": "sweep_serve"
+  },
+  "servers": [
+    {
+      "id": "vllm-chunked-prefill-sweep",
+      "config": "configs/servers/vllm.json",
+      "overrides": {
+        "managed_by_client": true,
+        "gpu_ids": [
+          1
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "1"
+        },
+        "sweep_serve_cmd": "vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B --served-model-name Qwen/Qwen3.5-4B --host 0.0.0.0 --port 8000 --trust-remote-code",
+        "sweep_bench_cmd": "vllm bench serve --backend openai-chat --base-url http://127.0.0.1:8000 --endpoint /v1/chat/completions --model Qwen/Qwen3.5-4B --dataset-name random --save-result --save-detailed",
+        "sweep_serve_params": "configs/vllm_sweep/task3_chunked_prefill_serve_params.json",
+        "sweep_bench_params": "configs/vllm_sweep/task3_chunked_prefill_bench_params.json",
+        "sweep_num_runs": 1
+      }
+    }
+  ],
+  "matrix": {
+    "concurrency": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "prompt_lens": [
+      8192,
+      16384,
+      24576
+    ],
+    "gen_lens": [
+      64
+    ]
+  },
+  "run": {
+    "warmup_requests": 0,
+    "benchmark_requests": 256,
+    "retries": 2,
+    "server_ready_timeout_s": 1200,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

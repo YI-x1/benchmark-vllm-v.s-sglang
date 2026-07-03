@@ -1,0 +1,19 @@
+(APIServer pid=711035) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(APIServer pid=711035) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=711366) /usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py:57: UserWarning: Failed to get the IP address, using 0.0.0.0 by default. The value can be set by the environment variable VLLM_HOST_IP or HOST_IP.
+(EngineCore pid=711366)   distributed_init_method = get_distributed_init_method(get_ip(), get_open_port())
+(EngineCore pid=711366) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(EngineCore pid=711366) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=711366) Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+(EngineCore pid=711366) Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.00it/s]
+(EngineCore pid=711366) Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.07it/s]
+(EngineCore pid=711366) Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:01<00:00,  1.06it/s]
+(EngineCore pid=711366) 
+(APIServer pid=711035) INFO:     Started server process [711035]
+(APIServer pid=711035) INFO:     Waiting for application startup.
+(APIServer pid=711035) INFO:     Application startup complete.
+(APIServer pid=711035) INFO:     Shutting down
+(APIServer pid=711035) INFO:     Waiting for application shutdown.
+(APIServer pid=711035) INFO:     Application shutdown complete.
+(APIServer pid=711035) INFO:     Finished server process [711035]
+[rank0]:[W702 10:47:55.905642358 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())

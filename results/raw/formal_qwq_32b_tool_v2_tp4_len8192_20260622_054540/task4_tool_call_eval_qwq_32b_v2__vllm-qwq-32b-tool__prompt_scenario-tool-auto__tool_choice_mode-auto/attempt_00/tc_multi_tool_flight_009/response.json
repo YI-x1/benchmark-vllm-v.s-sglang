@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9eecd6b32388e14f",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询从重庆飞往昆明的周五上午的航班。首先，我需要确定用户的需求是否明确。用户提到“重庆飞昆明周五上午”，所以出发城市是重庆，目的地是昆明，日期是周五，时间窗口是上午。接下来，我需要检查可用的工具，这里有一个search_flights函数，参数包括origin_city, destination_city, date和time_window。用户已经提供了所有必要的信息，但需要确认日期是否具体到某一天，比如具体的日期还是只是星期几。不过函数参数中的date可能需要具体日期，但用户可能指的是接下来的周五。可能需要进一步澄清，但根据现有信息，先假设用户指的就是本周五。时间窗口是上午，符合枚举值。因此，调用search_flights函数，参数填入对应的城市、日期和时间窗口。不需要其他工具，因为用户没有提到货币转换或天气。确认参数正确后，生成对应的tool_call。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a6a4a59ee689176a",
+            "function": {
+              "arguments": "{\"origin_city\": \"重庆\", \"destination_city\": \"昆明\", \"date\": \"周五\", \"time_window\": \"morning\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107408,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 242,
+    "prompt_tokens": 459,
+    "total_tokens": 701,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

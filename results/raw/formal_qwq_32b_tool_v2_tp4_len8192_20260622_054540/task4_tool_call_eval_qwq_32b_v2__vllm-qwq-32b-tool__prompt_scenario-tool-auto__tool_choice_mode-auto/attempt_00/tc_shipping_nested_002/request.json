@@ -1,0 +1,71 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "给李四在上海市浦东新区世纪大道100号创建一个收货地址，电话是13900139000。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_shipping_address",
+        "description": "Create a shipping address for a user.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "recipient": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "phone": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "phone"
+              ],
+              "additionalProperties": false
+            },
+            "address": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                },
+                "district": {
+                  "type": "string"
+                },
+                "street": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city",
+                "district",
+                "street"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "recipient",
+            "address"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

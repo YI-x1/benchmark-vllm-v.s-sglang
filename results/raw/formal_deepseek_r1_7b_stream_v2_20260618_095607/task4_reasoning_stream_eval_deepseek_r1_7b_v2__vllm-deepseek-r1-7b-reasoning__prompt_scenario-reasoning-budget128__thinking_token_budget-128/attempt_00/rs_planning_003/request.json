@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "给一次服务故障复盘列一个 5 步流程。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

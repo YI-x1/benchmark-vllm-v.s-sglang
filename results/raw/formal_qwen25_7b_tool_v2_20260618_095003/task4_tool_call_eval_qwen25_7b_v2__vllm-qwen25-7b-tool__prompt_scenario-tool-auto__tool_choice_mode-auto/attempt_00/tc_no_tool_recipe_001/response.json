@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-b66f2c97f1e82d84",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "当然可以！番茄炒蛋是一道非常受欢迎的家常菜，做法简单，味道鲜美。下面是一个大致的做法：\n\n### 材料：\n- 鸡蛋：3个\n- 番茄：2个（中等大小）\n- 盐：适量\n- 白糖：少许（可选）\n- 葱花：少许（可选）\n- 植物油：适量\n\n### 做法步骤：\n1. **准备材料**：鸡蛋打入碗中，加入少许盐，用筷子打散成蛋液；番茄洗净后切成小块。\n2. **炒蛋**：锅中倒入适量植物油，油热后倒入蛋液，待蛋液开始凝固时轻轻翻炒，使蛋块成型但保持嫩滑，炒至八成熟时盛出备用。\n3. **炒番茄**：锅中留底油或再加少许油，放入切好的番茄块，加入少许盐和白糖（如果喜欢的话），中小火翻炒至番茄出汁。\n4. **合炒**：将之前炒好的蛋块重新倒回锅中，与番茄快速翻炒均匀，让蛋块充分吸收番茄的汤汁。\n5. **出锅前调味**：根据个人口味调整盐分，撒上葱花增香（可选）。\n6. **装盘**：最后将炒好的番茄炒蛋盛出，即可上桌享用。\n\n希望这个简单的食谱对你有帮助，祝你烹饪愉快！如果有任何问题或者需要进一步的帮助，请随时告诉我。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781776320,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 172,
+    "total_tokens": 504,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

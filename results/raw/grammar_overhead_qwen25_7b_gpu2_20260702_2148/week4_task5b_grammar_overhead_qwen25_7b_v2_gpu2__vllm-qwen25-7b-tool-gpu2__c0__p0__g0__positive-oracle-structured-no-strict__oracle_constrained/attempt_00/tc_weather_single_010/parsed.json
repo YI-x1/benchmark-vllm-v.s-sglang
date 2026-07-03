@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_weather_single_010",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "get_weather",
+  "predicted_args": {
+    "city": "New York",
+    "date": "tonight",
+    "unit": "fahrenheit"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 209,
+  "completion_tokens": 22,
+  "total_tokens": 231,
+  "output_tokens_per_second": 74.61962049800425,
+  "total_tokens_per_second": 783.5060152290447,
+  "elapsed_ms": 294.8286235332489,
+  "error": ""
+}

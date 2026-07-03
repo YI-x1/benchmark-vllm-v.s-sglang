@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b5e1c07297b41971",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要找广州人均100元以内的早茶餐厅。首先，我需要确定用户的需求。早茶通常是在早上或中午，所以可能需要考虑餐厅的营业时间。用户提到“人均100元以内”，所以max_price_per_person应该是100。参数里需要city是广州，cuisine是早茶。早茶属于粤菜的一种，但可能在cuisine参数里直接有早茶这个分类，或者需要选粤菜？不过根据函数定义，search_restaurants的参数里有cuisine字段，应该可以直接填“早茶”或者“粤菜”。可能需要确认，但根据用户直接提到“早茶”，所以填“早茶”更准确。然后max_price_per_person设为100，sort_by可能用户没说，但可能默认按评分排序？不过用户没有指定排序方式，所以可能不需要填sort_by，或者按默认处理。函数的必填参数是city和cuisine，其他可选。所以构造参数应该是city: \"广州\", cuisine: \"早茶\", max_price_per_person: 100。这样应该可以调用search_restaurants函数了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-97330a96be00aaa9",
+            "function": {
+              "arguments": "{\"city\": \"广州\", \"cuisine\": \"早茶\", \"max_price_per_person\": 100}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107903,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 289,
+    "prompt_tokens": 326,
+    "total_tokens": 615,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

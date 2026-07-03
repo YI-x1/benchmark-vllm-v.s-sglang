@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-98aa8edea21fb6e4",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询伦敦、巴黎和柏林未来两天的天气情况。首先，我需要确认用户提供的城市名称是否正确，以及他们需要的天数和单位。用户提到的是“未来2天”，所以num_days应该是2。关于温度单位，用户没有特别说明，但可能需要根据地区习惯来判断。欧洲国家通常使用摄氏度，所以可能默认选celsius，不过最好还是确认一下用户是否有偏好。不过根据问题描述，用户可能没有指定单位，但工具参数里unit是必填项，所以需要假设或者询问。但这里可能用户希望直接给出结果，所以可能需要默认选celsius。接下来，我需要调用get_batch_weather函数，参数包括cities数组包含这三个城市，num_days为2，unit设为celsius。检查参数是否符合要求：cities是数组且至少一个元素，num_days在1-7之间，这里没问题。然后生成对应的tool_call结构，确保参数正确无误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8296a2dbd3f43a90",
+            "function": {
+              "arguments": "{\"cities\": [\"London\", \"Paris\", \"Berlin\"], \"num_days\": 2, \"unit\": \"celsius\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107669,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 245,
+    "total_tokens": 493,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

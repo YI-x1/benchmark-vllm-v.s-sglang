@@ -1,0 +1,3 @@
+sampled_at,offset_s,gpu_id,gpu_name,memory_used_mib,utilization_gpu_pct
+2026-06-20T09:35:55+00:00,51679118.489221,1,NVIDIA A100-SXM4-40GB,0,0
+2026-06-20T09:35:55+00:00,51679118.555856,2,NVIDIA A100-SXM4-40GB,0,0

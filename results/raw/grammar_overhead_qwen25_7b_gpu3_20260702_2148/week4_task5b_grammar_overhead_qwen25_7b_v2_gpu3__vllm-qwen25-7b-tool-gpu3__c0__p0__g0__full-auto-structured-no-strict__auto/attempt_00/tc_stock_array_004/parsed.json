@@ -1,0 +1,30 @@
+{
+  "case_id": "tc_stock_array_004",
+  "category": "array_argument",
+  "should_call": true,
+  "predicted_tool": "get_stock_quotes",
+  "predicted_args": {
+    "symbols": [
+      "600519",
+      "000001"
+    ],
+    "market": "CN"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 224,
+  "completion_tokens": 40,
+  "total_tokens": 264,
+  "output_tokens_per_second": 78.63011622509414,
+  "total_tokens_per_second": 518.9587670856214,
+  "elapsed_ms": 508.71093571186066,
+  "error": ""
+}

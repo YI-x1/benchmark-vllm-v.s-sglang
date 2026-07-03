@@ -1,0 +1,151 @@
+(EngineCore pid=389056) /usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py:138: UserWarning: Failed to get the IP address, using 0.0.0.0 by default. The value can be set by the environment variable VLLM_HOST_IP or HOST_IP.
+(EngineCore pid=389056)   mq_connect_ip = get_ip()
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:   0% Completed | 0/47 [00:00<?, ?it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:   2% Completed | 1/47 [00:00<00:05,  8.56it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:   4% Completed | 2/47 [00:01<00:33,  1.35it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:   6% Completed | 3/47 [00:01<00:28,  1.54it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:   9% Completed | 4/47 [00:02<00:23,  1.80it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  11% Completed | 5/47 [00:02<00:20,  2.07it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  13% Completed | 6/47 [00:02<00:17,  2.29it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  15% Completed | 7/47 [00:03<00:16,  2.46it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  17% Completed | 8/47 [00:03<00:15,  2.58it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  19% Completed | 9/47 [00:03<00:14,  2.68it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  21% Completed | 10/47 [00:04<00:13,  2.75it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  23% Completed | 11/47 [00:04<00:12,  2.79it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  26% Completed | 12/47 [00:05<00:12,  2.82it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  28% Completed | 13/47 [00:05<00:11,  2.86it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  30% Completed | 14/47 [00:05<00:11,  2.87it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  32% Completed | 15/47 [00:06<00:11,  2.86it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  34% Completed | 16/47 [00:06<00:10,  2.88it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  36% Completed | 17/47 [00:06<00:10,  2.89it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  38% Completed | 18/47 [00:07<00:10,  2.86it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  40% Completed | 19/47 [00:07<00:09,  2.85it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  43% Completed | 20/47 [00:07<00:09,  2.86it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  45% Completed | 21/47 [00:08<00:09,  2.87it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  47% Completed | 22/47 [00:08<00:08,  2.87it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  49% Completed | 23/47 [00:08<00:08,  2.87it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  51% Completed | 24/47 [00:09<00:07,  2.88it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  53% Completed | 25/47 [00:09<00:07,  2.89it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  55% Completed | 26/47 [00:09<00:07,  2.89it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  57% Completed | 27/47 [00:10<00:06,  2.88it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  60% Completed | 28/47 [00:10<00:06,  2.89it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  62% Completed | 29/47 [00:10<00:06,  2.90it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  64% Completed | 30/47 [00:11<00:05,  2.90it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  66% Completed | 31/47 [00:11<00:05,  2.89it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  68% Completed | 32/47 [00:11<00:05,  2.91it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  70% Completed | 33/47 [00:12<00:04,  2.96it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  72% Completed | 34/47 [00:12<00:04,  3.01it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  74% Completed | 35/47 [00:12<00:03,  3.01it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  77% Completed | 36/47 [00:13<00:03,  3.05it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  79% Completed | 37/47 [00:13<00:03,  3.10it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  81% Completed | 38/47 [00:13<00:02,  3.13it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  83% Completed | 39/47 [00:14<00:02,  3.13it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  85% Completed | 40/47 [00:14<00:02,  3.15it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  87% Completed | 41/47 [00:14<00:01,  3.17it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  89% Completed | 42/47 [00:15<00:01,  3.14it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  91% Completed | 43/47 [00:15<00:01,  3.10it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  94% Completed | 44/47 [00:15<00:00,  3.15it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  96% Completed | 45/47 [00:16<00:00,  3.17it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards:  98% Completed | 46/47 [00:16<00:00,  2.95it/s]
+(Worker_TP0 pid=389266) Loading safetensors checkpoint shards: 100% Completed | 47/47 [00:16<00:00,  2.84it/s]
+(Worker_TP0 pid=389266) 
+[rank0]:[W620 10:19:11.796299695 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(EngineCore pid=389056) Process EngineCore:
+(EngineCore pid=389056) Traceback (most recent call last):
+(EngineCore pid=389056)   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=389056)     self.run()
+(EngineCore pid=389056)   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+(EngineCore pid=389056)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1140, in run_engine_core
+(EngineCore pid=389056)     raise e
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=389056)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=389056)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=389056)     return func(*args, **kwargs)
+(EngineCore pid=389056)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=389056)     super().__init__(
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 118, in __init__
+(EngineCore pid=389056)     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=389056)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 107, in __init__
+(EngineCore pid=389056)     super().__init__(vllm_config)
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=389056)     return func(*args, **kwargs)
+(EngineCore pid=389056)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=389056)     self._init_executor()
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 200, in _init_executor
+(EngineCore pid=389056)     self.workers = WorkerProc.wait_for_ready(unready_workers)
+(EngineCore pid=389056)                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=389056)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 747, in wait_for_ready
+(EngineCore pid=389056)     raise e from None
+(EngineCore pid=389056) Exception: WorkerProc initialization failed due to an exception in a background process. See stack trace for root cause.
+(APIServer pid=388838) Traceback (most recent call last):
+(APIServer pid=388838)   File "/usr/local/bin/vllm", line 10, in <module>
+(APIServer pid=388838)     sys.exit(main())
+(APIServer pid=388838)              ^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/main.py", line 92, in main
+(APIServer pid=388838)     args.dispatch_function(args)
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=388838)     uvloop.run(run_server(args))
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=388838)     return __asyncio.run(
+(APIServer pid=388838)            ^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+(APIServer pid=388838)     return runner.run(main)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=388838)     return self._loop.run_until_complete(task)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=388838)     return await main
+(APIServer pid=388838)            ^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=388838)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=388838)     async with build_async_engine_client(
+(APIServer pid=388838)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=388838)     return await anext(self.gen)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=388838)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=388838)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=388838)     return await anext(self.gen)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=388838)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=388838)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=388838)     return cls(
+(APIServer pid=388838)            ^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=388838)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=388838)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=388838)     return func(*args, **kwargs)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=388838)     return AsyncMPClient(*client_args)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=388838)     return func(*args, **kwargs)
+(APIServer pid=388838)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=388838)     super().__init__(
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=388838)     with launch_core_engines(
+(APIServer pid=388838)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=388838)   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=388838)     next(self.gen)
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1119, in launch_core_engines
+(APIServer pid=388838)     wait_for_engine_startup(
+(APIServer pid=388838)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1178, in wait_for_engine_startup
+(APIServer pid=388838)     raise RuntimeError(
+(APIServer pid=388838) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

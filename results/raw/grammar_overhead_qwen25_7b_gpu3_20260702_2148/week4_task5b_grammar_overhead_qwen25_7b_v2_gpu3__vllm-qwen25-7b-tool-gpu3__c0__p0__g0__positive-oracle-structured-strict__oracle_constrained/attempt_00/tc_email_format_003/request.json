@@ -1,0 +1,59 @@
+{
+  "case": {
+    "case_id": "tc_email_format_003",
+    "category": "format_sensitive",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给 pm@example.com 发一封邮件，主题是需求确认，正文写“请确认新版需求范围”。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "send_email",
+          "description": "Send an email.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "body": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "to",
+              "subject",
+              "body"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "send_email",
+      "arguments": {
+        "to": "pm@example.com",
+        "subject": "需求确认",
+        "body": "请确认新版需求范围"
+      }
+    },
+    "semantic_match_fields": [
+      "body"
+    ],
+    "notes": "Email format."
+  }
+}

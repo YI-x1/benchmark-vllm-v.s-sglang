@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-b346662a799831a3",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问“你是谁？”，我需要用中文回答。首先，我应该自我介绍一下，说明我是阿里云开发的AI助手，能够帮助处理各种任务，比如回答问题、创作文字等。还要提到我具备的功能，比如使用工具来发送邮件等。不过用户的问题并不需要调用任何工具，所以不需要使用tool_call。保持回答简洁友好，符合用户的要求。确认没有需要调用的函数，直接给出自然的回应。\n</think>\n\n我是通义千问，阿里云研发的超大规模语言模型。我能够帮助你回答问题、创作文字，比如写故事、写公文、写邮件、写剧本、逻辑推理、编程等等，还能表达观点，玩游戏等。如果你需要发送邮件或其他具体功能，我可以调用相应工具来协助完成。有什么我可以帮到你的吗？",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107528,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 176,
+    "prompt_tokens": 190,
+    "total_tokens": 366,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

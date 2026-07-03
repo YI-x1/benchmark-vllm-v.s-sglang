@@ -1,0 +1,5 @@
+EXECUTE run_id=auto_task4_tool_call_eval_qwq_32b_v2_20260620_090443 task=task4_tool_call_eval_qwq_32b_v2 cases=2
+[1/2] task4_tool_call_eval_qwq_32b_v2__vllm-qwq-32b-tool__prompt_scenario-tool-auto__tool_choice_mode-auto engine=vllm c=0 prompt=0 gen=0
+  failed attempt=0: RuntimeError('server exited before ready with code 1')
+[2/2] task4_tool_call_eval_qwq_32b_v2__vllm-qwq-32b-tool__prompt_scenario-tool-oracle-constrained__tool_choice_mode-oracle_constrained engine=vllm c=0 prompt=0 gen=0
+  failed attempt=0: RuntimeError('server exited before ready with code 1')

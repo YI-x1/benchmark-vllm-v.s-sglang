@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "规划一个两周的模型评测迭代节奏。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0
+}

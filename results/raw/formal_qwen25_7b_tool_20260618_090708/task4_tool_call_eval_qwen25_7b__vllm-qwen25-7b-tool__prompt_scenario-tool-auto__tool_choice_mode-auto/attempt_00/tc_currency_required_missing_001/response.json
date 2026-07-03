@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9eea4729b7363ced",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "为了帮助您进行货币转换，请提供您想要转换的金额以及当前的货币类型。\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-877bb6ca324e47ef",
+            "function": {
+              "arguments": "{\"amount\": 0, \"from_currency\": \"\", \"to_currency\": \"USD\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781773851,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 207,
+    "total_tokens": 258,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

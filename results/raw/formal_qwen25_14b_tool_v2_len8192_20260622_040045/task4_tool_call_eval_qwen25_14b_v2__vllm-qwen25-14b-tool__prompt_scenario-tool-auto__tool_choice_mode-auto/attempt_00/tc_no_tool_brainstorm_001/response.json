@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-acf904558f078b78",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "当然，这里有一些适合团队周会的破冰问题：\n\n1. 这一周你学到了什么新东西？\n2. 如果你可以拥有任何一种超能力，那会是什么？为什么？\n3. 你最近看的一部电影或读的一本书是什么？你喜欢它吗？\n\n这些问题可以帮助大家放松心情，并且促进团队成员之间的交流。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101020,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 219,
+    "total_tokens": 293,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

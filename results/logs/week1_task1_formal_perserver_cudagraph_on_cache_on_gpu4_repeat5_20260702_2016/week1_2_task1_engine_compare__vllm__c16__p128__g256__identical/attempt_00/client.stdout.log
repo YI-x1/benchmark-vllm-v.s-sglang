@@ -1,0 +1,108 @@
+✔ OpenAIHTTPBackend backend validated with model Qwen/Qwen3.5-4B
+  {'target': 'http://127.0.0.1:8000', 'model': 'Qwen/Qwen3.5-4B', 'timeout':    
+  None, 'timeout_connect': 5.0, 'http2': True, 'follow_redirects': True,        
+  'verify': False, 'openai_paths': {'/health': 'health', '/v1/models':          
+  'v1/models', '/v1/completions': 'v1/completions', '/v1/chat/completions':     
+  'v1/chat/completions', '/v1/responses': 'v1/responses',                       
+  '/v1/audio/transcriptions': 'v1/audio/transcriptions',                        
+  '/v1/audio/translations': 'v1/audio/translations', '/pooling': 'pooling'},    
+  'validate_backend': None}                                                     
+✔ Processor resolved
+  Using processor '/nfs100/xiaoyixiao/models/Qwen3.5-4B'                        
+✔ Request loader initialized with inf unique requests
+  {'data': "['prompt_tokens=128,output_tokens=256']", 'data_args': '[]',        
+  'data_samples': -1, 'preprocessors': ['GenerativeColumnMapper',               
+  'MediaEncoder'], 'finalizer': 'GenerativeRequestFinalizer', 'collator':       
+  'GenerativeRequestCollator', 'sampler': 'None', 'num_workers': 1,             
+  'random_seed': 42}                                                            
+✔ Resolved transient phase configurations
+  Warmup: percent=None value=None mode='prefer_duration'                        
+  Cooldown: percent=None value=None mode='prefer_duration'                      
+  Rampup (Throughput/Concurrent): 0.0                                           
+✔ ConcurrentProfile profile resolved
+  {'str': "type_='concurrent' completed_strategies=[]                           
+  constraints={'max_requests': 80} rampup_duration=0.0 streams=[16]             
+  strategy_types=['concurrent']", 'type': 'ConcurrentProfile', 'class':         
+  'ConcurrentProfile', 'module': 'guidellm.benchmark.profiles', 'attributes':   
+  {'type_': 'concurrent', 'completed_strategies': [], 'constraints':            
+  {'max_requests': 80}, 'rampup_duration': 0.0, 'streams': [16]}}               
+✔ Output formats resolved
+  {'json':                                                                      
+  "output_path=PosixPath('/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/r
+  aw/week1_task1_formal_perserver_cudagraph_on_cache_on_gpu4_repeat5_20260702_20
+  16/week1_2_task1_engine_compare__vllm__c16__p128__g256__identical/attempt_00/c
+  lient.json') format_type='json'"}                                             
+✔ Setup complete, starting benchmarks...
+
+
+
+
+╭─ Benchmarks ─────────────────────────────────────────────────────────────────╮
+│ [1… conc… (… Req:    4.9 req/s,    2.74s Lat,    13.5 Conc,      80 Comp,  … │
+│              Tok: 1277.7 gen/s, 1966.3 tot/s, 182.2ms TTFT,   10.0ms ITL,  … │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Generating... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ (1/1) [ 0:00:17 < 0:00:00 ]
+
+
+ℹ Run Summary Info
+|============|==========|==========|======|======|======|=========|=====|=====|=========|=====|=====|
+| Benchmark  | Timings                              ||||| Input Tokens      ||| Output Tokens     |||
+| Strategy   | Start    | End      | Dur  | Warm | Cool | Comp    | Inc | Err | Comp    | Inc | Err |
+|            |          |          | Sec  | Sec  | Sec  | Tot     | Tot | Tot | Tot     | Tot | Tot |
+|------------|----------|----------|------|------|------|---------|-----|-----|---------|-----|-----|
+| concurrent | 12:47:13 | 12:47:29 | 16.2 | 0.0  | 0.0  | 11036.0 | 0.0 | 0.0 | 20480.0 | 0.0 | 0.0 |
+|============|==========|==========|======|======|======|=========|=====|=====|=========|=====|=====|
+
+
+ℹ Text Metrics Statistics (Completed Requests)
+|============|=======|=======|=======|========|=======|=======|=======|=======|========|========|=======|========|
+| Benchmark  | Input Tokens                |||| Input Words                |||| Input Characters              ||||
+| Strategy   | Per Request  || Per Second    || Per Request  || Per Second   || Per Request    || Per Second    ||
+|            | Mdn   | p95   | Mdn   | Mean   | Mdn   | p95   | Mdn   | Mean  | Mdn    | p95    | Mdn   | Mean   |
+|------------|-------|-------|-------|--------|-------|-------|-------|-------|--------|--------|-------|--------|
+| concurrent | 138.0 | 138.0 | 100.4 | 823.0  | 101.0 | 102.0 | 73.4  | 600.0 | 666.0  | 708.0  | 496.3 | 3976.5 |
+|============|=======|=======|=======|========|=======|=======|=======|=======|========|========|=======|========|
+| Benchmark  | Output Tokens               |||| Output Words               |||| Output Characters             ||||
+| Strategy   | Per Request  || Per Second    || Per Request  || Per Second   || Per Request    || Per Second    ||
+|            | Mdn   | p95   | Mdn   | Mean   | Mdn   | p95   | Mdn   | Mean  | Mdn    | p95    | Mdn   | Mean   |
+|------------|-------|-------|-------|--------|-------|-------|-------|-------|--------|--------|-------|--------|
+| concurrent | 256.0 | 256.0 | 186.2 | 1527.3 | 162.0 | 191.0 | 121.7 | 982.4 | 1079.0 | 1253.0 | 804.4 | 6500.6 |
+|============|=======|=======|=======|========|=======|=======|=======|=======|========|========|=======|========|
+
+
+ℹ Request Token Statistics (Completed Requests)
+|============|=======|=======|=======|=======|=======|=======|=======|=======|=========|========|
+| Benchmark  | Input Tok    || Output Tok   || Total Tok    || Stream Iter  || Output Tok      ||
+| Strategy   | Per Req      || Per Req      || Per Req      || Per Req      || Per Stream Iter ||
+|            | Mdn   | p95   | Mdn   | p95   | Mdn   | p95   | Mdn   | p95   | Mdn     | p95    |
+|------------|-------|-------|-------|-------|-------|-------|-------|-------|---------|--------|
+| concurrent | 138.0 | 138.0 | 256.0 | 256.0 | 394.0 | 394.0 | 259.0 | 259.0 | 1.0     | 1.0    |
+|============|=======|=======|=======|=======|=======|=======|=======|=======|=========|========|
+
+
+ℹ Request Latency Statistics (Completed Requests)
+|============|=========|========|=======|=======|======|======|======|======|
+| Benchmark  | Request Latency || TTFT         || ITL        || TPOT       ||
+| Strategy   | Sec             || ms           || ms         || ms         ||
+|            | Mdn     | p95    | Mdn   | p95   | Mdn  | p95  | Mdn  | p95  |
+|------------|---------|--------|-------|-------|------|------|------|------|
+| concurrent | 2.8     | 2.8    | 188.0 | 209.6 | 10.1 | 10.3 | 10.8 | 10.9 |
+|============|=========|========|=======|=======|======|======|======|======|
+
+
+ℹ Server Throughput Statistics (All Requests)
+|============|=======|======|=========|==============|===============|==============|
+| Benchmark  | Requests             ||| Input Tokens | Output Tokens | Total Tokens |
+| Strategy   | Concurrency || Per Sec | Per Sec      | Per Sec       | Per Sec      |
+|            | Mdn   | Mean | Mean                                               ||||
+|------------|-------|------|---------|--------------|---------------|--------------|
+| concurrent | 16.0  | 13.5 | 4.9     | 805.4        | 1277.7        | 1966.3       |
+|============|=======|======|=========|==============|===============|==============|
+
+
+
+✔ Benchmarking complete, generated 1 benchmark(s)
+…   json    : 
+/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/week1_task1_formal_pers
+erver_cudagraph_on_cache_on_gpu4_repeat5_20260702_2016/week1_2_task1_engine_comp
+are__vllm__c16__p128__g256__identical/attempt_00/client.json

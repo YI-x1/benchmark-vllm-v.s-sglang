@@ -1,0 +1,34 @@
+{
+  "case_id": "tc_shipping_nested_004",
+  "category": "nested_object",
+  "should_call": true,
+  "predicted_tool": "create_shipping_address",
+  "predicted_args": {
+    "recipient": {
+      "name": "王五",
+      "phone": "13700137000"
+    },
+    "address": {
+      "city": "杭州市",
+      "district": "西湖区",
+      "street": "文三路88号"
+    }
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 300,
+  "completion_tokens": 60,
+  "total_tokens": 360,
+  "output_tokens_per_second": 78.11588345838679,
+  "total_tokens_per_second": 468.69530075032077,
+  "elapsed_ms": 768.0896297097206,
+  "error": ""
+}

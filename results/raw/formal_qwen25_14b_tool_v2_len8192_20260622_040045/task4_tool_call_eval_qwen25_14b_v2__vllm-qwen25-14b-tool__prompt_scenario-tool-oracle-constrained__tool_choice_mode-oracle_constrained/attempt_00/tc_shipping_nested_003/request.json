@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "给Alice在San FranciscoSOMA1 Market St创建一个收货地址，电话是+1-415-555-0100。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_shipping_address",
+        "description": "Create a shipping address for a user.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "recipient": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "phone": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "phone"
+              ],
+              "additionalProperties": false
+            },
+            "address": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                },
+                "district": {
+                  "type": "string"
+                },
+                "street": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city",
+                "district",
+                "street"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "recipient",
+            "address"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "create_shipping_address"
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 512
+}

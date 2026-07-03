@@ -1,0 +1,17 @@
+{
+  "case_count": 25,
+  "tool_choice_mode": "oracle_constrained",
+  "strict_tools": false,
+  "tool_call_accuracy": 0.76,
+  "tool_name_accuracy": 1.0,
+  "schema_match_rate": 1.0,
+  "argument_exact_match": 0.6,
+  "argument_semantic_match": 0.6,
+  "tool_selection_precision": 1.0,
+  "tool_selection_recall": 1.0,
+  "no_tool_accuracy": 1.0,
+  "malformed_json_rate": 0.0,
+  "parse_failure_rate": 0.0,
+  "elapsed_avg_ms": 625.74668,
+  "elapsed_p50_ms": 421.65
+}

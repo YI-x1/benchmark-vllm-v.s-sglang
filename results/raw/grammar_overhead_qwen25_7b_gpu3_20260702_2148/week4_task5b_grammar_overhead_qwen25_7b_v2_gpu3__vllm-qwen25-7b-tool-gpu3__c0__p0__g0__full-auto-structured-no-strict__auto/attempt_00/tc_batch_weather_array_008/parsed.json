@@ -1,0 +1,32 @@
+{
+  "case_id": "tc_batch_weather_array_008",
+  "category": "array_argument",
+  "should_call": true,
+  "predicted_tool": "get_batch_weather",
+  "predicted_args": {
+    "cities": [
+      "Boston",
+      "Chicago",
+      "Austin"
+    ],
+    "num_days": 1,
+    "unit": "celsius"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 243,
+  "completion_tokens": 41,
+  "total_tokens": 284,
+  "output_tokens_per_second": 78.35749302241669,
+  "total_tokens_per_second": 542.7689760577156,
+  "elapsed_ms": 523.2428759336472,
+  "error": ""
+}

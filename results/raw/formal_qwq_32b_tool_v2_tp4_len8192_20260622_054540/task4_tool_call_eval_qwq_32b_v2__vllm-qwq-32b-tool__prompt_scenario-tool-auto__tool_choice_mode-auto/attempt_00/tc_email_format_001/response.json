@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-aed82e64818c72b0",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给alice@example.com发一封主题为周报的邮件，正文是“本周进展正常”。我需要使用提供的send_email函数来完成这个任务。首先，我要确认函数的参数要求。函数需要to、subject和body这三个必填参数。用户已经提供了所有必要的信息：收件人是alice@example.com，主题是周报，正文内容已经给出。没有额外的参数，所以不需要处理其他选项。接下来，我需要将这些信息整理成JSON格式，按照函数的要求填入对应的参数中。检查一下有没有可能的拼写错误，比如邮箱地址是否正确，主题和正文是否准确。确认无误后，就可以生成工具调用了。确保JSON结构正确，没有语法错误，比如引号和逗号的位置。最后，把结果放在tool_call标签里。整个过程应该没问题，直接执行即可。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9624d055893e8240",
+            "function": {
+              "arguments": "{\"to\": \"alice@example.com\", \"subject\": \"周报\", \"body\": \"本周进展正常\"}",
+              "name": "send_email"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107782,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 207,
+    "total_tokens": 428,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

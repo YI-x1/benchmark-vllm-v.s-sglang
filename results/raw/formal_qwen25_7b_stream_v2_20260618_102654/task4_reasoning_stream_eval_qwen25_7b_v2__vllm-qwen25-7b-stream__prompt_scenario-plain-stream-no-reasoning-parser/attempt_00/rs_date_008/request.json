@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "2026-06-18 往前 30 天是哪一天？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0
+}

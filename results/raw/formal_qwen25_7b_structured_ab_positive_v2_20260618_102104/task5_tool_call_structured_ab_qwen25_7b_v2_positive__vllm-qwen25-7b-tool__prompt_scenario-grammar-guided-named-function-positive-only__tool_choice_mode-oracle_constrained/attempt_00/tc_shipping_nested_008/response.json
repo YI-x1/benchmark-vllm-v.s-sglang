@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-8c47a40d039a5be4",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8513f59d2a9e921e",
+            "function": {
+              "arguments": "{\n \"recipient\": {\n \"name\": \"小明\",\n \"phone\": \"13400134000\"\n },\n \"address\": {\n \"city\": \"成都市\",\n \"district\": \"武侯区\",\n \"street\": \"人民南路四段1号\"\n }\n}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781778327,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 297,
+    "total_tokens": 358,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

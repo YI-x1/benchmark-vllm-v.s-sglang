@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-8885942148ee81d8",
+  "object": "chat.completion",
+  "created": 1783000498,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然可以帮助您安排会议，请提供会议的标题、开始时间（请指定时区）、预计持续的分钟数以及其他可能需要的信息，如结束时间或地点等。如果暂时不需要这些信息，至少请告诉我会议的标题和开始时间以及时区。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 219,
+    "total_tokens": 275,
+    "completion_tokens": 56,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

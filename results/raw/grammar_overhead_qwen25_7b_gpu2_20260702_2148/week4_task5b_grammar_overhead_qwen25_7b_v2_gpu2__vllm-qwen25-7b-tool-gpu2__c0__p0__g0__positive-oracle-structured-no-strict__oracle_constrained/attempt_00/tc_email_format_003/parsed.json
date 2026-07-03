@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_email_format_003",
+  "category": "format_sensitive",
+  "should_call": true,
+  "predicted_tool": "send_email",
+  "predicted_args": {
+    "to": "pm@example.com",
+    "subject": "需求确认",
+    "body": "请确认新版需求范围"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 207,
+  "completion_tokens": 26,
+  "total_tokens": 233,
+  "output_tokens_per_second": 75.45681873197523,
+  "total_tokens_per_second": 676.2091832519319,
+  "elapsed_ms": 344.5679321885109,
+  "error": ""
+}

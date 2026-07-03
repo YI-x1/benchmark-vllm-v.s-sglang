@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9077aca3707fb3f9",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户想把10000日元换成美元。首先我需要确认他们需要的转换工具是否可用。根据提供的工具，有一个convert_currency函数，支持日元（JPY）和美元（USD）之间的转换。参数需要金额、原始货币和目标货币。用户给出的金额是10000，from_currency是JPY，to_currency是USD。所以应该调用这个函数，参数正确。不需要其他工具，直接调用即可。检查参数是否齐全，是的，金额和货币代码都有。所以生成对应的tool_call。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a53235a1bcb87a61",
+            "function": {
+              "arguments": "{\"amount\": 10000, \"from_currency\": \"JPY\", \"to_currency\": \"USD\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107439,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 163,
+    "prompt_tokens": 248,
+    "total_tokens": 411,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

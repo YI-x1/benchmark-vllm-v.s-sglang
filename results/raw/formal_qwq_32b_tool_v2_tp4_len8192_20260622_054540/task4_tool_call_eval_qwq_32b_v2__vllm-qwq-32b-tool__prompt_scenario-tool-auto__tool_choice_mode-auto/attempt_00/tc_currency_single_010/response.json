@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-83a7c87ebbbb5967",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是720元人民币换日元。首先我需要确定使用的工具。提供的函数是convert_currency，支持的货币包括CNY和JPY，所以可以使用这个函数。\n\n接下来要确认参数。用户给出的金额是720元，也就是amount是720。from_currency应该是CNY，因为人民币是CNY，而目标货币是日元JPY。所以参数应该是amount:720，from_currency:CNY，to_currency:JPY。\n\n需要检查参数是否正确，有没有遗漏或者错误。这里看起来没问题，都是必需的参数，并且在枚举范围内。所以应该生成对应的tool_call，调用convert_currency函数，传入这些参数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-aa28be9cff4dc5ce",
+            "function": {
+              "arguments": "{\"amount\": 720, \"from_currency\": \"CNY\", \"to_currency\": \"JPY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107461,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 246,
+    "total_tokens": 436,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

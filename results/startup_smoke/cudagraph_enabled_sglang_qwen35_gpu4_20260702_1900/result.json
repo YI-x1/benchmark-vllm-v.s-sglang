@@ -1,0 +1,31 @@
+{
+  "engine": "sglang",
+  "cuda_graph_expected": true,
+  "skip_server_warmup": false,
+  "ready": true,
+  "elapsed_s": 66.072,
+  "last_error": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+  "pid": 718837,
+  "command": [
+    "/nfs100/xiaoyixiao/.venvs/sglang/bin/python",
+    "-m",
+    "sglang.launch_server",
+    "--model-path",
+    "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+    "--served-model-name",
+    "Qwen/Qwen3.5-4B",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "30000",
+    "--trust-remote-code",
+    "--context-length",
+    "32768",
+    "--mem-fraction-static",
+    "0.70",
+    "--reasoning-parser",
+    "qwen3"
+  ],
+  "output_dir": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/startup_smoke/cudagraph_enabled_sglang_qwen35_gpu4_20260702_1900",
+  "returncode_before_stop": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-9996fa97cf2c90fb",
+  "object": "chat.completion",
+  "created": 1783000658,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-81555a777dc38440",
+            "type": "function",
+            "function": {
+              "name": "convert_currency",
+              "arguments": "{\n\n\n\"amount\": 500,\n\"from_currency\": \"CNY\",\n\"to_currency\": \"USD\"\n\n\n}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 246,
+    "total_tokens": 272,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

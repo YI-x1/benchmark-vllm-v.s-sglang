@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Python 表达式 bool([]) 和 bool([0]) 分别是什么？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0
+}

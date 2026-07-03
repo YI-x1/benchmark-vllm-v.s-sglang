@@ -1,0 +1,32 @@
+{
+  "type": "guidellm",
+  "description": "GuideLLM command template for an already-started OpenAI-compatible endpoint. Adjust flags to the installed GuideLLM version if needed.",
+  "command": [
+    "/nfs100/xiaoyixiao/.venvs/guidellm/bin/guidellm",
+    "benchmark",
+    "run",
+    "--target",
+    "{server_root_url}",
+    "--backend",
+    "openai_http",
+    "--request-format",
+    "/v1/chat/completions",
+    "--backend-kwargs",
+    "'{{\"validate_backend\":false}}'",
+    "--model",
+    "{served_model_name}",
+    "--processor",
+    "{tokenizer_path}",
+    "--data",
+    "prompt_tokens={prompt_len},output_tokens={gen_len}",
+    "--profile",
+    "concurrent",
+    "--rate",
+    "{concurrency}",
+    "--max-requests",
+    "{benchmark_requests}",
+    "--output-path",
+    "{raw_dir}/client.json"
+  ]
+}
+

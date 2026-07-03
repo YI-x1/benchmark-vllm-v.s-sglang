@@ -1,0 +1,41 @@
+{
+  "run_id": "20260702_151003_week3_task2_shared_prefix",
+  "task": "week3_task2_shared_prefix",
+  "task_config": "/nfs100/xiaoyixiao/tmp/week3-task2-shared-prefix-gpu4-port8003.json",
+  "status": "dry_run",
+  "server_lifecycle": "per_server",
+  "created_at": "2026-07-02T15:10:03+00:00",
+  "total_cases": 20,
+  "case_ids": [
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c1__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c1__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c2__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c2__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c4__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c4__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c8__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c8__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c16__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-on-gpu4__c16__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c1__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c1__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c2__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c2__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c4__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c4__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c8__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c8__p8192__g64__default__shared4096",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c16__p8192__g64__default__shared3072",
+    "week3_task2_shared_prefix__vllm-prefix-cache-off-gpu4__c16__p8192__g64__default__shared4096"
+  ],
+  "raw_root": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/20260702_151003_week3_task2_shared_prefix",
+  "log_root": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/logs/20260702_151003_week3_task2_shared_prefix",
+  "hardware_info": {
+    "hostname": "n30195-14",
+    "platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nvidia_smi": "0, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n1, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n2, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n3, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n4, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n5, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n6, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n7, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06"
+  },
+  "git_commit": "unavailable: [Errno 2] No such file or directory: 'git'"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a25b1fff75755e4d",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要把100美元换算成人民币。首先，我需要确认用户提供的金额和货币类型。用户提到的是100美元，也就是USD，要转换成CNY。接下来，我需要调用提供的convert_currency函数。这个函数需要三个参数：amount、from_currency和to_currency。参数都满足，金额是100，来源货币是USD，目标货币是CNY。检查一下参数是否在枚举列表中，确实都有。所以直接构造工具调用的JSON对象，填入对应的值。确保没有遗漏任何必填字段，然后返回正确的工具调用格式。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b3a92c0d4cc4aa64",
+            "function": {
+              "arguments": "{\"amount\": 100, \"from_currency\": \"USD\", \"to_currency\": \"CNY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107433,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 172,
+    "prompt_tokens": 250,
+    "total_tokens": 422,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-8750a1ec48233501",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给李四创建一个收货地址，地址是上海市浦东新区世纪大道100号，电话是13900139000。首先，我需要确认用户提供的信息是否符合函数的要求。\n\n看一下函数的参数结构，需要recipient和address两个对象。recipient需要name和phone，这里李四的名字和电话都提供了，没问题。address部分需要city、district和street。用户给的地址是上海市浦东新区世纪大道100号，所以city应该是“上海市”，district是“浦东新区”，street是“世纪大道100号”。这里可能需要注意街道的格式是否要包含门牌号，但根据示例，street字段应该包含完整的街道信息，包括门牌号，所以这样填是对的。\n\n检查是否有额外的属性或者缺失的字段，确保没有多余的信息。然后按照函数的参数结构组装JSON对象。recipient对象包含name和phone，address对象包含city、district和street。确认所有必填字段都存在，没有遗漏。最后生成正确的tool_call结构，确保JSON格式正确，没有语法错误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-bb857adecca69cdb",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"李四\", \"phone\": \"13900139000\"}, \"address\": {\"city\": \"上海市\", \"district\": \"浦东新区\", \"street\": \"世纪大道100号\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107622,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 304,
+    "prompt_tokens": 298,
+    "total_tokens": 602,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

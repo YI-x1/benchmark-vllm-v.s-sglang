@@ -1,0 +1,27 @@
+{
+  "case_id": "tc_calculator_numbers_003",
+  "category": "number_format",
+  "should_call": true,
+  "predicted_tool": "calculate",
+  "predicted_args": {
+    "expression": "(82 - 17) / 5",
+    "precision": 6
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 199,
+  "completion_tokens": 34,
+  "total_tokens": 233,
+  "output_tokens_per_second": 78.04434993981812,
+  "total_tokens_per_second": 534.8333392934594,
+  "elapsed_ms": 435.64973026514053,
+  "error": ""
+}

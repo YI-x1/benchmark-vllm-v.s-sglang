@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-95ff2189a1aba5e5",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询纽约和西雅图未来四天的天气。首先，我需要确认用户提供的城市名称是否正确，以及他们需要的天数和单位。用户提到的是“New York”和“Seattle”，这两个都是正确的英文城市名，应该没问题。天数是4天，符合函数参数中的1到7天的范围。单位方面，用户没有特别指定，但根据之前的对话历史或者地区习惯，可能需要默认使用摄氏或华氏温度。不过这里用户可能在中国，可能更倾向于摄氏，但不确定。不过根据问题本身，用户可能希望用华氏，因为是美国城市。或者可能需要进一步确认，但根据工具的参数，必须指定单位，所以可能需要假设或者选择其中一个。但用户可能没有说明，可能需要默认选摄氏？或者可能需要询问，但根据指示，应该直接调用函数，所以可能需要选一个默认值。或者可能用户之前有偏好？但这里没有历史记录，所以可能需要选其中一个。或者可能函数需要必须指定，所以这里可能需要假设，比如用摄氏，或者可能用户希望华氏？或者可能应该用摄氏，因为国际通用？或者可能需要看工具的默认值，但工具参数里没有默认值，所以必须指定。因此，可能需要选择其中一个，但用户没有说明，可能需要回复询问单位？但根据问题，用户可能希望我直接调用函数，所以可能需要假设单位。或者可能用户在中国，所以用摄氏？或者可能美国城市常用华氏？这里可能需要选华氏，因为用户可能更习惯当地单位。所以最终决定参数是：城市是[\"New York\", \"Seattle\"]，天数4，单位fahrenheit。然后构造JSON调用get_batch_weather函数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-90308695ae89ad80",
+            "function": {
+              "arguments": "{\"cities\": [\"New York\", \"Seattle\"], \"num_days\": 4, \"unit\": \"fahrenheit\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107673,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 416,
+    "prompt_tokens": 244,
+    "total_tokens": 660,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

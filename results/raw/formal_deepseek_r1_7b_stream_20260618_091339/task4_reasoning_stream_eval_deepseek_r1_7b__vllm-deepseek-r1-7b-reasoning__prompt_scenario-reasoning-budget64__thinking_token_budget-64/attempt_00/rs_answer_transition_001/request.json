@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "请先思考再给最终答案：一个数的三倍加 7 等于 31，这个数是多少？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 64
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-88933ac808522dd4",
+  "object": "chat.completion",
+  "created": 1783000672,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b804e37d95e6dadc",
+            "type": "function",
+            "function": {
+              "name": "create_invoice",
+              "arguments": "{\"customer\": \"Umbrella\", \"currency\": \"CNY\", \"items\": [{\"name\": \"服务费\", \"quantity\": 1, \"unit_price\": 1000}, {\"name\": \"培训费\", \"quantity\": 2, \"unit_price\": 300}]}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 306,
+    "total_tokens": 371,
+    "completion_tokens": 65,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-ac459843ce76007c",
+  "object": "chat.completion",
+  "created": 1783000513,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然可以帮助您找餐厅，请问您想在哪个城市找餐厅？喜欢哪种 cuisine 的食物？还有，您希望人均消费不超过多少呢？如果没有特别要求的话，我们也可以直接开始搜索。请提供这些信息。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 221,
+    "total_tokens": 269,
+    "completion_tokens": 48,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

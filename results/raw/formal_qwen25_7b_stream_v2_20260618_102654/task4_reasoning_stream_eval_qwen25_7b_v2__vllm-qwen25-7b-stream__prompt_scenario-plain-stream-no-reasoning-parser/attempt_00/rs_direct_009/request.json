@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只回答一个数字：7 的平方是多少？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0
+}

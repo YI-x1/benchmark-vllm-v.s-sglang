@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-aa34d832783b7d7e",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "为了查询广州后天的天气情况，我需要先确定今天的日期以及如何计算后天的日期。不过，既然您询问的是“后天”，我们可以假设今天是查询时的当前日期。现在，我会调用天气查询工具来获取信息。\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8b6a5d3499738ba1",
+            "function": {
+              "arguments": "{\"city\": \"广州\", \"date\": \"2023-04-15\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782100977,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 215,
+    "total_tokens": 312,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

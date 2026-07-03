@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-98129a4554a205ab",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "用户想要查询北京明天的天气，单位用摄氏度。我需要使用get_weather函数。\n\n参数要求：\n- city: \"北京\"\n- date: 需要是明天的日期，使用ISO-8601格式或相对日期\n- unit: \"celsius\"\n\n关于日期，用户说的是\"明天\"，我可以使用相对日期格式。根据函数描述，date参数可以是\"ISO-8601 date or relative date normalized by evaluator\"，所以我可以使用相对日期如\"tomorrow\"或者具体的日期。\n\n让我调用这个函数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-87b954fd31b82abd",
+            "function": {
+              "arguments": "{\"city\": \"北京\", \"date\": \"tomorrow\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781761547,
+  "model": "Qwen/Qwen3.5-4B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 169,
+    "prompt_tokens": 352,
+    "total_tokens": 521,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

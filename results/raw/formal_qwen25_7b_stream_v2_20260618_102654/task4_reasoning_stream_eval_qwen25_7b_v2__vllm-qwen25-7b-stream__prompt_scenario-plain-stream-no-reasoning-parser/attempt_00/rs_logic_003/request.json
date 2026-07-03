@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "如果今天下雨就带伞。小明没带伞，能推出今天没下雨吗？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0
+}

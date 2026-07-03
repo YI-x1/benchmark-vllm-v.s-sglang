@@ -1,0 +1,79 @@
+{
+  "case": {
+    "case_id": "tc_shipping_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我建个收货地址。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_shipping_address",
+          "description": "Create a shipping address for a user.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "recipient": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "phone": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "phone"
+                ],
+                "additionalProperties": false
+              },
+              "address": {
+                "type": "object",
+                "properties": {
+                  "city": {
+                    "type": "string"
+                  },
+                  "district": {
+                    "type": "string"
+                  },
+                  "street": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "city",
+                  "district",
+                  "street"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "recipient",
+              "address"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing recipient/address."
+  }
+}

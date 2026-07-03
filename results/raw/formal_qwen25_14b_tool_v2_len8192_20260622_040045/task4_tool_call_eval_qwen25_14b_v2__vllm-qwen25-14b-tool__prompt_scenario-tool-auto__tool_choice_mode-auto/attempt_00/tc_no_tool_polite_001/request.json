@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "谢谢你，今天先这样。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_reminder",
+        "description": "Create a reminder.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "due_at": {
+              "type": "string"
+            },
+            "priority": {
+              "type": "string",
+              "enum": [
+                "low",
+                "normal",
+                "high"
+              ]
+            }
+          },
+          "required": [
+            "title",
+            "due_at"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

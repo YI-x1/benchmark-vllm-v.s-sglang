@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-ac718a3f44b7c984",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "用户想要查询北京、上海、广州未来三天的天气。我需要使用 get_batch_weather 函数来获取这些信息。\n\n根据函数参数要求：\n- cities: 需要是城市名称数组，用户要求的是北京、上海、广州\n- num_days: 用户要求未来三天，所以是3\n- unit: 用户没有指定单位，我可以选择摄氏度（celsius）作为默认单位\n\n让我调用这个函数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b919a4854a7f0c9d",
+            "function": {
+              "arguments": "{\"cities\": [\"北京\", \"上海\", \"广州\"], \"num_days\": 3, \"unit\": \"celsius\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781752908,
+  "model": "Qwen/Qwen3.5-4B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 151,
+    "prompt_tokens": 364,
+    "total_tokens": 515,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

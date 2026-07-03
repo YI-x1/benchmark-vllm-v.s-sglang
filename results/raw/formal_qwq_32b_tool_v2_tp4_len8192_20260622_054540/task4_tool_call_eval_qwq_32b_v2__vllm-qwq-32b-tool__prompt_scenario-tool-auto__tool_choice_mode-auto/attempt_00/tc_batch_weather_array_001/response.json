@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-be5201dcae681d51",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询北京、上海、广州未来三天的天气情况。首先，我需要确认用户的需求是否明确。用户提到了三个城市，时间范围是未来三天，但没有指定温度单位。根据工具的要求，必须包含单位参数，所以需要默认选择一个。通常在中国， Celsius（摄氏度）更常用，所以我会选择celsius作为单位。\n\n接下来，检查工具的参数要求。工具需要cities数组，至少一个城市，这里用户给了三个，没问题。num_days要在1到7之间，用户要3天，符合要求。单位必须是celsius或fahrenheit，这里选celsius。所有必填参数都满足了，没有额外的参数，符合additionalProperties为false的要求。\n\n然后，我需要构造正确的JSON参数。城市列表是[\"北京\", \"上海\", \"广州\"]，天数3，单位celsius。确保没有拼写错误，城市名称用中文拼音首字母大写吗？不过工具应该能处理中文，所以直接使用用户提供的名称。最后，生成对应的tool_call结构，确保格式正确，没有语法错误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a1c76e425e52ca0e",
+            "function": {
+              "arguments": "{\"cities\": [\"北京\", \"上海\", \"广州\"], \"num_days\": 3, \"unit\": \"celsius\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107660,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 273,
+    "prompt_tokens": 245,
+    "total_tokens": 518,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

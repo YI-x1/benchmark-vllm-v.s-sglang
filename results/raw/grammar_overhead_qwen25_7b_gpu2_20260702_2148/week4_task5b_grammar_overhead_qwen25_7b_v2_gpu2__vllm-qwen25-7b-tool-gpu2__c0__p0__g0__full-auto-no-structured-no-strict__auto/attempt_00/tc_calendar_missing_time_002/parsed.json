@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_calendar_missing_time_002",
+  "category": "required_missing",
+  "should_call": false,
+  "predicted_tool": "create_calendar_event",
+  "predicted_args": {
+    "title": "项目复盘会",
+    "start_time": "2023-10-05T14:00:00Z",
+    "duration_minutes": 60,
+    "timezone": "UTC"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": false,
+  "schema_match": false,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": false,
+  "false_call": true,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 221,
+  "completion_tokens": 129,
+  "total_tokens": 350,
+  "output_tokens_per_second": 80.16282515008832,
+  "total_tokens_per_second": 217.4960372289218,
+  "elapsed_ms": 1609.22472178936,
+  "error": ""
+}

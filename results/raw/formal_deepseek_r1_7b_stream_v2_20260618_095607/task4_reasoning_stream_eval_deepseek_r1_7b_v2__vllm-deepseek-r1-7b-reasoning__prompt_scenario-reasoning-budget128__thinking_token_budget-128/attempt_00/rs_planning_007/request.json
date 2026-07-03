@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "规划一个两周的模型评测迭代节奏。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

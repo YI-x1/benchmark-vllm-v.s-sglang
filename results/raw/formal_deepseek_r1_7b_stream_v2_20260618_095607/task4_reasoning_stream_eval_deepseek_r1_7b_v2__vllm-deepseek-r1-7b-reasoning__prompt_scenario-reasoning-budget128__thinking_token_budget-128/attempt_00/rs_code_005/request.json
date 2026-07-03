@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "这段代码输出什么？\n\nfor i in range(2):\n    pass\nprint(i)"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

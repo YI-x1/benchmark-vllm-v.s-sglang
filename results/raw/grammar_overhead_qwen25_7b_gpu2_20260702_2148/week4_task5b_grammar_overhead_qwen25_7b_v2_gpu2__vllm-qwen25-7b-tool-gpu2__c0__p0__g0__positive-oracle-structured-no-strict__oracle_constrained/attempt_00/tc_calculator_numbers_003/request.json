@@ -1,0 +1,53 @@
+{
+  "case": {
+    "case_id": "tc_calculator_numbers_003",
+    "category": "number_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "算一下 82 减 17 后除以 5。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "calculate",
+          "description": "Evaluate a simple arithmetic expression.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "expression": {
+                "type": "string"
+              },
+              "precision": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "calculate",
+      "arguments": {
+        "expression": "(82 - 17) / 5"
+      }
+    },
+    "semantic_match_fields": [
+      "expression"
+    ],
+    "notes": "Calculator expression."
+  }
+}

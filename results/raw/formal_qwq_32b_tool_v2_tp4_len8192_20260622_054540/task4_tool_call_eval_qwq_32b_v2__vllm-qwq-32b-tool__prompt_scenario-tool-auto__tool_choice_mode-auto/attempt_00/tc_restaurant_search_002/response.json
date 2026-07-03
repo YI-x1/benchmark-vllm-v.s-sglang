@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-84805cc63af6bac1",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要在北京找人均300元以内的日料餐厅。首先，我需要确定用户的需求。他们明确提到了北京和日料，所以这两个参数是必须的。价格方面是300元以内，所以max_price_per_person应该是300。排序方式用户没有特别说明，可能需要默认按评分排序，或者可能需要进一步询问，但根据提供的函数，sort_by的选项有rating、distance、price。这里用户可能更关心价格和评分，但因为已经有价格限制，可能默认按评分排序比较合理。接下来，我需要检查可用的工具，search_restaurants函数正好符合需求，参数包括city、cuisine、max_price_per_person和sort_by。所以应该调用这个函数，参数填北京、日料、300，sort_by可能选rating，因为用户可能希望推荐高评分的餐厅。不需要调用天气函数，因为用户的问题不涉及天气。确认参数是否正确，没有遗漏，然后生成对应的tool_call。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ac153ff6f89d0326",
+            "function": {
+              "arguments": "{\"city\": \"北京\", \"cuisine\": \"日料\", \"max_price_per_person\": 300, \"sort_by\": \"rating\"}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107881,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 261,
+    "prompt_tokens": 326,
+    "total_tokens": 587,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

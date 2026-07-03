@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "A 比 B 高，C 比 A 矮但比 B 高。三人身高从高到低排序。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 64
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9e5fc41164184ebc",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我用计算器算12的平方。首先，我需要确认用户的需求是什么。12的平方就是12乘以12，对吧？不过用户可能希望得到一个准确的结果，或者需要小数点后的位数？不过平方的话通常结果是整数，所以可能不需要太多精度。\n\n接下来，我要检查可用的工具。用户提供的函数是calculate，参数需要expression和可选的precision。这里expression应该是\"12*12\"或者\"12^2\"，不过不同的计算器可能有不同的表达方式。可能需要用乘法更保险，因为有些系统可能不支持幂运算符。然后precision参数，因为12的平方是144，整数，所以precision设为0应该没问题，或者用户没指定的话可能默认不需要小数。\n\n然后，我需要确保参数正确。expression必须存在，这里没问题。precision的范围是0到6，所以0是有效的。然后构造JSON对象，调用calculate函数，参数是expression:\"12*12\"，precision可能可以省略，但用户没说要小数，所以加上precision:0可能更好，或者根据函数要求，precision不是必须的，所以可能只需要提供expression。不过根据函数定义，required只有expression，所以可以只传expression。不过用户可能希望结果准确，所以直接计算即可。\n\n最后，生成tool_call的JSON，确保格式正确，没有语法错误。确认之后返回正确的结构。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a9e93168bfa721b1",
+            "function": {
+              "arguments": "{\"expression\": \"12*12\"}",
+              "name": "calculate"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107868,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 332,
+    "prompt_tokens": 193,
+    "total_tokens": 525,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

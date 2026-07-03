@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "tc_single_weather_001",
+    "elapsed_ms": 4509.579,
+    "expected_should_call": true,
+    "predicted_should_call": true,
+    "expected_tool_name": "get_weather",
+    "predicted_tool_name": "get_weather",
+    "malformed_json": false,
+    "status": "success"
+  },
+  {
+    "case_id": "tc_no_tool_001",
+    "elapsed_ms": 2165.999,
+    "expected_should_call": false,
+    "predicted_should_call": false,
+    "expected_tool_name": null,
+    "predicted_tool_name": null,
+    "malformed_json": false,
+    "status": "success"
+  }
+]

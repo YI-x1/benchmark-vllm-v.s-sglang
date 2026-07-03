@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Python 表达式 bool([]) 和 bool([0]) 分别是什么？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 64
+  }
+}

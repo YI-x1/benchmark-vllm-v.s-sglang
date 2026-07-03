@@ -1,0 +1,50 @@
+{
+  "task": "week4_task6a_reasoning_stream_deepseek_r1_7b_v2",
+  "execution_mode": "custom_matrix",
+  "model_config": "configs/models/deepseek_r1_distill_qwen_7b.json",
+  "output_root": "results",
+  "defaults": {
+    "cases_path": "data/reasoning_stream_eval/reasoning_stream_cases_v2.jsonl"
+  },
+  "client": {
+    "type": "reasoning_stream_evaluator",
+    "config": "configs/clients/reasoning_stream_evaluator.json"
+  },
+  "servers": [
+    {
+      "id": "vllm-deepseek-r1-7b-reasoning",
+      "config": "configs/servers/vllm_reasoning_stream.json",
+      "overrides": {
+        "gpu_ids": [
+          7
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "7"
+        },
+        "max_model_len": 32768,
+        "gpu_memory_utilization": "0.80",
+        "reasoning_parser": "deepseek_r1"
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "reasoning-budget64",
+        "thinking_token_budget": 64
+      },
+      {
+        "prompt_scenario": "reasoning-budget128",
+        "thinking_token_budget": 128
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 60,
+    "retries": 0,
+    "server_ready_timeout_s": 1800,
+    "client_timeout_s": 1800,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

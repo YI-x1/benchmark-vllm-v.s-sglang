@@ -1,0 +1,66 @@
+{
+  "case": {
+    "case_id": "tc_stock_array_003",
+    "category": "array_argument",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "查一下 00700, 09988 的最新股价。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_stock_quotes",
+          "description": "Get latest stock quotes.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "symbols": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "market": {
+                "type": "string",
+                "enum": [
+                  "US",
+                  "CN",
+                  "HK"
+                ]
+              }
+            },
+            "required": [
+              "symbols",
+              "market"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "get_stock_quotes",
+      "arguments": {
+        "symbols": [
+          "00700",
+          "09988"
+        ],
+        "market": "HK"
+      }
+    },
+    "semantic_match_fields": [
+      "symbols"
+    ],
+    "notes": "Stock symbol array."
+  }
+}

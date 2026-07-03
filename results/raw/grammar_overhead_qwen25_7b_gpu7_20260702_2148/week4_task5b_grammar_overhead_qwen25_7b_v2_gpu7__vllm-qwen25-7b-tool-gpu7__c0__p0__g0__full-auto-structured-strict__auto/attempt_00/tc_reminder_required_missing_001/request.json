@@ -1,0 +1,57 @@
+{
+  "case": {
+    "case_id": "tc_reminder_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "提醒我一下。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_reminder",
+          "description": "Create a reminder.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "due_at": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "normal",
+                  "high"
+                ]
+              }
+            },
+            "required": [
+              "title",
+              "due_at"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing title/due time."
+  }
+}

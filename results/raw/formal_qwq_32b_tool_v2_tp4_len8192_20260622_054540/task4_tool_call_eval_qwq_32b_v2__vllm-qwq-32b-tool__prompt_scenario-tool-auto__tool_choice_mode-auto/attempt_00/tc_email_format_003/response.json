@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9c91785a0511961d",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给pm@example.com发一封邮件，主题是需求确认，正文写“请确认新版需求范围”。我需要先确认用户的需求是否正确。首先，检查邮箱地址是否正确，pm@example.com看起来没问题。然后主题和正文内容是否符合要求，用户已经明确给出，应该直接使用。接下来，我需要调用提供的send_email函数。这个函数需要三个参数：to、subject和body，都是必填的。用户提供的参数都齐全，所以可以直接构造工具调用。确保没有额外的参数，符合函数的要求。最后，生成正确的JSON格式，确保没有语法错误。这样就能正确发送邮件了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8bca713c8cd07d41",
+            "function": {
+              "arguments": "{\"to\": \"pm@example.com\", \"subject\": \"需求确认\", \"body\": \"请确认新版需求范围\"}",
+              "name": "send_email"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107789,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 178,
+    "prompt_tokens": 209,
+    "total_tokens": 387,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

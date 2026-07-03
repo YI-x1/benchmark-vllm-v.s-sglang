@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a3756e6ab088c03e",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要给小明创建一个收货地址。首先，我需要确认用户提供的所有信息是否完整。用户提到的地址是成都市武侯区人民南路四段1号，电话是13400134000。根据工具的要求，收货地址需要包含收件人和地址两个部分，每个部分都有必填字段。\n\n首先看收件人部分，需要姓名和电话。小明的名字已经给出，电话号码也提供了，这部分应该没问题。接下来是地址部分，必须包括城市、区和街道。用户给出的地址中，城市是成都市，区是武侯区，街道是人民南路四段1号。这些信息都符合要求，没有缺失。\n\n接下来要检查是否有额外的属性，但用户没有提供其他信息，所以不需要处理额外字段。然后，按照工具的参数结构，需要将recipient和address分别组织成对象。确保每个对象内的字段都正确无误，没有拼写错误。例如，\"district\"应该是“武侯区”，而“street”是“人民南路四段1号”。\n\n最后，确认所有必填字段都存在，没有遗漏。这样就可以构造正确的JSON参数，调用create_shipping_address函数了。整个过程需要确保数据准确，符合函数定义的结构，避免格式错误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9e99c58be3505928",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"小明\", \"phone\": \"13400134000\"}, \"address\": {\"city\": \"成都市\", \"district\": \"武侯区\", \"street\": \"人民南路四段1号\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107654,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 299,
+    "total_tokens": 647,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

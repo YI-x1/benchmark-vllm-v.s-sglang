@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "查一下南京、苏州未来2天的天气。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "get_batch_weather",
+        "description": "Get weather forecast for multiple cities.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "cities": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            },
+            "num_days": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 7
+            },
+            "unit": {
+              "type": "string",
+              "enum": [
+                "celsius",
+                "fahrenheit"
+              ]
+            }
+          },
+          "required": [
+            "cities",
+            "num_days",
+            "unit"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

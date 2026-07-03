@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a3ef6c514fb18eb7",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-bea11d8146e5badc",
+            "function": {
+              "arguments": "{\n  \"recipient\": {\n    \"name\": \"李四\",\n    \"phone\": \"13900139000\"\n  },\n  \"address\": {\n    \"city\": \"上海市\",\n    \"district\": \"浦东新区\",\n    \"street\": \"世纪大道100号\"\n  }\n}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782108270,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 298,
+    "total_tokens": 367,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

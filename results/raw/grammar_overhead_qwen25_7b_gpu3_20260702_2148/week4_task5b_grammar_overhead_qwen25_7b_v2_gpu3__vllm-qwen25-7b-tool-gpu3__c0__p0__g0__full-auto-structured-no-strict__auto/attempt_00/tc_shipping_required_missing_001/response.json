@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-a58da6d047979cb8",
+  "object": "chat.completion",
+  "created": 1783000512,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了帮助您创建收货地址，请提供以下信息：\n1. 收货人姓名\n2. 收货人电话号码\n3. 城市名称\n4. 区域名称\n5. 街道详细地址\n\n请依次输入这些信息，我将为您创建收货地址。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 278,
+    "total_tokens": 345,
+    "completion_tokens": 67,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

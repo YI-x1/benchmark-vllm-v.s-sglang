@@ -1,0 +1,52 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "判断情感：这家店服务很好。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "search_restaurants",
+        "description": "Search restaurants.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            },
+            "cuisine": {
+              "type": "string"
+            },
+            "max_price_per_person": {
+              "type": "number"
+            },
+            "sort_by": {
+              "type": "string",
+              "enum": [
+                "rating",
+                "distance",
+                "price"
+              ]
+            }
+          },
+          "required": [
+            "city",
+            "cuisine"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

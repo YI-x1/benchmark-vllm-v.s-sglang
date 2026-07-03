@@ -1,0 +1,58 @@
+{
+  "case": {
+    "case_id": "tc_email_format_004",
+    "category": "format_sensitive",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给 ops@example.com 发一封邮件，主题是报警处理，正文写“服务已恢复，请继续观察”。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "send_email",
+          "description": "Send an email.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "body": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "to",
+              "subject",
+              "body"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "send_email",
+      "arguments": {
+        "to": "ops@example.com",
+        "subject": "报警处理",
+        "body": "服务已恢复，请继续观察"
+      }
+    },
+    "semantic_match_fields": [
+      "body"
+    ],
+    "notes": "Email format."
+  }
+}

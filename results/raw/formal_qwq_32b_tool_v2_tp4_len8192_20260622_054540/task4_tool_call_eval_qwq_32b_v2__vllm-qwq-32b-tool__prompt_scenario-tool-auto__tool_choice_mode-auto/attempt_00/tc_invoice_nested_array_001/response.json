@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a056674765fcd9f7",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给客户ACME创建一张发票，包含项目A两件单价30，项目B一件单价45，币种是CNY。首先我需要确认用户的需求是否明确。用户提到的项目和数量、单价都清楚，币种也指定了CNY。接下来我要检查提供的函数参数是否符合要求。\n\n函数create_invoice需要customer、currency和items三个必填参数。customer是字符串，这里用户给了\"ACME\"，没问题。currency必须是CNY、USD或EUR中的一个，用户选的是CNY，符合要求。items是一个数组，每个项目需要name、quantity和unit_price，且至少有一个项目。用户提供了两个项目，A和B，每个都有数量和单价，看起来都符合。\n\n现在需要把用户的信息转换成函数的参数格式。customer字段填\"ACME\"，currency是\"CNY\"。items数组里有两个对象，第一个是name:\"项目 A\"，quantity:2，unit_price:30；第二个是name:\"项目 B\"，quantity:1，unit_price:45。需要确保没有额外的属性，并且所有必填字段都存在。\n\n有没有可能用户提到的“项目 A”和“项目 B”需要更规范的名称？比如是否应该用英文或者特定格式？但用户直接用了中文，所以保持原样应该没问题。数量和单价都是数字，没问题。币种正确。确认所有参数都正确后，就可以构造tool_call的JSON了。确保没有语法错误，比如引号闭合和逗号正确。最后检查一遍参数是否都正确无误，然后生成对应的tool_call结构。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-84a89fbe3c2ab069",
+            "function": {
+              "arguments": "{\"customer\": \"ACME\", \"currency\": \"CNY\", \"items\": [{\"name\": \"项目 A\", \"quantity\": 2, \"unit_price\": 30}, {\"name\": \"项目 B\", \"quantity\": 1, \"unit_price\": 45}]}",
+              "name": "create_invoice"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107804,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 419,
+    "prompt_tokens": 305,
+    "total_tokens": 724,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

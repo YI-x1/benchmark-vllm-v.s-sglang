@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "3 个苹果和 2 个梨共 19 元，苹果每个 5 元，梨每个多少钱？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

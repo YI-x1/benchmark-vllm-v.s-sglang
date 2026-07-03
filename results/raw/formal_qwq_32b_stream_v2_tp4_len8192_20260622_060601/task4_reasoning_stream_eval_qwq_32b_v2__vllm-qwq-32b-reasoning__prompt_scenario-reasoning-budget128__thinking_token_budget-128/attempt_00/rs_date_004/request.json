@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "从 2026-01-31 加 1 个月，按自然月语义可能有什么歧义？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "case": {
+    "case_id": "tc_invoice_nested_array_003",
+    "category": "nested_array",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给客户 Initech 创建一张发票：license 5 件单价 49.9，币种 EUR。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_invoice",
+          "description": "Create an invoice with line items.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "customer": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string",
+                "enum": [
+                  "CNY",
+                  "USD",
+                  "EUR"
+                ]
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "quantity": {
+                      "type": "integer"
+                    },
+                    "unit_price": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "quantity",
+                    "unit_price"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "customer",
+              "currency",
+              "items"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_invoice",
+      "arguments": {
+        "customer": "Initech",
+        "currency": "EUR",
+        "items": [
+          {
+            "name": "license",
+            "quantity": 5,
+            "unit_price": 49.9
+          }
+        ]
+      }
+    },
+    "semantic_match_fields": [
+      "items"
+    ],
+    "notes": "Nested invoice item array."
+  }
+}

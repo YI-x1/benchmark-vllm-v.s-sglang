@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b7fcf5c0e6196871",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是88.5英镑折合人民币是多少。我需要使用提供的convert_currency函数来转换货币。首先，确认参数：金额是88.5，来源货币是GBP，目标货币是CNY。检查函数的参数要求，确保这三个参数都正确且在枚举范围内。英镑（GBP）和人民币（CNY）都在支持的列表里，没问题。然后构造tool_call的JSON对象，填入正确的名称和参数。最后确保格式正确，没有额外的属性。这样应该就能正确调用函数得到结果了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b25a3df6827e82c3",
+            "function": {
+              "arguments": "{\"amount\": 88.5, \"from_currency\": \"GBP\", \"to_currency\": \"CNY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107442,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 247,
+    "total_tokens": 407,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-a476de1e30c9126c",
+  "object": "chat.completion",
+  "created": 1783000531,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a5c6615cef0efc0d",
+            "type": "function",
+            "function": {
+              "name": "get_stock_quotes",
+              "arguments": "{\"symbols\": [\"BABA\", \"JD\"], \"market\": \"US\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 213,
+    "total_tokens": 244,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

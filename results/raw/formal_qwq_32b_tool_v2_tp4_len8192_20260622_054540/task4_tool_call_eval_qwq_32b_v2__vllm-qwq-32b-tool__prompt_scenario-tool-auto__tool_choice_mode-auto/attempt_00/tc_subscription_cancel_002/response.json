@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9714214b9957b9d7",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，我现在需要帮用户 user_456 取消他们的 team_plan 订阅，原因是不再需要。首先，我得确认用户提供的工具中有没有相关的函数。根据提供的工具信息，确实有一个 cancel_subscription 函数。\n\n接下来，我需要检查这个函数的参数要求。函数需要 user_id、plan_id 和 reason，这些都是必填项。此外还有一个可选参数 immediate，但用户没有特别提到是否需要立即取消，所以可能不需要设置这个参数，或者默认值可能由系统处理。\n\n用户的信息中已经明确给出了 user_id 是 user_456，plan_id 是 team_plan，reason 是“不再需要”。因此，我需要将这些参数填入函数调用中。由于没有提到 immediate，我应该忽略这个参数，或者根据常规处理不传递它，因为 additionalProperties 是 false，所以不能添加额外的参数。\n\n现在，我需要确保参数的格式正确。user_id 和 plan_id 都是字符串类型，reason 也是字符串，没问题。然后构造 JSON 对象，包含这三个必填参数。最后，生成对应的 tool_call 结构，确保语法正确，没有遗漏任何必填字段。\n\n确认一遍所有参数都正确无误后，就可以生成正确的 tool_call 了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9f7ef7bc95124135",
+            "function": {
+              "arguments": "{\"user_id\": \"user_456\", \"plan_id\": \"team_plan\", \"reason\": \"不再需要\"}",
+              "name": "cancel_subscription"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107923,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 301,
+    "prompt_tokens": 223,
+    "total_tokens": 524,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

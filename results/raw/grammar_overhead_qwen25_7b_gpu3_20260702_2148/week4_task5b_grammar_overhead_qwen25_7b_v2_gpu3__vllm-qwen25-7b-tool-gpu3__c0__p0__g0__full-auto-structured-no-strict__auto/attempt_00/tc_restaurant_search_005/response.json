@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-a0c381d9c39db40e",
+  "object": "chat.completion",
+  "created": 1783000548,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-97151eaafad68583",
+            "type": "function",
+            "function": {
+              "name": "search_restaurants",
+              "arguments": "{\"city\": \"成都\", \"cuisine\": \"火锅\", \"max_price_per_person\": 120}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 323,
+    "total_tokens": 362,
+    "completion_tokens": 39,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

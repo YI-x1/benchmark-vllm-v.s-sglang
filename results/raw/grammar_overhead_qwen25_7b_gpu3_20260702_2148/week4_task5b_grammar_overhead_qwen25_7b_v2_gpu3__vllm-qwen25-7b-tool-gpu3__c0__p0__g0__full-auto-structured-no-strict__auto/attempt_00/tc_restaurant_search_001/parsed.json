@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_restaurant_search_001",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_restaurants",
+  "predicted_args": {
+    "city": "上海",
+    "cuisine": "川菜",
+    "max_price_per_person": 200
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 324,
+  "completion_tokens": 40,
+  "total_tokens": 364,
+  "output_tokens_per_second": 77.51146337400804,
+  "total_tokens_per_second": 705.3543167034733,
+  "elapsed_ms": 516.0527005791664,
+  "error": ""
+}

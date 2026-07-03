@@ -1,0 +1,72 @@
+{
+  "task": "week3_task2_shared_prefix",
+  "description": "Measure vLLM shared-prefix performance with vLLM bench serve.",
+  "model_config": "configs/models/qwen35_4b.json",
+  "output_root": "results",
+  "client": {
+    "type": "vllm_bench_serve",
+    "config": "configs/clients/vllm_bench.json",
+    "section": "serve"
+  },
+  "servers": [
+    {
+      "id": "vllm-prefix-cache-on",
+      "config": "configs/servers/vllm.json",
+      "overrides": {
+        "gpu_ids": [
+          1
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "1"
+        },
+        "prefix_caching_flag": "--enable-prefix-caching",
+        "chunked_prefill_flag": "--enable-chunked-prefill"
+      }
+    },
+    {
+      "id": "vllm-prefix-cache-off",
+      "config": "configs/servers/vllm.json",
+      "overrides": {
+        "gpu_ids": [
+          1
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "1"
+        },
+        "prefix_caching_flag": "--no-enable-prefix-caching",
+        "chunked_prefill_flag": "--enable-chunked-prefill"
+      }
+    }
+  ],
+  "matrix": {
+    "concurrency": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "prompt_lens": [
+      8192
+    ],
+    "gen_lens": [
+      64
+    ],
+    "shared_prefix_lens": [
+      1024,
+      2048,
+      3072,
+      4096,
+      5120,
+      6144
+    ]
+  },
+  "run": {
+    "warmup_requests": 16,
+    "benchmark_requests": 256,
+    "retries": 2,
+    "server_ready_timeout_s": 900,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

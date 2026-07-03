@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-ad2ecf1b898b1b2f",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询西安到青岛后天的机票。首先，我需要确定用户提到的日期是哪一天。假设今天是2023年10月5日，那么后天就是10月7日。接下来，用户可能希望找到当天从西安起飞到青岛的航班。用户没有指定时间段，所以可能需要默认设置为“any”以覆盖全天的航班。然后，我需要调用search_flights函数，参数包括origin_city为“西安”，destination_city为“青岛”，date为“2023-10-07”，time_window为“any”。这样就能获取到所有可用的航班信息。另外，用户可能还关心价格或航班时间，但根据现有工具，只能先提供航班搜索结果。如果有需要，可能需要进一步询问是否需要筛选时间窗口或转换货币，但当前问题只需要机票查询，所以先执行搜索。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b5dfbb5a28f9000e",
+            "function": {
+              "arguments": "{\"origin_city\": \"西安\", \"destination_city\": \"青岛\", \"date\": \"后天\", \"time_window\": \"any\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107420,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 460,
+    "total_tokens": 696,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

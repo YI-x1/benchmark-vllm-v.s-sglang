@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a8a8bcf84119b93c",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是纽约今晚的天气，单位要华氏度。首先我需要确定用户需要的具体信息。纽约是城市名，今晚应该是指今天晚上的日期，可能需要转换成具体的日期格式，比如YYYY-MM-DD。不过“今晚”可能指的是今天之后的某个时间段，比如日落到明天凌晨，但通常天气预报可能按日期划分，可能需要确认具体日期。不过用户可能只需要当前日期的晚上，所以可能直接使用当前日期。日期方面，假设今天是2023-10-05，那么今晚可能还是同一天，但有时可能跨到次日，不过可能需要明确。不过用户没有给出具体日期，可能需要默认今天。或者可能需要根据当前时间判断，但作为函数调用，可能需要用户提供日期，但用户这里只说了“今晚”，可能需要将日期设为当前日期。或者可能函数内部可以处理相对日期，但根据函数定义，参数需要日期字符串，所以可能需要用户提供。但用户没有明确日期，可能需要用今天日期。例如，假设今天是2023-10-05，那么日期参数填当天。另外，单位是华氏度，所以参数unit设为\"fahrenheit\"。因此，调用get_weather函数，参数是city: \"纽约\"，date: 当前日期，unit: \"fahrenheit\"。需要确保日期格式正确。可能用户说的今晚可能是指今天的日期，所以直接使用今天的日期。例如，如果今天是10月5日，那么date参数就是\"2023-10-05\"。所以最终的函数调用应该是这些参数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a401a9029b3db96d",
+            "function": {
+              "arguments": "{\"city\": \"纽约\", \"date\": \"2023-10-05\", \"unit\": \"fahrenheit\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107335,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 392,
+    "prompt_tokens": 211,
+    "total_tokens": 603,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

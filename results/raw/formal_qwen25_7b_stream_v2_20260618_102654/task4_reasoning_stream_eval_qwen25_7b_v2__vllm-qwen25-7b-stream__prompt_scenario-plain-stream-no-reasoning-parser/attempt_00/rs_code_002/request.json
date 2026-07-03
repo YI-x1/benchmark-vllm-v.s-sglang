@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "这段 Python 输出什么？\n\na = [1, 2]\nb = a\nb.append(3)\nprint(a)"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0
+}

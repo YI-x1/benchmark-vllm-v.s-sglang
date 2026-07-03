@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-97658eb48fb964c8",
+  "object": "chat.completion",
+  "created": 1783000530,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b7ab9620df17b05a",
+            "type": "function",
+            "function": {
+              "name": "create_invoice",
+              "arguments": "{\"customer\": \"ACME\", \"currency\": \"CNY\", \"items\": [{\"name\": \"项目 A\", \"quantity\": 2, \"unit_price\": 30}, {\"name\": \"项目 B\", \"quantity\": 1, \"unit_price\": 45}]}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 303,
+    "total_tokens": 377,
+    "completion_tokens": 74,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

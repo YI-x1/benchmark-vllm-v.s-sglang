@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-8d031abfb8ff0e7b",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants to convert 350 Euros to US Dollars. Let me check the available functions. There's a convert_currency function that takes amount, from_currency, and to_currency. The parameters need to be numbers and the currencies from the specified enum. So, the amount here is 350, from_currency is EUR, and to_currency is USD. I need to make sure those currencies are in the allowed list. Looking at the enum, EUR and USD are both there. So I should call the function with those parameters. Let me structure the JSON correctly. The arguments should be a JSON object with those three keys. I'll double-check the required fields to ensure I didn't miss any. All set, I think.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9504f73d71ce5a07",
+            "function": {
+              "arguments": "{\"amount\": 350, \"from_currency\": \"EUR\", \"to_currency\": \"USD\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107450,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 189,
+    "prompt_tokens": 243,
+    "total_tokens": 432,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

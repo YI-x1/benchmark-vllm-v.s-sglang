@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只输出英文单词：猫的英文是什么？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0
+}

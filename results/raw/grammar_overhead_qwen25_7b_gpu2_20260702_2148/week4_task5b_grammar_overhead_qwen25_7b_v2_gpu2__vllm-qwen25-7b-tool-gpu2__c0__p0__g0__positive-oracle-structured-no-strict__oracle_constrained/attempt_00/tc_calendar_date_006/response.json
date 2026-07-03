@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-b893af6e8a18e51f",
+  "object": "chat.completion",
+  "created": 1783000666,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b8eebcc0f3bd1b99",
+            "type": "function",
+            "function": {
+              "name": "create_calendar_event",
+              "arguments": "{\"title\": \"招聘面试\", \"start_time\": \"后天 11:00\", \"duration_minutes\": 45, \"timezone\": \"Asia/Shanghai\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 232,
+    "total_tokens": 270,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

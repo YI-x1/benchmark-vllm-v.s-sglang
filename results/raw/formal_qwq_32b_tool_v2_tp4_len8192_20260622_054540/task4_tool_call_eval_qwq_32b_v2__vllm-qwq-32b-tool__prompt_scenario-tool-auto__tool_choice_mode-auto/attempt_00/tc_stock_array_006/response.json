@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-aa0f3bc2a6b2b2bc",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查BABA和JD的最新股价。首先，我需要确定这两个股票代码对应的市场。BABA是阿里巴巴的股票，通常在美国上市，所以市场应该是US。JD是京东，同样是在美国纳斯达克上市，所以市场也是US。接下来，我需要调用提供的get_stock_quotes函数。函数需要symbols参数作为数组，里面包含这两个代码，还有market参数选US。检查一下参数是否正确，symbols是数组，必须至少一个，这里有两个，没问题。market的枚举包括US，符合要求。所以应该构造一个调用这个函数的JSON，参数正确。然后返回工具调用的格式。确认没有其他参数需要添加，additionalProperties设为false，所以不需要加其他东西。好的，这样应该没问题了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8c38dbcc37078363",
+            "function": {
+              "arguments": "{\"symbols\": [\"BABA\", \"JD\"], \"market\": \"US\"}",
+              "name": "get_stock_quotes"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107714,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 215,
+    "total_tokens": 412,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

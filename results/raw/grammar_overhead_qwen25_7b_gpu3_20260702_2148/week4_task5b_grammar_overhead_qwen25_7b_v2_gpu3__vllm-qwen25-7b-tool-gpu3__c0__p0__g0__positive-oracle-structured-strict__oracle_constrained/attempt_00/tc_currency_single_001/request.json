@@ -1,0 +1,71 @@
+{
+  "case": {
+    "case_id": "tc_currency_single_001",
+    "category": "amount_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "把 100 美元换算成人民币。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "convert_currency",
+          "description": "Convert money from one currency to another.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "from_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              },
+              "to_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              }
+            },
+            "required": [
+              "amount",
+              "from_currency",
+              "to_currency"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "convert_currency",
+      "arguments": {
+        "amount": 100,
+        "from_currency": "USD",
+        "to_currency": "CNY"
+      }
+    },
+    "semantic_match_fields": [],
+    "notes": "Currency conversion amount/enum."
+  }
+}

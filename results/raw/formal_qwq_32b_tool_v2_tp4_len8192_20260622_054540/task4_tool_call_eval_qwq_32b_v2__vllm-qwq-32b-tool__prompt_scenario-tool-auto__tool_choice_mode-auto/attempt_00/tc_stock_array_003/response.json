@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-bc807b132829193a",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查00700和09988的最新股价。首先，我需要确定这些股票代码对应的市场。00700是腾讯控股，属于香港股市，而09988是京东集团-SW，同样是在香港上市的。所以市场参数应该选HK。接下来，我需要调用get_stock_quotes函数，参数symbols是这两个代码的数组，market设为HK。检查一下参数是否正确，确保数组里有这两个股票代码，并且市场参数在枚举范围内。确认无误后，就可以生成工具调用了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a80ad8859b26708a",
+            "function": {
+              "arguments": "{\"symbols\": [\"00700\", \"09988\"], \"market\": \"HK\"}",
+              "name": "get_stock_quotes"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107704,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 224,
+    "total_tokens": 390,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

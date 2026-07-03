@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-9acece559999c6e9",
+  "object": "chat.completion",
+  "created": 1783000507,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然可以帮助您找餐厅，请问您想在哪个城市找餐厅？喜欢哪种 cuisine 的食物？还有，您希望每人最高消费是多少呢？如果没有特别要求的话，我们还可以按照评分、距离或者价格进行排序。请您提供这些信息。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 225,
+    "total_tokens": 278,
+    "completion_tokens": 53,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

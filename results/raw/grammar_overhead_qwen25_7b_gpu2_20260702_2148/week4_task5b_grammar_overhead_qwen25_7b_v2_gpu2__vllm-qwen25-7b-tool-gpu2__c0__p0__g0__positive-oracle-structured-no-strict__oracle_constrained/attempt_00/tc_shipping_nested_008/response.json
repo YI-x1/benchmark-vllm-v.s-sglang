@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-94992695731c88f8",
+  "object": "chat.completion",
+  "created": 1783000657,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8659a619edc7ef60",
+            "type": "function",
+            "function": {
+              "name": "create_shipping_address",
+              "arguments": "{\n \"recipient\": {\n \"name\": \"小明\",\n \"phone\": \"13400134000\"\n },\n \"address\": {\n \"city\": \"成都市\",\n \"district\": \"武侯区\",\n \"street\": \"人民南路四段1号\"\n }\n}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 297,
+    "total_tokens": 358,
+    "completion_tokens": 61,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

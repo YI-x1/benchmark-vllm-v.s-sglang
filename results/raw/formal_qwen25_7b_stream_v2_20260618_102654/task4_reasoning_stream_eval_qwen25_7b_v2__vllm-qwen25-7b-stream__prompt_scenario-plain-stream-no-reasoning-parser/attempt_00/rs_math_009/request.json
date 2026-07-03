@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "如果一个数减少 20% 后是 80，这个数原来是多少？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0
+}

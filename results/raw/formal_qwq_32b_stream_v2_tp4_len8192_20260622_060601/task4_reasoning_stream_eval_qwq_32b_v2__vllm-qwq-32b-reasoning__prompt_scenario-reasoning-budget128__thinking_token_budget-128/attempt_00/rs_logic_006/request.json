@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "如果一个陈述为真会导致它为假，这类陈述有什么问题？简短说明。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

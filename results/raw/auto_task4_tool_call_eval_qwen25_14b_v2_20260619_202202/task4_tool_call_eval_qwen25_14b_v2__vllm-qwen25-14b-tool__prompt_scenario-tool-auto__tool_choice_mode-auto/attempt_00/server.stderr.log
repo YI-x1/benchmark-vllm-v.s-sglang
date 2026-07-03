@@ -1,0 +1,109 @@
+(EngineCore pid=317809) /usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py:57: UserWarning: Failed to get the IP address, using 0.0.0.0 by default. The value can be set by the environment variable VLLM_HOST_IP or HOST_IP.
+(EngineCore pid=317809)   distributed_init_method = get_distributed_init_method(get_ip(), get_open_port())
+(EngineCore pid=317809) Loading safetensors checkpoint shards:   0% Completed | 0/8 [00:00<?, ?it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  12% Completed | 1/8 [00:00<00:05,  1.32it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  25% Completed | 2/8 [00:01<00:05,  1.17it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  38% Completed | 3/8 [00:02<00:04,  1.18it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  50% Completed | 4/8 [00:03<00:03,  1.25it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  62% Completed | 5/8 [00:03<00:02,  1.31it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  75% Completed | 6/8 [00:04<00:01,  1.34it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards:  88% Completed | 7/8 [00:05<00:00,  1.36it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards: 100% Completed | 8/8 [00:05<00:00,  1.62it/s]
+(EngineCore pid=317809) Loading safetensors checkpoint shards: 100% Completed | 8/8 [00:05<00:00,  1.40it/s]
+(EngineCore pid=317809) 
+(EngineCore pid=317809) Process EngineCore:
+(EngineCore pid=317809) Traceback (most recent call last):
+(EngineCore pid=317809)   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=317809)     self.run()
+(EngineCore pid=317809)   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+(EngineCore pid=317809)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1140, in run_engine_core
+(EngineCore pid=317809)     raise e
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=317809)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=317809)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=317809)     return func(*args, **kwargs)
+(EngineCore pid=317809)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=317809)     super().__init__(
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 128, in __init__
+(EngineCore pid=317809)     kv_cache_config = self._initialize_kv_caches(vllm_config)
+(EngineCore pid=317809)                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=317809)     return func(*args, **kwargs)
+(EngineCore pid=317809)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 261, in _initialize_kv_caches
+(EngineCore pid=317809)     kv_cache_configs = get_kv_cache_configs(
+(EngineCore pid=317809)                        ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_utils.py", line 1998, in get_kv_cache_configs
+(EngineCore pid=317809)     _check_enough_kv_cache_memory(
+(EngineCore pid=317809)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_utils.py", line 714, in _check_enough_kv_cache_memory
+(EngineCore pid=317809)     raise ValueError(
+(EngineCore pid=317809) ValueError: To serve at least one request with the models's max seq len (32768), (6.0 GiB KV cache is needed, which is larger than the available KV cache memory (2.51 GiB). Based on the available memory, the estimated maximum model length is 13680. Try increasing `gpu_memory_utilization` or decreasing `max_model_len` when initializing the engine. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+[rank0]:[W619 20:23:03.306195660 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=317609) Traceback (most recent call last):
+(APIServer pid=317609)   File "/usr/local/bin/vllm", line 10, in <module>
+(APIServer pid=317609)     sys.exit(main())
+(APIServer pid=317609)              ^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/main.py", line 92, in main
+(APIServer pid=317609)     args.dispatch_function(args)
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=317609)     uvloop.run(run_server(args))
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=317609)     return __asyncio.run(
+(APIServer pid=317609)            ^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+(APIServer pid=317609)     return runner.run(main)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=317609)     return self._loop.run_until_complete(task)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=317609)     return await main
+(APIServer pid=317609)            ^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=317609)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=317609)     async with build_async_engine_client(
+(APIServer pid=317609)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=317609)     return await anext(self.gen)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=317609)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=317609)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=317609)     return await anext(self.gen)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=317609)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=317609)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=317609)     return cls(
+(APIServer pid=317609)            ^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=317609)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=317609)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=317609)     return func(*args, **kwargs)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=317609)     return AsyncMPClient(*client_args)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=317609)     return func(*args, **kwargs)
+(APIServer pid=317609)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=317609)     super().__init__(
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=317609)     with launch_core_engines(
+(APIServer pid=317609)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=317609)   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=317609)     next(self.gen)
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1119, in launch_core_engines
+(APIServer pid=317609)     wait_for_engine_startup(
+(APIServer pid=317609)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1178, in wait_for_engine_startup
+(APIServer pid=317609)     raise RuntimeError(
+(APIServer pid=317609) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

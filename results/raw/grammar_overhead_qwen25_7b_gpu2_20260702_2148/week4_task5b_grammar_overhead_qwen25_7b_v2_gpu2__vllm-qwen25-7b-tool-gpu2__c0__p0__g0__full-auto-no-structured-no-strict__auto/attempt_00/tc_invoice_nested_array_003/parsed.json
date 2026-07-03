@@ -1,0 +1,34 @@
+{
+  "case_id": "tc_invoice_nested_array_003",
+  "category": "nested_array",
+  "should_call": true,
+  "predicted_tool": "create_invoice",
+  "predicted_args": {
+    "customer": "Initech",
+    "currency": "EUR",
+    "items": [
+      {
+        "name": "license",
+        "quantity": 5,
+        "unit_price": 49.9
+      }
+    ]
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 292,
+  "completion_tokens": 53,
+  "total_tokens": 345,
+  "output_tokens_per_second": 78.58076367970145,
+  "total_tokens_per_second": 511.51629187730185,
+  "elapsed_ms": 674.4653210043907,
+  "error": ""
+}

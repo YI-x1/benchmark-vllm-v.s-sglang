@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只回答“是”或“否”：太阳是恒星吗？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 64
+  }
+}

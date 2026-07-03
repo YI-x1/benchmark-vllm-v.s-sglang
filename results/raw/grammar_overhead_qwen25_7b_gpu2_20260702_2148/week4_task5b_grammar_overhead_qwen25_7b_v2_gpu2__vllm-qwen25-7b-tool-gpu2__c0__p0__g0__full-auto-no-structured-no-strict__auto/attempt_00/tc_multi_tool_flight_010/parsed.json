@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_multi_tool_flight_010",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_flights",
+  "predicted_args": {
+    "origin_city": "London",
+    "destination_city": "Paris",
+    "date": "2023-10-06",
+    "time_window": "evening"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 460,
+  "completion_tokens": 52,
+  "total_tokens": 512,
+  "output_tokens_per_second": 78.87474644051599,
+  "total_tokens_per_second": 776.6128880296959,
+  "elapsed_ms": 659.2731177806854,
+  "error": ""
+}

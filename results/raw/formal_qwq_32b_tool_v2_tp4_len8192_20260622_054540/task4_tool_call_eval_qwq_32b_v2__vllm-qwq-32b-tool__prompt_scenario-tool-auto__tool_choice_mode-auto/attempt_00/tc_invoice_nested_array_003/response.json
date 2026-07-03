@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b1c75a605be76195",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给Initech创建一张发票，内容是license 5件，单价49.9欧元。首先我需要确认用户提供的所有必要信息是否齐全。客户名称是Initech，商品是license，数量5，单价49.9，币种是EUR。看起来这些信息都齐了。\n\n接下来我要检查工具中的函数参数。函数create_invoice需要customer、currency和items三个必填项。items是一个数组，每个项目需要name、quantity和unit_price。用户给出的数据都符合这些要求，所以没问题。\n\n然后确认币种是否在枚举范围内，用户指定的是EUR，这在允许的CNY、USD、EUR里，没问题。数量是5，是整数，单价49.9是数字，符合要求。所以可以直接调用函数，填入对应的参数。需要确保JSON格式正确，没有额外的属性，并且items数组至少有一个项。这里应该没问题，所以生成对应的tool_call。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-957049632430a45f",
+            "function": {
+              "arguments": "{\"customer\": \"Initech\", \"currency\": \"EUR\", \"items\": [{\"name\": \"license\", \"quantity\": 5, \"unit_price\": 49.9}]}",
+              "name": "create_invoice"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107819,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 294,
+    "total_tokens": 551,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

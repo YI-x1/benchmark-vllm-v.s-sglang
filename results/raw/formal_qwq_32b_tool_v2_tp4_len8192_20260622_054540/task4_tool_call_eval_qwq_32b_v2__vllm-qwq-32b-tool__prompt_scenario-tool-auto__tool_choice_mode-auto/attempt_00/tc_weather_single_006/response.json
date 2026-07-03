@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-bcba3102fc42e042",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问广州后天会不会下雨，并且要求用摄氏度查询。首先，我需要确定用户需要的具体信息：城市是广州，日期是后天，单位是摄氏度。接下来，我需要调用天气预报的函数get_weather，传入这三个参数。检查参数是否齐全，城市、日期、单位都提供了，所以可以直接生成工具调用。确保日期格式正确，可能需要转换为具体的日期字符串，比如如果是今天是2023-10-05，后天就是2023-10-07，但用户可能只需要“后天”这样的相对日期，所以直接使用“后天”应该没问题。然后，正确填写函数参数，确保单位是celsius。最后，生成对应的JSON结构放在tool_call标签里。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-84720dd74d676856",
+            "function": {
+              "arguments": "{\"city\": \"广州\", \"date\": \"后天\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107316,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 206,
+    "prompt_tokens": 217,
+    "total_tokens": 423,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

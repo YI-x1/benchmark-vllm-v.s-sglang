@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-84d7b3d3ec6d8933",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8fc93be5e93e5a23",
+            "function": {
+              "arguments": "{\n  \"customer\": \"Initech\",\n  \"currency\": \"EUR\",\n  \"items\": [\n    {\n      \"name\": \"license\",\n      \"quantity\": 5,\n      \"unit_price\": 49.9\n    }\n  ]\n}",
+              "name": "create_invoice"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101352,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 292,
+    "total_tokens": 346,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

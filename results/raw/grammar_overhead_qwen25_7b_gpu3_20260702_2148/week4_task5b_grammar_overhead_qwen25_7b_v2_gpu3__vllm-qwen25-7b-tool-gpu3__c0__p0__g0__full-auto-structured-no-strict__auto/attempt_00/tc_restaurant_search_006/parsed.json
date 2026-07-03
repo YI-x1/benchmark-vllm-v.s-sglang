@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_restaurant_search_006",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_restaurants",
+  "predicted_args": {
+    "city": "广州",
+    "cuisine": "早茶",
+    "max_price_per_person": 100
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 324,
+  "completion_tokens": 40,
+  "total_tokens": 364,
+  "output_tokens_per_second": 78.1671001470317,
+  "total_tokens_per_second": 711.3206113379886,
+  "elapsed_ms": 511.72424107789993,
+  "error": ""
+}

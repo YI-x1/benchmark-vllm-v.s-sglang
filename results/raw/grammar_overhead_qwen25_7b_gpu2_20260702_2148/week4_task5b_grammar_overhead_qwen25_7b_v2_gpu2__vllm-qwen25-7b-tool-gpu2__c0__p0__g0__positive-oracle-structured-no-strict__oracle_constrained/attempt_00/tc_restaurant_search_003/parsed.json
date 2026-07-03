@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_restaurant_search_003",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_restaurants",
+  "predicted_args": {
+    "city": "杭州",
+    "cuisine": "本帮菜",
+    "max_price_per_person": 150
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 325,
+  "completion_tokens": 27,
+  "total_tokens": 352,
+  "output_tokens_per_second": 75.29121954688668,
+  "total_tokens_per_second": 981.5744177964485,
+  "elapsed_ms": 358.60755294561386,
+  "error": ""
+}

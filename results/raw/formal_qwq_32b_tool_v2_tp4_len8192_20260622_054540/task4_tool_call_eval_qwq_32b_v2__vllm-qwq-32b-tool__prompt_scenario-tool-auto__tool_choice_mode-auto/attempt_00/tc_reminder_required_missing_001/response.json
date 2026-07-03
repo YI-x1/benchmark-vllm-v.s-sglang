@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-ae3eee2b407b0851",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我提醒他一下，但需要更多信息才能创建提醒。首先，必须的参数是标题和截止时间。用户没有提供具体的标题内容，我需要问他提醒的具体内容是什么。另外，截止时间也没有提到，需要确认具体的时间点。虽然优先级是可选的，但也可以询问用户是否需要设置优先级。所以，我应该先回复用户，请求提供这些必要的信息。比如问：“您需要提醒的内容是什么？请提供提醒的标题和截止时间。” 这样就能获取到所需的信息来调用create_reminder函数了。\n</think>\n\n我需要更多的信息来创建您的提醒。请提供以下内容：\n1. 提醒的标题（具体内容）\n2. 截止时间（例如：\"2024-01-01 15:30\" 或 \"明天下午5点\"）\n3. 优先级（可选：低/正常/高）\n\n例如：\"提醒我明天下午3点开会，优先级高\"",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107566,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 211,
+    "total_tokens": 421,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

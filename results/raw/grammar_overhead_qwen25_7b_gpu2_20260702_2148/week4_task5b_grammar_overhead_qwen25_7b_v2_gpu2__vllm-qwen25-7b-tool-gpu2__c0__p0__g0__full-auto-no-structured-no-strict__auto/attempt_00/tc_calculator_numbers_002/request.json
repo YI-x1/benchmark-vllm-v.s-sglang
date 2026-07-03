@@ -1,0 +1,53 @@
+{
+  "case": {
+    "case_id": "tc_calculator_numbers_002",
+    "category": "number_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "用计算器计算 15 乘以 37。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "calculate",
+          "description": "Evaluate a simple arithmetic expression.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "expression": {
+                "type": "string"
+              },
+              "precision": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              }
+            },
+            "required": [
+              "expression"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "calculate",
+      "arguments": {
+        "expression": "15 * 37"
+      }
+    },
+    "semantic_match_fields": [
+      "expression"
+    ],
+    "notes": "Calculator expression."
+  }
+}

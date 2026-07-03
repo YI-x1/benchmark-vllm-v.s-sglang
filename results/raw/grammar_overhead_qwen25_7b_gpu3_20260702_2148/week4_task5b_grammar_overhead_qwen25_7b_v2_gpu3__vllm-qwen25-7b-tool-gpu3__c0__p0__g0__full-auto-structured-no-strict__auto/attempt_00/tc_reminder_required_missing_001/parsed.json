@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_reminder_required_missing_001",
+  "category": "required_missing",
+  "should_call": false,
+  "predicted_tool": "create_reminder",
+  "predicted_args": {
+    "title": "提交报告",
+    "due_at": "2023-04-15T17:00:00Z",
+    "priority": "normal"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": false,
+  "schema_match": false,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": false,
+  "false_call": true,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 209,
+  "completion_tokens": 87,
+  "total_tokens": 296,
+  "output_tokens_per_second": 79.44877732000744,
+  "total_tokens_per_second": 270.3084837554276,
+  "elapsed_ms": 1095.0451716780663,
+  "error": ""
+}

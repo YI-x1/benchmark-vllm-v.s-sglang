@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_weather_single_004",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "get_weather",
+  "predicted_args": {
+    "city": "Tokyo",
+    "date": "Saturday",
+    "unit": "celsius"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 212,
+  "completion_tokens": 34,
+  "total_tokens": 246,
+  "output_tokens_per_second": 78.02367907977731,
+  "total_tokens_per_second": 564.5242662830947,
+  "elapsed_ms": 435.7651472091675,
+  "error": ""
+}

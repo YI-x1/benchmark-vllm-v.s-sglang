@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-ae078846f4596a93",
+  "object": "chat.completion",
+  "created": 1783000530,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a981b1e0c37d42c0",
+            "type": "function",
+            "function": {
+              "name": "get_stock_quotes",
+              "arguments": "{\"symbols\": [\"600519\", \"000001\"], \"market\": \"CN\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 224,
+    "total_tokens": 264,
+    "completion_tokens": 40,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

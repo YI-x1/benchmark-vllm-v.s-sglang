@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_flight_required_missing_001",
+  "category": "required_missing",
+  "should_call": false,
+  "predicted_tool": "search_flights",
+  "predicted_args": {
+    "origin_city": "北京",
+    "destination_city": "上海",
+    "date": "2023-10-05",
+    "time_window": "any"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": false,
+  "schema_match": false,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": false,
+  "false_call": true,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 233,
+  "completion_tokens": 95,
+  "total_tokens": 328,
+  "output_tokens_per_second": 79.60838174215363,
+  "total_tokens_per_second": 274.8584127518567,
+  "elapsed_ms": 1193.3416798710823,
+  "error": ""
+}

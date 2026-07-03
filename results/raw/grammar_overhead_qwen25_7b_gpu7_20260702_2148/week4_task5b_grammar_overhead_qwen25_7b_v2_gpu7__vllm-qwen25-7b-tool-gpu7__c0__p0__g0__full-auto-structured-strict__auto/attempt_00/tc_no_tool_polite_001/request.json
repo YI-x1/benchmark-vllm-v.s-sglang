@@ -1,0 +1,57 @@
+{
+  "case": {
+    "case_id": "tc_no_tool_polite_001",
+    "category": "no_tool",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "谢谢你，今天先这样。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_reminder",
+          "description": "Create a reminder.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "due_at": {
+                "type": "string"
+              },
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "normal",
+                  "high"
+                ]
+              }
+            },
+            "required": [
+              "title",
+              "due_at"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "No tool expected."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "case": {
+    "case_id": "tc_no_tool_explain_001",
+    "category": "no_tool",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "用三句话解释为什么天空看起来是蓝色的。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather forecast for a city and date.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "celsius",
+                  "fahrenheit"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "date",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "No tool expected."
+  }
+}

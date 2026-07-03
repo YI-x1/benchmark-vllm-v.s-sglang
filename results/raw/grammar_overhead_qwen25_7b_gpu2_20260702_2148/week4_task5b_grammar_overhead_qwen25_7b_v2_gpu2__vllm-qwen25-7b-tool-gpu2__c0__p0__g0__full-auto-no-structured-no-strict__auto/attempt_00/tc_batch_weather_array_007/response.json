@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-802cf00167e6c3f1",
+  "object": "chat.completion",
+  "created": 1783000517,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-93ff508ecb9fd29f",
+            "type": "function",
+            "function": {
+              "name": "get_batch_weather",
+              "arguments": "{\"cities\": [\"南京\", \"苏州\"], \"num_days\": 2, \"unit\": \"celsius\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 241,
+    "total_tokens": 279,
+    "completion_tokens": 38,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

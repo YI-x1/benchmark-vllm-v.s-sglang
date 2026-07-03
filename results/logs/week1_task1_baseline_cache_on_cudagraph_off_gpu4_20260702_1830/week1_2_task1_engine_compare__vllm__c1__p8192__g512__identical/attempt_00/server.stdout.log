@@ -1,0 +1,19 @@
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299] 
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.20.0
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299]   █▄█▀ █     █     █     █  model   /nfs100/xiaoyixiao/models/Qwen3.5-4B
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:299] 
+(APIServer pid=713848) INFO 07-02 10:49:38 [utils.py:233] non-default args: {'model_tag': '/nfs100/xiaoyixiao/models/Qwen3.5-4B', 'host': '0.0.0.0', 'model': '/nfs100/xiaoyixiao/models/Qwen3.5-4B', 'trust_remote_code': True, 'max_model_len': 32768, 'enforce_eager': True, 'served_model_name': ['Qwen/Qwen3.5-4B'], 'gpu_memory_utilization': 0.8, 'enable_prefix_caching': True}
+(APIServer pid=713848) INFO 07-02 10:49:38 [model.py:555] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=713848) INFO 07-02 10:49:38 [model.py:1680] Using max model len 32768
+(APIServer pid=713848) WARNING 07-02 10:49:38 [config.py:367] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(APIServer pid=713848) INFO 07-02 10:49:38 [config.py:387] Warning: Prefix caching in Mamba cache 'align' mode is currently enabled. Its support for Mamba layers is experimental. Please report any issues you may observe.
+(APIServer pid=713848) INFO 07-02 10:49:38 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=713848) WARNING 07-02 10:49:38 [vllm.py:896] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(APIServer pid=713848) WARNING 07-02 10:49:38 [vllm.py:914] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(APIServer pid=713848) INFO 07-02 10:49:38 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'])
+(APIServer pid=713848) INFO 07-02 10:49:39 [vllm.py:1089] Cudagraph is disabled under eager mode
+(APIServer pid=713848) INFO 07-02 10:49:39 [compilation.py:303] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=713848) INFO 07-02 10:49:40 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=713848) INFO 07-02 10:49:40 [nixl_utils.py:32] NIXL is available

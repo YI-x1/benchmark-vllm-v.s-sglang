@@ -1,0 +1,73 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "给客户 ACME 创建一张发票：项目 A 2 件单价 30 元，项目 B 1 件单价 45 元，币种 CNY。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_invoice",
+        "description": "Create an invoice with line items.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "customer": {
+              "type": "string"
+            },
+            "currency": {
+              "type": "string",
+              "enum": [
+                "CNY",
+                "USD",
+                "EUR"
+              ]
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "quantity": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "unit_price": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "name",
+                  "quantity",
+                  "unit_price"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "customer",
+            "currency",
+            "items"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

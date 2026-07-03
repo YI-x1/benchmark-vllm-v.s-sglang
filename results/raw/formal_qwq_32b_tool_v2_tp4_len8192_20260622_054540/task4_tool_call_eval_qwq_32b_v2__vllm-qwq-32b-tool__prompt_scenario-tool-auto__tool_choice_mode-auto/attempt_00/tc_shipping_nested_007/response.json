@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-98a6060df3d64ee8",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要为Bob创建一个收货地址。首先，我需要确认用户提供的所有信息是否符合函数的要求。函数需要recipient和address两个对象。\n\nRecipient部分需要name和phone。用户已经给出了名字Bob，电话是+44-20-1234-5678，这部分没问题。\n\n接下来是address，必须包括city、district和street。用户提供的地址是London Camden 221B Baker Street。这里可能需要拆分这些信息。通常，城市是London，区应该是Camden，街道是221B Baker Street。不过有时候Baker Street可能属于Camden区，所以需要确认是否正确。不过根据用户输入的顺序，可能city是London，district是Camden，street是221B Baker Street。这样组合起来应该符合参数要求。\n\n需要确保没有额外的属性，并且所有必填字段都存在。检查参数结构是否正确，然后构造JSON对象。电话号码格式没有问题，包含国家代码。所以最终的参数应该正确无误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b7870edd7b27b53e",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"Bob\", \"phone\": \"+44-20-1234-5678\"}, \"address\": {\"city\": \"London\", \"district\": \"Camden\", \"street\": \"221B Baker Street\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107649,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 293,
+    "prompt_tokens": 302,
+    "total_tokens": 595,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

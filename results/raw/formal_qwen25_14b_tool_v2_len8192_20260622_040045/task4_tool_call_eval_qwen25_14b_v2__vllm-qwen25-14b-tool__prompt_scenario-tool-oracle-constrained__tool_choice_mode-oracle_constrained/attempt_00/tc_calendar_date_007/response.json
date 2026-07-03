@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a3ddf73a0c910196",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a0d20faabd27c11c",
+            "function": {
+              "arguments": "{\n  \"title\": \"预算讨论\",\n  \"start_time\": \"2026-06-30T09:30:00\",\n  \"duration_minutes\": 120,\n  \"timezone\": \"Asia/Shanghai\"\n}",
+              "name": "create_calendar_event"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101341,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 241,
+    "total_tokens": 297,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

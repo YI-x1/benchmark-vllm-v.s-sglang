@@ -1,0 +1,26 @@
+{
+  "engine": "vllm",
+  "cuda_graph_expected": true,
+  "ready": true,
+  "elapsed_s": 250.101,
+  "last_error": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+  "pid": 717260,
+  "command": [
+    "vllm",
+    "serve",
+    "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+    "--served-model-name",
+    "Qwen/Qwen3.5-4B",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--trust-remote-code",
+    "--max-model-len",
+    "32768",
+    "--gpu-memory-utilization",
+    "0.80",
+    "--enable-prefix-caching"
+  ],
+  "output_dir": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/startup_smoke/cudagraph_enabled_vllm_qwen35_gpu4_20260702_1900"
+}

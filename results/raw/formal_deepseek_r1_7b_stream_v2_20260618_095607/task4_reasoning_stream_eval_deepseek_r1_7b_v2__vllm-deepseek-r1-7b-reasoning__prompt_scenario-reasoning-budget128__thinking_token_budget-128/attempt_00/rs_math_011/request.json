@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "一辆车 2.5 小时行驶 180 公里，平均时速是多少？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

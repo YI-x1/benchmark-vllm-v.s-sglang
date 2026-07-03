@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-8a17df9b18a95b8b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "用户想要帮我订一张机票。我需要使用book_flight函数来预订机票。\n\n查看book_flight函数的参数：\n- origin_city: 出发城市（必需）\n- destination_city: 目的地城市（必需）\n- date: 日期（必需）\n- passenger_name: 乘客姓名（必需）\n\n用户只说了\"帮我订一张机票\"，但没有提供任何必要的信息：\n- 出发城市\n- 目的地城市\n- 日期\n- 乘客姓名\n\n我需要向用户询问这些缺失的信息，不能直接调用函数。\n</think>\n\n我很乐意帮您预订机票！不过我需要一些必要的信息才能为您完成预订：\n\n1. **出发城市**：您从哪里出发？\n2. **目的地城市**：您要去哪里？\n3. **出行日期**：您计划什么时候出行？\n4. **乘客姓名**：机票将开给谁？\n\n请提供这些信息，我会立即为您预订机票。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781752868,
+  "model": "Qwen/Qwen3.5-4B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 352,
+    "total_tokens": 548,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

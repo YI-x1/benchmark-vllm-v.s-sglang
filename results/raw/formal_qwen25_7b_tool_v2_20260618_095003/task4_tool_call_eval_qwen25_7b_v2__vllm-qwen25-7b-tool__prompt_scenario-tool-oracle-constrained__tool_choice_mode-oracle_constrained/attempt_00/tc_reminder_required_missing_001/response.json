@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-839972357f2253c1",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "当然，我可以帮你设置一个提醒。请告诉我提醒的标题以及它应该在何时到期？优先级可以是低、正常或高，默认是正常。\n<tool_call>\n{\"name\": \"create_reminder\", \"arguments\": {\"title\": \"提交报告\", \"due_at\": \"2023-04-15T17:00:00Z\", \"priority\": \"normal\"}}\n</tool_call>",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781776500,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 209,
+    "total_tokens": 296,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

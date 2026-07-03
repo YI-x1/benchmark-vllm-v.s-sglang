@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-bccdb389e603d84f",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "KV Cache，即键值缓存（Key-Value Cache），是一种数据存储技术，用于提高应用程序的性能和响应速度。它通过在内存中临时存储数据来减少对数据库或其他持久化存储的访问次数。当应用程序需要获取某些数据时，首先会检查KV缓存中是否存在该数据，如果存在，则直接从缓存中读取，而无需访问更慢的持久化存储，从而加快了数据访问的速度。\n\nKV缓存通常具有以下特点：\n1. **简单性**：使用键值对的形式存储数据，易于理解和实现。\n2. **高性能**：由于数据存储在内存中，因此读写操作非常快。\n3. **灵活性**：可以轻松地扩展以支持更多的数据或更高的并发访问量。\n4. **易用性**：提供简单的API接口，方便开发者集成到自己的应用中。\n\nKV缓存广泛应用于各种场景，如Web应用、游戏服务器、推荐系统等，能够显著提升系统的整体性能。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101281,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 209,
+    "total_tokens": 419,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "2025 年是不是闰年？请给出判断。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0
+}

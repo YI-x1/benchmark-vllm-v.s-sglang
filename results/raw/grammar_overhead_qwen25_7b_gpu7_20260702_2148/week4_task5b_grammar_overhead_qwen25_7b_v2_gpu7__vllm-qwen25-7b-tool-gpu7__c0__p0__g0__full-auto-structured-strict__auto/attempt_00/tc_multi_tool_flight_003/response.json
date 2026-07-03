@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-95f99bac8a5e1c4a",
+  "object": "chat.completion",
+  "created": 1783000473,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9e7c31b1b0a9f378",
+            "type": "function",
+            "function": {
+              "name": "search_flights",
+              "arguments": "{\"origin_city\": \"广州\", \"destination_city\": \"杭州\", \"date\": \"后天\", \"time_window\": \"下午\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 472,
+    "total_tokens": 515,
+    "completion_tokens": 43,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

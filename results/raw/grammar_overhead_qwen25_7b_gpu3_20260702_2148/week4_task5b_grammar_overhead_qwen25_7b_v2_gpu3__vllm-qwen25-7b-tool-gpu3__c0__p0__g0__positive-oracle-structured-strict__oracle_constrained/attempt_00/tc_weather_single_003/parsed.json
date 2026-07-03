@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_weather_single_003",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "get_weather",
+  "predicted_args": {
+    "city": "San Francisco",
+    "date": "today",
+    "unit": "fahrenheit"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 218,
+  "completion_tokens": 23,
+  "total_tokens": 241,
+  "output_tokens_per_second": 74.34063356363058,
+  "total_tokens_per_second": 778.9605516884769,
+  "elapsed_ms": 309.3866556882858,
+  "error": ""
+}

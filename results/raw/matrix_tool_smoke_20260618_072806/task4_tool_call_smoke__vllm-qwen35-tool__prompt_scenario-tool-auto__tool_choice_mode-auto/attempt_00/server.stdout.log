@@ -1,0 +1,49 @@
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299] 
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.20.0
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299]   █▄█▀ █     █     █     █  model   /nfs100/xiaoyixiao/models/Qwen3.5-4B
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:299] 
+(APIServer pid=220496) INFO 06-18 07:28:14 [utils.py:233] non-default args: {'model_tag': '/nfs100/xiaoyixiao/models/Qwen3.5-4B', 'enable_auto_tool_choice': True, 'tool_call_parser': 'qwen3_xml', 'host': '0.0.0.0', 'model': '/nfs100/xiaoyixiao/models/Qwen3.5-4B', 'trust_remote_code': True, 'max_model_len': 32768, 'served_model_name': ['Qwen/Qwen3.5-4B'], 'gpu_memory_utilization': 0.8}
+(APIServer pid=220496) INFO 06-18 07:28:14 [model.py:555] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=220496) INFO 06-18 07:28:14 [model.py:1680] Using max model len 32768
+(APIServer pid=220496) INFO 06-18 07:28:14 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=220496) INFO 06-18 07:28:14 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'])
+(APIServer pid=220496) INFO 06-18 07:28:16 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=220496) INFO 06-18 07:28:16 [nixl_utils.py:32] NIXL is available
+(EngineCore pid=220741) INFO 06-18 07:28:39 [core.py:109] Initializing a V1 LLM engine (v0.20.0) with config: model='/nfs100/xiaoyixiao/models/Qwen3.5-4B', speculative_config=None, tokenizer='/nfs100/xiaoyixiao/models/Qwen3.5-4B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=Qwen/Qwen3.5-4B, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=220741) INFO 06-18 07:28:40 [nixl_utils.py:32] NIXL is available
+(EngineCore pid=220741) INFO 06-18 07:28:43 [parallel_state.py:1402] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://0.0.0.0:37903 backend=nccl
+(EngineCore pid=220741) INFO 06-18 07:28:43 [parallel_state.py:1715] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136] EngineCore failed to start.
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136] Traceback (most recent call last):
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     super().__init__(
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 118, in __init__
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     self._init_executor()
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py", line 47, in _init_executor
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     self.driver_worker.init_device()
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/worker_base.py", line 317, in init_device
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     self.worker.init_device()  # type: ignore
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 283, in init_device
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     self.requested_memory = request_memory(init_snapshot, self.cache_config)
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/utils.py", line 413, in request_memory
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136]     raise ValueError(
+(EngineCore pid=220741) ERROR 06-18 07:28:45 [core.py:1136] ValueError: Free memory on device cuda:0 (1.07/39.39 GiB) on startup is less than desired GPU memory utilization (0.8, 31.52 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.

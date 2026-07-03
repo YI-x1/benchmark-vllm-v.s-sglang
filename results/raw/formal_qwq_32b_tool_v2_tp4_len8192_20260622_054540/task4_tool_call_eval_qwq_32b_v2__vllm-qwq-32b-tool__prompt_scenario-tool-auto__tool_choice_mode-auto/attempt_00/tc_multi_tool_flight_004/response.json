@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-952c4e99509985c4",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants to find flights from San Francisco to New York tomorrow. Let me see which function to use here. The available functions are get_weather, search_flights, and convert_currency. Since they're asking about flights, the search_flights function is the right choice.\n\nLooking at the parameters for search_flights, I need origin_city, destination_city, date, and optionally time_window. The user specified San Francisco as the origin and New York as the destination. The date is tomorrow, but I need to figure out the exact date. Since today's date isn't provided, I'll assume \"tomorrow\" refers to the next day from today's date. Let's say today is 2023-10-05, then tomorrow would be 2023-10-06. But since I don't have real-time data, I should just use \"tomorrow\" as the date parameter here, or maybe the user expects the function to handle relative dates? Wait, the function's parameters require a date string. Maybe the user expects the date to be in a specific format like YYYY-MM-DD. Hmm, but the user just said \"tomorrow,\" so perhaps the function can accept that, or maybe it's better to use a placeholder. Wait, the function's parameters specify \"date\" as a string, but the example might need a specific format. Since the user didn't specify the exact date, I'll use \"tomorrow\" as the value for the date parameter. Alternatively, maybe the function expects a specific date format, but since the user didn't provide it, I have to go with what's given. \n\nAlso, the time_window is optional, and the user didn't mention a specific time, so I can set it to \"any\" to cover all time slots. So putting it all together, the function call should be search_flights with origin_city \"San Francisco\", destination_city \"New York\", date \"tomorrow\", and time_window \"any\". Let me double-check the required parameters: origin, destination, and date are required. Time_window is optional, so including it with \"any\" is okay. Alright, that should cover it.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-996faffa35bf968a",
+            "function": {
+              "arguments": "{\"origin_city\": \"San Francisco\", \"destination_city\": \"New York\", \"date\": \"tomorrow\", \"time_window\": \"any\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107376,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 497,
+    "prompt_tokens": 463,
+    "total_tokens": 960,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "auto_task4_tool_call_eval_qwen25_14b_v2_20260620_103806",
+  "task": "task4_tool_call_eval_qwen25_14b_v2",
+  "status": "running",
+  "created_at": "2026-06-20T10:38:06+00:00",
+  "total_cases": 2,
+  "case_ids": [
+    "task4_tool_call_eval_qwen25_14b_v2__vllm-qwen25-14b-tool__prompt_scenario-tool-auto__tool_choice_mode-auto",
+    "task4_tool_call_eval_qwen25_14b_v2__vllm-qwen25-14b-tool__prompt_scenario-tool-oracle-constrained__tool_choice_mode-oracle_constrained"
+  ],
+  "hardware_info": {
+    "hostname": "n30195-14",
+    "platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nvidia_smi": "0, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n1, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n2, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n3, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n4, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n5, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n6, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n7, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06"
+  },
+  "git_commit": "unavailable: [Errno 2] No such file or directory: 'git'"
+}

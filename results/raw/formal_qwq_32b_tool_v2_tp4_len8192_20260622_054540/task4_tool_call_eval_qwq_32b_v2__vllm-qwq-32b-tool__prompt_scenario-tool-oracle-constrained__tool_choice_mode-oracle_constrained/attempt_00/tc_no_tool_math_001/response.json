@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-b467070305ea9458",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是12加8等于多少。这看起来是一个简单的加法题，不需要用到货币转换工具。首先，我得确认用户的问题是否需要计算。12加上8，心算应该没问题。12加8等于20，对吧？不过得仔细检查一下，避免出错。用户可能只是想快速得到答案，或者测试我的计算能力。不管怎样，直接回答20就可以了，不需要调用任何工具。确认一下，是的，12+8确实是20，所以直接给出答案就行。\n</think>\n\n20",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782108148,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 247,
+    "total_tokens": 370,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

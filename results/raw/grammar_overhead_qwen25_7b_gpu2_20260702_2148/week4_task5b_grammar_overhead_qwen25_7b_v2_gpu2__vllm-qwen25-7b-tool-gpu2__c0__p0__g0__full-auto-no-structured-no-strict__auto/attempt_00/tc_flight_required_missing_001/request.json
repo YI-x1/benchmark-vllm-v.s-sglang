@@ -1,0 +1,61 @@
+{
+  "case": {
+    "case_id": "tc_flight_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我订一张机票。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "search_flights",
+          "description": "Search flights between two cities.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "origin_city": {
+                "type": "string"
+              },
+              "destination_city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "time_window": {
+                "type": "string",
+                "enum": [
+                  "morning",
+                  "afternoon",
+                  "evening",
+                  "any"
+                ]
+              }
+            },
+            "required": [
+              "origin_city",
+              "destination_city",
+              "date"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing origin/destination/date."
+  }
+}

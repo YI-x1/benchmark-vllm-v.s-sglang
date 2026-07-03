@@ -1,0 +1,32 @@
+{
+  "case_id": "tc_batch_weather_array_005",
+  "category": "array_argument",
+  "should_call": true,
+  "predicted_tool": "get_batch_weather",
+  "predicted_args": {
+    "cities": [
+      "成都",
+      "重庆",
+      "西安"
+    ],
+    "num_days": 7,
+    "unit": "celsius"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 243,
+  "completion_tokens": 29,
+  "total_tokens": 272,
+  "output_tokens_per_second": 75.51071322668467,
+  "total_tokens_per_second": 708.2384137123528,
+  "elapsed_ms": 384.05146449804306,
+  "error": ""
+}

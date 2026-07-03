@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-aa36bca947e6da0c",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要找成都人均120元以内的火锅餐厅。首先，我需要确定用户的需求。他们明确提到了火锅，所以菜系类型是火锅。价格方面是人均120元以内，所以max_price_per_person应该是120。城市是成都。\n\n接下来，我需要检查可用的工具。看到有search_restaurants这个函数，参数包括city、cuisine、max_price_per_person和sort_by。其中city和cuisine是必填的。用户没有提到排序方式，但可能需要默认按评分排序，或者可能不需要，但参数里可以留空？不过根据函数定义，sort_by不是必填项，所以可以不填，或者选一个合理的默认值，比如rating。\n\n现在，我需要构造函数调用。参数应该是city: \"成都\"，cuisine: \"火锅\"，max_price_per_person: 120。其他参数如sort_by如果没有特别要求，可能可以忽略，但函数允许的话。不过根据函数定义，sort_by不是必须的，所以可以不传。或者用户可能希望按价格排序，但用户可能更关心评分或者距离。不过用户没有说明，所以可能不需要指定。\n\n确认参数是否正确：城市正确，菜系正确，价格正确。然后生成对应的JSON调用。确保参数类型正确，比如max_price_per_person是数字，不是字符串。所以参数应该是正确的。现在可以生成tool_call。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a3dd620701ab4bdc",
+            "function": {
+              "arguments": "{\"city\": \"成都\", \"cuisine\": \"火锅\", \"max_price_per_person\": 120}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107897,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 340,
+    "prompt_tokens": 325,
+    "total_tokens": 665,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

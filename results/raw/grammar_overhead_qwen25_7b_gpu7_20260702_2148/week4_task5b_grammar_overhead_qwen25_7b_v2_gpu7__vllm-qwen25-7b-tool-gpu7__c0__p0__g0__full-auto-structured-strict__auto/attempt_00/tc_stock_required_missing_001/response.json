@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-9cb0f8b9204e33d7",
+  "object": "chat.completion",
+  "created": 1783000505,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然可以帮助您查看股票信息，请提供您想查询的股票代码以及所在的市场（例如：美国市场、中国内地市场或香港市场）。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 219,
+    "total_tokens": 250,
+    "completion_tokens": 31,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

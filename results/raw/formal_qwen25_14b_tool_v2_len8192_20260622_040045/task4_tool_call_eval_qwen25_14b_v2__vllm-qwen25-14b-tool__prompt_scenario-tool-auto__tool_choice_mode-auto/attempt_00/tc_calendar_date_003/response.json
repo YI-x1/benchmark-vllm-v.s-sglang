@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a48a45cf0f08d257",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "为了确保安排正确，请确认您所在的时区。不过，根据您的请求，我将假设一个通用的时区来创建这个事件。我们通常使用UTC+8作为默认时区（例如中国标准时间）。如果这不是您的时区，请告知我正确的时区。\n\n现在，我将按照您提供的信息，在下周三14:30（假设为UTC+8）为您创建一个名为“客户同步”的会议，持续时间为45分钟。\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-82e73ab70f640736",
+            "function": {
+              "arguments": "{\"title\": \"客户同步\", \"start_time\": \"2023-04-12T14:30:00Z\", \"duration_minutes\": 45, \"timezone\": \"Asia/Shanghai\"}",
+              "name": "create_calendar_event"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101081,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 161,
+    "prompt_tokens": 231,
+    "total_tokens": 392,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

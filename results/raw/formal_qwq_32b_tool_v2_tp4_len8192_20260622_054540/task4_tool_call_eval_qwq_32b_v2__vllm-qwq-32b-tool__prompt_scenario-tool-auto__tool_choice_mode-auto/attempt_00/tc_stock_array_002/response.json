@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-8d83f88331115f5a",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查TSLA和AMZN的最新股价。首先，我需要确定他们指的是哪个市场的股票。TSLA是特斯拉，AMZN是亚马逊，通常在美国上市，所以市场应该是US。接下来，我需要调用提供的get_stock_quotes函数。函数需要symbols数组和market参数。symbols应该是[\"TSLA\", \"AMZN\"]，market选\"US\"。检查参数是否符合要求，symbols非空，market在枚举中。确认无误后，构造tool_call的JSON，放入XML标签中返回。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9f23378db59405c0",
+            "function": {
+              "arguments": "{\"symbols\": [\"TSLA\", \"AMZN\"], \"market\": \"US\"}",
+              "name": "get_stock_quotes"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107701,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 217,
+    "total_tokens": 369,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-839396b7232d0776",
+  "object": "chat.completion",
+  "created": 1783000501,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了帮助您进行货币转换，请提供您想要转换的金额以及当前的货币类型（例如：CNY、EUR、JPY 或 GBP）。\n",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a2b1833afe96b22f",
+            "type": "function",
+            "function": {
+              "name": "convert_currency",
+              "arguments": "{\"amount\": 0, \"from_currency\": \"\", \"to_currency\": \"USD\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 252,
+    "total_tokens": 316,
+    "completion_tokens": 64,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

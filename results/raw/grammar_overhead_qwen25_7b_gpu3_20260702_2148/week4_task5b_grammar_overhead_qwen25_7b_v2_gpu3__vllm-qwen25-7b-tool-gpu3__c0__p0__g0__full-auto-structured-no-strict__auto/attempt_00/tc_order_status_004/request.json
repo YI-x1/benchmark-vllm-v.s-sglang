@@ -1,0 +1,46 @@
+{
+  "case": {
+    "case_id": "tc_order_status_004",
+    "category": "format_sensitive",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "查一下订单 ORDER-XYZ-42 的物流状态。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "track_order",
+          "description": "Track order shipment status.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "order_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "order_id"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "track_order",
+      "arguments": {
+        "order_id": "ORDER-XYZ-42"
+      }
+    },
+    "semantic_match_fields": [],
+    "notes": "Order id exact format."
+  }
+}

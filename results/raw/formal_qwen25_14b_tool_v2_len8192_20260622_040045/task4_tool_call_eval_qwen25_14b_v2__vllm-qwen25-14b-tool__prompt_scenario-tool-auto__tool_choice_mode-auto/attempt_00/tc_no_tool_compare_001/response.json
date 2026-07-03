@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-9b1188aa47921532",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "vLLM（假设这是一个虚构的术语）和SGLang（同样假设为虚构的术语）没有公开的具体信息，因此我无法提供它们的具体用途。如果你能提供更多关于这两个术语的信息，我会很乐意帮助你进行比较。不过，根据名称猜测，如果\"vLLM\"指的是某种虚拟化或云计算中的负载管理工具，而\"SGLang\"可能是一种编程语言或者脚本语言，那么它们的应用场景和目的可能会有很大的不同。请确认一下你所指的具体内容。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101034,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 213,
+    "total_tokens": 321,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

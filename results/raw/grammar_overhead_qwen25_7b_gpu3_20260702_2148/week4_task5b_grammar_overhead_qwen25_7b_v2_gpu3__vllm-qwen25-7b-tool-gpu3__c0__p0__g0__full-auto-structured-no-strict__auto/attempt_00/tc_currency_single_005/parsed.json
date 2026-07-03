@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_currency_single_005",
+  "category": "amount_format",
+  "should_call": true,
+  "predicted_tool": "convert_currency",
+  "predicted_args": {
+    "amount": 500,
+    "from_currency": "CNY",
+    "to_currency": "USD"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 242,
+  "completion_tokens": 37,
+  "total_tokens": 279,
+  "output_tokens_per_second": 78.55259250373113,
+  "total_tokens_per_second": 592.3290083389455,
+  "elapsed_ms": 471.02200984954834,
+  "error": ""
+}

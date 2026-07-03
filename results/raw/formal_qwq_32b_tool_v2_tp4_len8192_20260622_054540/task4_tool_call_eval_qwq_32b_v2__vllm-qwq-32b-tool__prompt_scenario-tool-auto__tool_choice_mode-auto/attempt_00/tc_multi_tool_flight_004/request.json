@@ -1,0 +1,126 @@
+{
+  "model": "Qwen/QwQ-32B",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "Find flights from San Francisco to New York tomorrow."
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "get_weather",
+        "description": "Get weather forecast for a city and date.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string",
+              "enum": [
+                "celsius",
+                "fahrenheit"
+              ]
+            }
+          },
+          "required": [
+            "city",
+            "date",
+            "unit"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "search_flights",
+        "description": "Search flights between two cities.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "origin_city": {
+              "type": "string"
+            },
+            "destination_city": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "time_window": {
+              "type": "string",
+              "enum": [
+                "morning",
+                "afternoon",
+                "evening",
+                "any"
+              ]
+            }
+          },
+          "required": [
+            "origin_city",
+            "destination_city",
+            "date"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "convert_currency",
+        "description": "Convert money from one currency to another.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "number"
+            },
+            "from_currency": {
+              "type": "string",
+              "enum": [
+                "USD",
+                "CNY",
+                "EUR",
+                "JPY",
+                "GBP"
+              ]
+            },
+            "to_currency": {
+              "type": "string",
+              "enum": [
+                "USD",
+                "CNY",
+                "EUR",
+                "JPY",
+                "GBP"
+              ]
+            }
+          },
+          "required": [
+            "amount",
+            "from_currency",
+            "to_currency"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

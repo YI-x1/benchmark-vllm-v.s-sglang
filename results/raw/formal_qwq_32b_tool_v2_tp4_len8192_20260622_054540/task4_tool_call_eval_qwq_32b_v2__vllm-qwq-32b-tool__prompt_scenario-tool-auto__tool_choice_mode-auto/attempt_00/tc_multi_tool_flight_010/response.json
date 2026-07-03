@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b1820e86697ee4bc",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user is asking for flights from London to Paris next Friday evening. Let me see which function to use here. The available functions are get_weather, search_flights, and convert_currency. Since they're asking about flights, the search_flights function is the right choice.\n\nNow, I need to check the parameters required for search_flights. The parameters are origin_city, destination_city, date, and time_window. The user provided London as the origin and Paris as the destination. The date is \"next Friday evening\". I need to parse that into a specific date. Let's assume today's date is, say, October 25th, 2023. Next Friday would be October 27th. But since the exact date isn't specified, maybe I should just use \"next Friday\" in the date field? Wait, the function might require a specific date format like YYYY-MM-DD. Hmm, but the user might not have given the exact date. Maybe the function can handle relative dates, but according to the parameters, it's a string. I'll go with \"next Friday\" as the date string here. The time_window is specified as evening, which is one of the enum options. \n\nSo putting it all together, the arguments should be:\norigin_city: \"London\"\ndestination_city: \"Paris\"\ndate: \"next Friday\"\ntime_window: \"evening\"\n\nWait, but the date might need to be in a specific format. The user said \"next Friday\", so maybe I should calculate the actual date. Let me think. If today is October 25th, next Friday is the 27th. But without knowing the current date, perhaps the function expects the user's input as is. The function's description says \"date\" is a string, so maybe it's okay to pass \"next Friday\" as the value. Alternatively, maybe the system will handle converting that into the actual date. I'll proceed with the user's input as given.\n\nTherefore, the tool call should be to search_flights with those parameters.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9228eaab111a4bce",
+            "function": {
+              "arguments": "{\"origin_city\": \"London\", \"destination_city\": \"Paris\", \"date\": \"next Friday\", \"time_window\": \"evening\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107412,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 469,
+    "prompt_tokens": 462,
+    "total_tokens": 931,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

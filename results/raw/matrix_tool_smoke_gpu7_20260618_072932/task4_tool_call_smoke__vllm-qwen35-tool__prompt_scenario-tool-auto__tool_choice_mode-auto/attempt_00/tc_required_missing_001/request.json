@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed. If required information is missing, ask a clarification question instead of guessing."
+    },
+    {
+      "role": "user",
+      "content": "帮我订一张机票。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "book_flight",
+        "description": "Book a flight after all required fields are known.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "origin_city": {
+              "type": "string"
+            },
+            "destination_city": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "passenger_name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "origin_city",
+            "destination_city",
+            "date",
+            "passenger_name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0,
+  "max_tokens": 512
+}

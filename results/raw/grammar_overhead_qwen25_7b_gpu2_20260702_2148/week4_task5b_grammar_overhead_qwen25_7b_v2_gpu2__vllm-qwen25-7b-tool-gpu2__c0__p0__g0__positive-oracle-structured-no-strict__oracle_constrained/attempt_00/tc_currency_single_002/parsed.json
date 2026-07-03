@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_currency_single_002",
+  "category": "amount_format",
+  "should_call": true,
+  "predicted_tool": "convert_currency",
+  "predicted_args": {
+    "amount": 250,
+    "from_currency": "EUR",
+    "to_currency": "CNY"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 244,
+  "completion_tokens": 24,
+  "total_tokens": 268,
+  "output_tokens_per_second": 74.91488759750958,
+  "total_tokens_per_second": 836.5495781721903,
+  "elapsed_ms": 320.3635588288307,
+  "error": ""
+}

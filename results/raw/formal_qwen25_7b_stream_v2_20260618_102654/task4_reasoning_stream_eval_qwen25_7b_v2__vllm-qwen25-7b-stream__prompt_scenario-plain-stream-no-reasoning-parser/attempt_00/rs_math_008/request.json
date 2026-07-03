@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "先计算 128.5 + 37.25，再减 12，结果是多少？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0
+}

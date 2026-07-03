@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-8378355e04ca900d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他看看股票，但需要更多信息才能调用函数。首先，用户没有提供具体的股票代码，所以需要询问他想查询哪些股票的代码。另外，还需要确定他关注的是哪个市场的股票，比如美国、中国还是香港市场。我应该用中文礼貌地请他提供这些必要的信息，这样才能使用get_stock_quotes函数获取数据。可能用户是新手，所以需要明确说明需要股票代码和市场选择。确保问题清晰，避免进一步的猜测，直接请求所需参数。\n</think>\n\n我需要您提供要查询的股票代码以及所属市场（美国/中国/香港）。例如：\"AAPL, TSLA 在美国\" 或 \"00700.HK, 09618.HK 在香港\"。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782108230,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 217,
+    "total_tokens": 379,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9e1220fb6e3ec572",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询从武汉到北京明天下午的航班。首先，我需要确定用户的需求是否明确。用户提到“明天下午”，所以日期应该是明天，时间窗口是下午。接下来，我需要调用搜索航班的函数search_flights。参数包括出发城市、目的城市、日期和时间窗口。出发城市是武汉，目的地是北京，日期需要转换成具体的日期格式，比如如果是今天是2023-10-05，那么明天就是2023-10-06。时间窗口选afternoon。需要确认用户是否指定了具体时间，但根据问题描述，用户只提到下午，所以使用时间窗口参数即可。然后检查参数是否齐全，origin_city、destination_city、date都是必填的，时间窗口是可选的，但用户有提到，所以应该包含进去。最后，构造正确的JSON参数调用函数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-bfe6d46f33e05e8c",
+            "function": {
+              "arguments": "{\"origin_city\": \"武汉\", \"destination_city\": \"北京\", \"date\": \"2023-10-06\", \"time_window\": \"afternoon\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107404,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 460,
+    "total_tokens": 704,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

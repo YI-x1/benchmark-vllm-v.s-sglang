@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a501dcfc7cd08f39",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查订单CN-778899的物流状态。我需要先确认是否有可用的工具来处理这个请求。根据提供的工具信息，有一个track_order函数，需要order_id参数。用户提供的订单号正好是CN-778899，所以应该调用这个函数。接下来，我需要确保参数正确，没有额外的属性，并且订单号是字符串类型。看起来没问题，直接调用track_order，参数填上订单号就行。不需要其他工具，所以直接生成对应的tool_call结构。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9930b69c25391bef",
+            "function": {
+              "arguments": "{\"order_id\": \"CN-778899\"}",
+              "name": "track_order"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107913,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 181,
+    "total_tokens": 327,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

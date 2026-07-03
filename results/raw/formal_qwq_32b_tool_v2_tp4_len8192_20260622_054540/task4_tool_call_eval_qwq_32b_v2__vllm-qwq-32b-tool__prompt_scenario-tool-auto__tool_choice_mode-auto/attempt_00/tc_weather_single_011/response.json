@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-80ddcbc5f6aa476d",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户问的是成都明天下午的天气。首先我需要确定需要调用的函数。根据提供的工具，有一个get_weather函数，需要城市、日期和单位参数。\n\n用户的问题里提到了成都，所以城市参数是“成都”。日期是“明天下午”，但需要转换成具体的日期格式，比如YYYY-MM-DD。不过用户没有给出当前日期，可能需要假设当前日期，或者询问用户。但作为示例，可能直接使用明天的日期，比如如果今天是2023-10-05，那么明天就是2023-10-06。不过可能需要更准确的处理，但这里可能用户期望的是明天的日期，所以先处理为明天的日期字符串。\n\n单位方面，用户没有指定，但函数参数里unit是必填的，且枚举是celsius或fahrenheit。中文环境下通常用摄氏度，所以可能默认选celsius。或者可能需要用户指定，但问题里没有，所以可能需要默认值。不过根据函数定义，必须填写，所以这里应该选其中一个，可能选celsius。\n\n所以最终参数应该是：city: \"成都\", date: \"明天对应的日期\"，unit: \"celsius\"。但日期需要具体化，可能需要用实际的日期格式。例如，如果今天是2023-10-05，那么明天是2023-10-06，但用户的问题中没有给出当前日期，可能需要用自然语言处理中的日期解析，或者假设用户指的是从当前时间的明天。不过作为示例，可能直接使用“明天”转换为具体的日期，或者可能需要保持原样？不过函数参数要求日期是字符串，可能需要具体的格式。这里可能需要进一步处理，但可能用户的问题中的日期部分需要转换为具体的日期字符串，比如假设当前日期是今天，所以明天的日期是计算后的结果。例如，假设今天是2023-10-05，那么date参数是\"2023-10-06\"。\n\n综上，调用get_weather函数，参数为成都，日期为明天的具体日期，单位摄氏度。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-98ecef429be98bac",
+            "function": {
+              "arguments": "{\"city\": \"成都\", \"date\": \"2023-10-06\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107342,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 503,
+    "prompt_tokens": 208,
+    "total_tokens": 711,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

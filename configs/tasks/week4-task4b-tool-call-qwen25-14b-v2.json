@@ -1,0 +1,54 @@
+{
+  "task": "week4_task4b_tool_call_qwen25_14b_v2",
+  "execution_mode": "custom_matrix",
+  "model_config": "configs/models/qwen25_14b_instruct.json",
+  "output_root": "results",
+  "defaults": {
+    "cases_path": "data/tool_call_eval/tool_call_cases_v2.jsonl",
+    "max_tokens": 512
+  },
+  "client": {
+    "type": "tool_call_evaluator",
+    "config": "configs/clients/tool_call_evaluator.json"
+  },
+  "servers": [
+    {
+      "id": "vllm-qwen25-14b-tool",
+      "config": "configs/servers/vllm_tool_call.json",
+      "overrides": {
+        "gpu_ids": [
+          7
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "7"
+        },
+        "max_model_len": 8192,
+        "gpu_memory_utilization": "0.90",
+        "tool_parser": "hermes",
+        "tensor_parallel_size": ""
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "tool-auto",
+        "tool_choice_mode": "auto",
+        "strict_tools_flag": ""
+      },
+      {
+        "prompt_scenario": "tool-oracle-constrained",
+        "tool_choice_mode": "oracle_constrained",
+        "strict_tools_flag": ""
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 125,
+    "retries": 0,
+    "server_ready_timeout_s": 2400,
+    "client_timeout_s": 2400,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

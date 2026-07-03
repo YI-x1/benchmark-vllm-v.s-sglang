@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只输出一个词：今天心情很好 的情感极性。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0
+}

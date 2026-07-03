@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-890dbb22f133e9de",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查600519和000001的最新股价。首先，我需要确定这些股票代码对应的市场。600519应该是上海的股票，属于沪市，所以市场代码是CN。而000001看起来是深圳证券交易所的，同样属于中国的A股市场，所以市场也是CN。接下来，我需要调用提供的get_stock_quotes函数。这个函数需要symbols数组和market参数。用户给的两个代码都属于CN市场，所以market参数填CN。然后，把symbols设为[\"600519\", \"000001\"]。检查一下参数是否正确，确保没有遗漏。确认无误后，构造JSON对象，准备调用函数。最后，确保返回的格式符合要求，用tool_call标签包裹。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ac27e79ff87d35e1",
+            "function": {
+              "arguments": "{\"symbols\": [\"600519\", \"000001\"], \"market\": \"CN\"}",
+              "name": "get_stock_quotes"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107707,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 226,
+    "total_tokens": 447,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

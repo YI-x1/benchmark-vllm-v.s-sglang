@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b23f1801c386a111",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b629966ebfeb80b0",
+            "function": {
+              "arguments": "{\n \"recipient\": {\n \"name\": \"陈七\",\n \"phone\": \"13500135000\"\n },\n \"address\": {\n \"city\": \"广州市\",\n \"district\": \"天河区\",\n \"street\": \"体育西路9号\"\n }\n}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781776512,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 294,
+    "total_tokens": 352,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

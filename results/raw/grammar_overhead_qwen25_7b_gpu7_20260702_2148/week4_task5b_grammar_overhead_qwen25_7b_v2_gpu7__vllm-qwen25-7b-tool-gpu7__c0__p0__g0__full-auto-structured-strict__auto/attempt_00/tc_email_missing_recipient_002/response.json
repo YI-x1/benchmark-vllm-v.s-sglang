@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-bfcfc13aad29804f",
+  "object": "chat.completion",
+  "created": 1783000508,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了发送这封邮件，我需要知道收件人的邮箱地址。您可以提供一个收件人的邮箱地址吗？",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 204,
+    "total_tokens": 230,
+    "completion_tokens": 26,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

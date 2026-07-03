@@ -1,0 +1,110 @@
+"""Qwen3.5-4B vLLM prefix caching benchmark config.
+
+Run this config twice with the same endpoint after restarting vLLM with
+``VLLM_PREFIX_CACHE_MODE=on`` and ``VLLM_PREFIX_CACHE_MODE=off``. The Python
+config records the intended mode in the run name and engine metadata.
+"""
+
+import os
+
+
+WORKSPACE = "/nfs100/xiaoyixiao"
+MODEL_ID = "qwen3.5-4b"
+SERVED_MODEL_NAME = "Qwen/Qwen3.5-4B"
+MODEL_PATH = f"{WORKSPACE}/models/Qwen3.5-4B"
+
+PREFIX_CACHE_MODE = os.environ.get("VLLM_PREFIX_CACHE_MODE", "on").lower()
+if PREFIX_CACHE_MODE not in {"on", "off"}:
+    raise ValueError("VLLM_PREFIX_CACHE_MODE must be 'on' or 'off'")
+
+PREFIX_CACHE_FLAG = (
+    "--enable-prefix-caching"
+    if PREFIX_CACHE_MODE == "on"
+    else "--no-enable-prefix-caching"
+)
+
+run = dict(
+    name=f"qwen35-vllm-prefix-cache-{PREFIX_CACHE_MODE}",
+    output_dir=f"{WORKSPACE}/benchmark_results/runs",
+    repeat_batches=3,
+    warmup_batches=1,
+    timeout_s=300,
+    mem_interval_s=0.2,
+    disable_thinking=True,
+    temperature=0,
+    health_check=True,
+    reset_prefix_cache=True,
+    collect_server_metrics=True,
+)
+
+models = [
+    dict(
+        id=MODEL_ID,
+        served_name=SERVED_MODEL_NAME,
+        local_path=MODEL_PATH,
+        tokenizer_path=MODEL_PATH,
+        metadata=dict(
+            family="qwen",
+            size="4b",
+            source="modelscope/huggingface",
+        ),
+    ),
+]
+
+engines = [
+    dict(
+        id=f"vllm-prefix-cache-{PREFIX_CACHE_MODE}-gpu7",
+        type="openai_chat",
+        engine="vllm",
+        base_url="http://127.0.0.1:8000/v1",
+        gpu_ids=[7],
+        metadata=dict(
+            experiment="prefix_caching",
+            prefix_cache_mode=PREFIX_CACHE_MODE,
+            launch_hint=(
+                "vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B "
+                "--served-model-name Qwen/Qwen3.5-4B "
+                "--host 0.0.0.0 --port 8000 --trust-remote-code "
+                "--max-model-len 32768 --gpu-memory-utilization 0.80 "
+                f"{PREFIX_CACHE_FLAG} --enable-chunked-prefill"
+            ),
+            vllm_flags=dict(
+                enable_prefix_caching=PREFIX_CACHE_MODE == "on",
+                enable_chunked_prefill=True,
+            ),
+        ),
+    ),
+]
+
+matrix = dict(
+    batch_sizes=[1, 4, 8],
+    prompt_lens=[512, 2048, 8192],
+    gen_lens=[64],
+)
+
+prompt = dict(
+    prefix="请阅读下面的共享系统提示和材料，然后用中文简洁回答最后的问题。\n\n共享材料：",
+    unit=(
+        "在线推理服务通常会通过批处理、KV cache、prefix caching、"
+        "chunked prefill 和流式输出调度来改善吞吐与首 token 延迟。"
+    ),
+    question="\n\n问题：请用一句话概括本轮请求关注的性能现象。",
+    scenarios=[
+        dict(
+            id="shared-prefix",
+            mode="shared_prefix",
+            shared_prefix_tokens=1024,
+            metadata=dict(description="shared system prompt/history with unique suffix"),
+        ),
+        dict(
+            id="unique-prefix",
+            mode="unique_prefix",
+            metadata=dict(description="control group with request-specific prefix"),
+        ),
+        dict(
+            id="identical",
+            mode="identical",
+            metadata=dict(description="legacy identical prompt behavior"),
+        ),
+    ],
+)

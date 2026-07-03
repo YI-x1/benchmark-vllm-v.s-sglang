@@ -1,0 +1,93 @@
+{
+  "case": {
+    "case_id": "tc_shipping_nested_005",
+    "category": "nested_object",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给赵六在深圳市南山区科技园科苑路1号创建一个收货地址，电话是13600136000。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_shipping_address",
+          "description": "Create a shipping address for a user.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "recipient": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "phone": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "phone"
+                ],
+                "additionalProperties": false
+              },
+              "address": {
+                "type": "object",
+                "properties": {
+                  "city": {
+                    "type": "string"
+                  },
+                  "district": {
+                    "type": "string"
+                  },
+                  "street": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "city",
+                  "district",
+                  "street"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "recipient",
+              "address"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_shipping_address",
+      "arguments": {
+        "recipient": {
+          "name": "赵六",
+          "phone": "13600136000"
+        },
+        "address": {
+          "city": "深圳市",
+          "district": "南山区",
+          "street": "科技园科苑路1号"
+        }
+      }
+    },
+    "semantic_match_fields": [
+      "address.city",
+      "address.district",
+      "address.street"
+    ],
+    "notes": "Nested shipping object."
+  }
+}

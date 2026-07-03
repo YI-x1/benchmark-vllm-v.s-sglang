@@ -1,0 +1,27 @@
+{
+  "case_id": "tc_calculator_numbers_006",
+  "category": "number_format",
+  "should_call": true,
+  "predicted_tool": "calculate",
+  "predicted_args": {
+    "expression": "12^2",
+    "precision": 6
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 191,
+  "completion_tokens": 16,
+  "total_tokens": 207,
+  "output_tokens_per_second": 72.52172951610262,
+  "total_tokens_per_second": 938.2498756145778,
+  "elapsed_ms": 220.62353044748306,
+  "error": ""
+}

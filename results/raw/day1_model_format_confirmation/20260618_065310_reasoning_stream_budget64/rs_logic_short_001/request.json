@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "如果所有 A 都是 B，所有 B 都是 C，那么所有 A 都是 C 吗？请简短回答。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1024,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 64
+  }
+}

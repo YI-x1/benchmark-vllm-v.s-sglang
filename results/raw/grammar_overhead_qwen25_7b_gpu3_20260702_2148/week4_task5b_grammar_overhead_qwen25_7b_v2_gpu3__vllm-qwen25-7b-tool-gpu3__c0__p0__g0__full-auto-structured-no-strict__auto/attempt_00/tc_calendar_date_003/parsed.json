@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_calendar_date_003",
+  "category": "date_format",
+  "should_call": true,
+  "predicted_tool": "create_calendar_event",
+  "predicted_args": {
+    "title": "客户同步",
+    "start_time": "2023-04-19T14:30:00+08:00",
+    "duration_minutes": 45,
+    "timezone": "Asia/Shanghai"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 231,
+  "completion_tokens": 69,
+  "total_tokens": 300,
+  "output_tokens_per_second": 79.45919382951358,
+  "total_tokens_per_second": 345.47475578049387,
+  "elapsed_ms": 868.3702498674393,
+  "error": ""
+}

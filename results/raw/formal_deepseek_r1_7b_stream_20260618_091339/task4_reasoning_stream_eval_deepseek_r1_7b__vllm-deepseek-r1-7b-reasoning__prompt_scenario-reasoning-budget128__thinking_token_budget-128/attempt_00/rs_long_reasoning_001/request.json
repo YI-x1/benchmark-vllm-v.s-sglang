@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "有三个人甲乙丙，其中只有一个人说真话。甲说：乙说假话。乙说：丙说假话。丙说：甲和乙都说假话。谁说真话？请给出结论。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 2048,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

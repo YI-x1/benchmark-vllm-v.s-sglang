@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-afc6288b60bc0fed",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "用户想要创建一个收货地址，需要调用 create_shipping_address 函数。\n\n根据用户提供的信息：\n- 收件人：张三，电话 13800138000\n- 地址：北京市海淀区中关村大街27号\n\n我需要解析地址信息：\n- 城市：北京\n- 区：海淀区\n- 街道：中关村大街27号\n\n让我构造函数调用：\n- recipient: {name: \"张三\", phone: \"13800138000\"}\n- address: {city: \"北京\", district: \"海淀区\", street: \"中关村大街27号\"}\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-83e60fd9b069cd4d",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"张三\", \"phone\": \"13800138000\"}, \"address\": {\"city\": \"北京\", \"district\": \"海淀区\", \"street\": \"中关村大街27号\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781752906,
+  "model": "Qwen/Qwen3.5-4B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 219,
+    "prompt_tokens": 412,
+    "total_tokens": 631,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

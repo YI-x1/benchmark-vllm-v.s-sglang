@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-831afaa1ded27ddf",
+  "object": "chat.completion",
+  "created": 1783000668,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b8793822bad3ae06",
+            "type": "function",
+            "function": {
+              "name": "get_batch_weather",
+              "arguments": "{\n\n\n\"cities\": [\"Tokyo\", \"Seoul\", \"Osaka\"], \n\"num_days\": 3, \n\"unit\": \"celsius\"\n\n\n}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 250,
+    "total_tokens": 284,
+    "completion_tokens": 34,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

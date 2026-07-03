@@ -1,0 +1,58 @@
+{
+  "case": {
+    "case_id": "tc_stock_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我看看股票。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_stock_quotes",
+          "description": "Get latest stock quotes.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "symbols": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "market": {
+                "type": "string",
+                "enum": [
+                  "US",
+                  "CN",
+                  "HK"
+                ]
+              }
+            },
+            "required": [
+              "symbols",
+              "market"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing symbols."
+  }
+}

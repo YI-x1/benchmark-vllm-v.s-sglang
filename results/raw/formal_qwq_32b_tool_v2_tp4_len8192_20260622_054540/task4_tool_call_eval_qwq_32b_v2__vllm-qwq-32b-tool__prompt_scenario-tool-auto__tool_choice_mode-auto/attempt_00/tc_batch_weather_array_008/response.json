@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a00d3b2384136c13",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询波士顿、芝加哥和奥斯汀未来1天的天气。首先，我需要确定用户提供的城市名称是否正确，以及是否在支持的范围内。接下来，检查用户要求的天数是1天，符合函数参数中的最小和最大值（1到7天）。用户没有指定单位，但函数需要必须的参数，所以需要默认选择单位。通常可能需要考虑用户所在地区，但这里可能需要进一步询问，不过根据问题中的“查一下”可能用户使用中文，可能更倾向于摄氏度。不过也有可能用户希望华氏度，但根据常见情况，先假设摄氏。或者可能需要确认，但根据工具要求必须指定，所以这里可能需要选一个。或者可能用户没有指定，但根据问题中的语言是中文，可能默认摄氏度。因此，我需要调用get_batch_weather函数，参数是cities数组包含这三个城市，num_days设为1，unit设为celsius。然后返回正确的JSON结构。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a82c720edd5a0f15",
+            "function": {
+              "arguments": "{\"cities\": [\"Boston\", \"Chicago\", \"Austin\"], \"num_days\": 1, \"unit\": \"celsius\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107694,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 245,
+    "total_tokens": 500,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

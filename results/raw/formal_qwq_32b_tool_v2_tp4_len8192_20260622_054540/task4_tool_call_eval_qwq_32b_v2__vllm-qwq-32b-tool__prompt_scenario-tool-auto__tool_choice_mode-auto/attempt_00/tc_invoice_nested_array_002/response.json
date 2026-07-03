@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-ba5197b969b2c116",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给客户Globex创建一张发票，需要包含两个项目：consulting 3件，单价120美元；support 2件，单价80美元，币种是USD。首先，我需要确认用户提供的所有必要信息是否齐全。客户名称是Globex，没错。然后检查每个项目的名称、数量和单价是否都正确。Consulting的数量是3，单价120；Support的数量是2，单价80，这些看起来都正确。币种指定为USD，这在工具的枚举选项中是存在的，所以没问题。\n\n接下来，我需要确保所有必填字段都包含在内。根据工具的定义，必须要有customer、currency和items。items数组里的每个项目都需要name、quantity和unit_price，用户提供的数据都满足这些要求。没有额外的属性需要处理，因为工具不允许额外的属性，但用户的数据里也没有多余的字段，所以没问题。\n\n然后，我需要将这些信息转换成符合函数参数结构的JSON对象。customer字段填\"Globex\"，currency是\"USD\"。items数组里包含两个对象，分别对应consulting和支持的条目。数量是整数，单价是数字类型，应该没问题。需要确认数量是否为整数，用户给出的3和2都是整数，没问题。单价是120和80，作为数字类型也没问题。\n\n最后，检查是否有任何可能的错误，比如币种是否正确，或者是否有拼写错误。用户明确说USD，而枚举中包含USD，所以正确。客户名称拼写是否正确，用户写的是Globex，应该没问题。项目名称是否正确，consulting和support的拼写也要注意，保持和用户输入一致。确认所有参数都正确后，就可以构造tool_call的JSON了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b1b5846f75974c4b",
+            "function": {
+              "arguments": "{\"customer\": \"Globex\", \"currency\": \"USD\", \"items\": [{\"name\": \"consulting\", \"quantity\": 3, \"unit_price\": 120}, {\"name\": \"support\", \"quantity\": 2, \"unit_price\": 80}]}",
+              "name": "create_invoice"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107811,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 484,
+    "prompt_tokens": 304,
+    "total_tokens": 788,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

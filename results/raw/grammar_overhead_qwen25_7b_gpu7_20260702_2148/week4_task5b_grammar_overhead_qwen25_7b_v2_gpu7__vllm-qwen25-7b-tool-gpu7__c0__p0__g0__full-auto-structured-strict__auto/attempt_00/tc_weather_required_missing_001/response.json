@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-ab87c9e9ac597c1e",
+  "object": "chat.completion",
+  "created": 1783000502,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了查询天气，我需要知道你感兴趣的城市的名称、日期以及你偏好的温度单位（摄氏度或华氏度）。你能提供这些信息吗？",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 218,
+    "total_tokens": 253,
+    "completion_tokens": 35,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

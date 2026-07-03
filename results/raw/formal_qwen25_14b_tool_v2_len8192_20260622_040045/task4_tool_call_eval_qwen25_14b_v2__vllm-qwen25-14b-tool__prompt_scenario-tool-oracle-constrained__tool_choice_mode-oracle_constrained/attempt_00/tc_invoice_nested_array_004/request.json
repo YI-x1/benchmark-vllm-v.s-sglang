@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "给客户 Umbrella 创建一张发票：服务费 1 件单价 1000，培训费 2 件单价 300，币种 CNY。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_invoice",
+        "description": "Create an invoice with line items.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "customer": {
+              "type": "string"
+            },
+            "currency": {
+              "type": "string",
+              "enum": [
+                "CNY",
+                "USD",
+                "EUR"
+              ]
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "quantity": {
+                    "type": "integer"
+                  },
+                  "unit_price": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "name",
+                  "quantity",
+                  "unit_price"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "customer",
+            "currency",
+            "items"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "create_invoice"
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 512
+}

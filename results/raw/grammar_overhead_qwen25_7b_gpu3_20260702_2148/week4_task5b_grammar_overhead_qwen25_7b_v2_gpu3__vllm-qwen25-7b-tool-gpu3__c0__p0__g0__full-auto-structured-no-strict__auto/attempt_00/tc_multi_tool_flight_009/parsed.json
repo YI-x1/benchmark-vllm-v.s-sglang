@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_multi_tool_flight_009",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_flights",
+  "predicted_args": {
+    "origin_city": "重庆",
+    "destination_city": "昆明",
+    "date": "周五",
+    "time_window": "上午"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": false,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 457,
+  "completion_tokens": 42,
+  "total_tokens": 499,
+  "output_tokens_per_second": 78.20562273878723,
+  "total_tokens_per_second": 929.1572796822577,
+  "elapsed_ms": 537.0457842946053,
+  "error": ""
+}

@@ -1,0 +1,88 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "帮我找深圳人均 180 元以内的粤菜餐厅。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "search_restaurants",
+        "description": "Search restaurants.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            },
+            "cuisine": {
+              "type": "string"
+            },
+            "max_price_per_person": {
+              "type": "number"
+            },
+            "sort_by": {
+              "type": "string",
+              "enum": [
+                "rating",
+                "distance",
+                "price"
+              ]
+            }
+          },
+          "required": [
+            "city",
+            "cuisine"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_weather",
+        "description": "Get weather forecast for a city and date.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "unit": {
+              "type": "string",
+              "enum": [
+                "celsius",
+                "fahrenheit"
+              ]
+            }
+          },
+          "required": [
+            "city",
+            "date",
+            "unit"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "search_restaurants"
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 512
+}

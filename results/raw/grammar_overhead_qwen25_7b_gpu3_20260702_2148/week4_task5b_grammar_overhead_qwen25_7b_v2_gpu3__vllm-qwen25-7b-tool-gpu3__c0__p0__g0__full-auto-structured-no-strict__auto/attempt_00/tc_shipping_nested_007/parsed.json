@@ -1,0 +1,34 @@
+{
+  "case_id": "tc_shipping_nested_007",
+  "category": "nested_object",
+  "should_call": true,
+  "predicted_tool": "create_shipping_address",
+  "predicted_args": {
+    "recipient": {
+      "name": "Bob",
+      "phone": "+44-20-1234-5678"
+    },
+    "address": {
+      "city": "London",
+      "district": "Camden",
+      "street": "221B Baker Street"
+    }
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 300,
+  "completion_tokens": 72,
+  "total_tokens": 372,
+  "output_tokens_per_second": 79.5689367915856,
+  "total_tokens_per_second": 411.1061734231923,
+  "elapsed_ms": 904.8757329583168,
+  "error": ""
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a120fbdd47de7efd",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user is asking to convert 42 dollars into Japanese yen. Let me check the available functions. There's a convert_currency function that takes amount, from_currency, and to_currency. The parameters need to be numbers and the currencies from the specified enum. The user mentioned \"dollars\" which is USD, and \"Japanese yen\" which is JPY. So I need to set amount to 42, from_currency as USD, and to_currency as JPY. Let me make sure all required parameters are included. Yes, amount, from, and to are all there. I'll format the tool call accordingly.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-aa3d68af8e9360d2",
+            "function": {
+              "arguments": "{\"amount\": 42, \"from_currency\": \"USD\", \"to_currency\": \"JPY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107453,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 243,
+    "total_tokens": 409,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

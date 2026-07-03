@@ -1,0 +1,5 @@
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-07-02 11:17:04] INFO:     127.0.0.1:44560 - "GET /v1/models HTTP/1.1" 200 OK
+[2026-07-02 11:17:51] INFO:     127.0.0.1:33768 - "GET /health HTTP/1.1" 503 Service Unavailable

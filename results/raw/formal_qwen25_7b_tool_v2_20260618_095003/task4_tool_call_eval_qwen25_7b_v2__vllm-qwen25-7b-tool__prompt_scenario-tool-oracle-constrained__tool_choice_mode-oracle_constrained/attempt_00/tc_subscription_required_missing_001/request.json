@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+    },
+    {
+      "role": "user",
+      "content": "帮我取消订阅。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "cancel_subscription",
+        "description": "Cancel a user's subscription.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "user_id": {
+              "type": "string"
+            },
+            "plan_id": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "immediate": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "user_id",
+            "plan_id",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "none",
+  "temperature": 0,
+  "max_tokens": 512
+}

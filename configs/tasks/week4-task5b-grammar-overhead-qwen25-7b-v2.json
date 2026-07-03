@@ -1,0 +1,78 @@
+{
+  "task": "week4_task5b_grammar_overhead_qwen25_7b_v2",
+  "execution_mode": "custom_matrix",
+  "model_config": "configs/models/qwen25_7b_instruct.json",
+  "output_root": "results",
+  "defaults": {
+    "cases_path": "data/tool_call_eval/tool_call_cases_v2.jsonl",
+    "max_tokens": 512
+  },
+  "client": {
+    "type": "tool_call_evaluator",
+    "config": "configs/clients/tool_call_evaluator.json"
+  },
+  "servers": [
+    {
+      "id": "vllm-qwen25-7b-tool",
+      "config": "configs/servers/vllm_tool_call.json",
+      "overrides": {
+        "gpu_ids": [
+          7
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "7"
+        },
+        "max_model_len": 32768,
+        "gpu_memory_utilization": "0.80",
+        "tool_parser": "hermes"
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "full-auto-no-structured-no-strict",
+        "cases_path": "data/tool_call_eval/tool_call_cases_v2.jsonl",
+        "tool_choice_mode": "auto",
+        "strict_tools_flag": "",
+        "structured_outputs_args": ""
+      },
+      {
+        "prompt_scenario": "full-auto-structured-no-strict",
+        "cases_path": "data/tool_call_eval/tool_call_cases_v2.jsonl",
+        "tool_choice_mode": "auto",
+        "strict_tools_flag": "",
+        "structured_outputs_args": "--structured-outputs-config.backend auto"
+      },
+      {
+        "prompt_scenario": "full-auto-structured-strict",
+        "cases_path": "data/tool_call_eval/tool_call_cases_v2.jsonl",
+        "tool_choice_mode": "auto",
+        "strict_tools_flag": "--strict-tools",
+        "structured_outputs_args": "--structured-outputs-config.backend auto"
+      },
+      {
+        "prompt_scenario": "positive-oracle-structured-no-strict",
+        "cases_path": "data/tool_call_eval/tool_call_cases_v2_positive.jsonl",
+        "tool_choice_mode": "oracle_constrained",
+        "strict_tools_flag": "",
+        "structured_outputs_args": "--structured-outputs-config.backend auto"
+      },
+      {
+        "prompt_scenario": "positive-oracle-structured-strict",
+        "cases_path": "data/tool_call_eval/tool_call_cases_v2_positive.jsonl",
+        "tool_choice_mode": "oracle_constrained",
+        "strict_tools_flag": "--strict-tools",
+        "structured_outputs_args": "--structured-outputs-config.backend auto"
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 125,
+    "retries": 0,
+    "server_ready_timeout_s": 1800,
+    "client_timeout_s": 1800,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

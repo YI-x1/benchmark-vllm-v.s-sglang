@@ -1,0 +1,75 @@
+{
+  "task": "week1_2_task1_engine_compare",
+  "description": "Compare vLLM and SGLang on Qwen3.5-4B with GuideLLM against OpenAI-compatible endpoints.",
+  "model_config": "configs/models/qwen35_4b.json",
+  "output_root": "results",
+  "client": {
+    "type": "guidellm",
+    "config": "configs/clients/guidellm.json"
+  },
+  "servers": [
+    {
+      "id": "vllm",
+      "config": "configs/servers/vllm.json",
+      "overrides": {
+        "gpu_ids": [
+          4
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "4"
+        },
+        "eager_flag": "",
+        "prefix_caching_flag": "--enable-prefix-caching",
+        "chunked_prefill_flag": ""
+      }
+    },
+    {
+      "id": "sglang",
+      "config": "configs/servers/sglang.json",
+      "overrides": {
+        "gpu_ids": [
+          4
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "4"
+        },
+        "reasoning_parser_flag": "",
+        "server_warmup_flag": "--skip-server-warmup",
+        "cuda_graph_flag": "",
+        "radix_cache_flag": ""
+      }
+    }
+  ],
+  "matrix": {
+    "concurrency": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "prompt_lens": [
+      128,
+      512,
+      2048,
+      8192
+    ],
+    "gen_lens": [
+      64,
+      256,
+      512
+    ],
+    "prompt_scenarios": [
+      "identical"
+    ]
+  },
+  "run": {
+    "server_lifecycle": "per_server",
+    "warmup_requests": 16,
+    "repeat_batches": 5,
+    "retries": 2,
+    "server_ready_timeout_s": 900,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

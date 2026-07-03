@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9eb203c53fe0a6a0",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要找杭州人均150元以内的本帮菜餐厅。首先，我需要确认本帮菜是指什么。本帮菜是上海的传统菜系，可能用户可能混淆了杭州和上海，或者杭州也有类似的本地菜？不过通常来说，本帮菜属于上海，杭州的本地菜应该是杭帮菜。可能用户是想说杭帮菜，或者确实需要上海本帮菜在杭州的餐厅。\n\n接下来，用户提到的“人均150元以内”，需要将max_price_per_person设为150。城市是杭州，所以参数city是Hangzhou。然后检查可用的函数，search_restaurants需要city、cuisine，这两个是必填项。用户可能希望按价格排序，但sort_by参数可选rating、distance、price，用户没有特别说明，可能默认按评分排序？\n\n所以应该调用search_restaurants函数，参数为city: \"杭州\"，cuisine: \"本帮菜\"，max_price_per_person:150，sort_by可能设为rating。不过需要确认用户是否真的要本帮菜，或者是否是口误。但根据用户原话，还是按照本帮菜处理，可能杭州有上海风味的餐厅。因此，构造正确的函数调用。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-826a0f26f0e22a0c",
+            "function": {
+              "arguments": "{\"city\": \"杭州\", \"cuisine\": \"本帮菜\", \"max_price_per_person\": 150, \"sort_by\": \"rating\"}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107885,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 319,
+    "prompt_tokens": 327,
+    "total_tokens": 646,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

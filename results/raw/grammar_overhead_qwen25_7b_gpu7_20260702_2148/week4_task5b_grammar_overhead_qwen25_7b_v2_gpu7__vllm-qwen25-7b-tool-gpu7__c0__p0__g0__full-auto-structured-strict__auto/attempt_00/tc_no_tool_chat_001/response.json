@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-b848f30b14a8e1e0",
+  "object": "chat.completion",
+  "created": 1783000496,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我是来自阿里云的通义千问，一个大型语言模型，可以回答问题、创作文字，还能表达观点、撰写代码。有什么我可以帮助你的吗？",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 192,
+    "total_tokens": 228,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

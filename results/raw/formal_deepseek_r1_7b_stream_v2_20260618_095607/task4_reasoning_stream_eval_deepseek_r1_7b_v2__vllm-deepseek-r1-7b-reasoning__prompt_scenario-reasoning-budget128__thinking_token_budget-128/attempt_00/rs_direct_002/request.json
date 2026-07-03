@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只回答“正面”或“负面”：这家餐厅服务很好，菜也好吃。"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0,
+  "extra_body": {
+    "thinking_token_budget": 128
+  }
+}

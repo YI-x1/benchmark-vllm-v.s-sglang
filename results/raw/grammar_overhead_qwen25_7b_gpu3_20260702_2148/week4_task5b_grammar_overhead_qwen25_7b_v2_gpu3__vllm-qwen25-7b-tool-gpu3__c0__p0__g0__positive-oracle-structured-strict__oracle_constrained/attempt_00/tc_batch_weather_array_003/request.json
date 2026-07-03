@@ -1,0 +1,73 @@
+{
+  "case": {
+    "case_id": "tc_batch_weather_array_003",
+    "category": "array_argument",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "查一下London、Paris、Berlin未来2天的天气。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_batch_weather",
+          "description": "Get weather forecast for multiple cities.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "cities": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "num_days": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "celsius",
+                  "fahrenheit"
+                ]
+              }
+            },
+            "required": [
+              "cities",
+              "num_days",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "get_batch_weather",
+      "arguments": {
+        "cities": [
+          "London",
+          "Paris",
+          "Berlin"
+        ],
+        "num_days": 2,
+        "unit": "celsius"
+      }
+    },
+    "semantic_match_fields": [
+      "cities"
+    ],
+    "notes": "Batch weather array."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "case": {
+    "case_id": "tc_email_format_005",
+    "category": "format_sensitive",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给 hr@example.com 发一封邮件，主题是面试反馈，正文写“候选人基础扎实”。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "send_email",
+          "description": "Send an email.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "body": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "to",
+              "subject",
+              "body"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "send_email",
+      "arguments": {
+        "to": "hr@example.com",
+        "subject": "面试反馈",
+        "body": "候选人基础扎实"
+      }
+    },
+    "semantic_match_fields": [
+      "body"
+    ],
+    "notes": "Email format."
+  }
+}

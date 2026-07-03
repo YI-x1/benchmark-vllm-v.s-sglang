@@ -1,0 +1,26 @@
+{
+  "case_id": "tc_order_status_004",
+  "category": "format_sensitive",
+  "should_call": true,
+  "predicted_tool": "track_order",
+  "predicted_args": {
+    "order_id": "ORDER-XYZ-42"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 177,
+  "completion_tokens": 26,
+  "total_tokens": 203,
+  "output_tokens_per_second": 77.02715104485563,
+  "total_tokens_per_second": 601.4042946963729,
+  "elapsed_ms": 337.5433161854744,
+  "error": ""
+}

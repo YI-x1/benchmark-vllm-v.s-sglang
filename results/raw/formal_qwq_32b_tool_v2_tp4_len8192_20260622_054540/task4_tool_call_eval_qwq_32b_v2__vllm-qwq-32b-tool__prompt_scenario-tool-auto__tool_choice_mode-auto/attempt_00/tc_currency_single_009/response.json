@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-97d0fea0c4883263",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要将199.99美元转换成人民币。首先，我需要确认用户提供的金额和货币类型。用户给出的金额是199.99美元，目标货币是人民币，也就是CNY。\n\n接下来，我需要检查可用的工具。根据提供的函数，convert_currency可以处理这种转换，参数包括amount、from_currency和to_currency。参数中的货币必须是USD、CNY、EUR、JPY或GBP中的一种。这里用户使用的是USD转CNY，符合要求。\n\n然后，我需要确定是否需要实时汇率。不过，函数内部可能已经处理了汇率问题，或者可能需要假设一个固定的汇率？但根据函数描述，可能它会自动处理，所以不需要额外步骤。用户可能期望当前的汇率结果，但作为助理，我只需要按照函数调用的结构来执行，不需要自己计算汇率。\n\n现在，我需要构造正确的函数调用参数。金额是199.99，from_currency是USD，to_currency是CNY。确保参数名称和格式正确，比如amount是数字类型，货币代码是字符串。然后生成对应的JSON对象，并包裹在tool_call标签中。\n\n最后，检查是否有其他可能的问题，比如用户是否可能输入错误，或者是否需要四舍五入，但根据问题描述，直接调用函数即可。所以最终的调用应该是正确的。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-99318389a78b0a23",
+            "function": {
+              "arguments": "{\"amount\": 199.99, \"from_currency\": \"USD\", \"to_currency\": \"CNY\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107456,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 330,
+    "prompt_tokens": 249,
+    "total_tokens": 579,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

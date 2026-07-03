@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-abe7dc843de964ab",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询东京、首尔和大阪未来三天的天气情况。首先，我需要确认用户提供的城市名称是否正确，以及是否在支持的范围内。接下来，用户没有指定温度单位，但根据城市名称的拼写，可能用户使用的是英文名称，可能来自中文环境，通常可能需要摄氏度，但也不排除华氏度的可能。不过用户没有特别说明，可能需要默认选择摄氏单位，或者根据地区习惯来判断。日本和韩国通常使用摄氏度，所以选择celsius比较合适。\n\n然后，我需要调用get_batch_weather函数，参数包括cities数组包含这三个城市，num_days设为3，unit设为celsius。需要确保参数格式正确，城市名拼写正确，比如Osaka是否正确，或者是否应该用大阪，但通常函数可能接受英文名称。确认参数无误后，构造JSON对象，确保没有额外的属性，并且所有必填字段都存在。最后生成正确的tool_call结构。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ae6f12b754984472",
+            "function": {
+              "arguments": "{\"cities\": [\"Tokyo\", \"Seoul\", \"Osaka\"], \"num_days\": 3, \"unit\": \"celsius\"}",
+              "name": "get_batch_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107684,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 257,
+    "prompt_tokens": 248,
+    "total_tokens": 505,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

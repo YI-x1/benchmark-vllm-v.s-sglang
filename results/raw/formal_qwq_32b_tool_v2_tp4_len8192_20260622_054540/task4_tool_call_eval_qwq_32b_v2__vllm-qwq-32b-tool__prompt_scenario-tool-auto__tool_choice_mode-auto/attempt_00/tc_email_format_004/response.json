@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a8d6aeb1fc6ea99c",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给ops@example.com发一封邮件，主题是报警处理，正文写“服务已恢复，请继续观察”。我需要先确认用户的需求是否明确。看起来用户已经指定了收件人、主题和正文内容，所以应该直接调用发送邮件的函数。\n\n首先，检查提供的工具中有没有发送邮件的函数。在tools里确实有一个send_email函数，参数包括to、subject和body，都是必填的。用户提供的参数都齐全了，所以不需要进一步询问细节。\n\n接下来，我需要确保参数正确无误。收件人地址是ops@example.com，主题是“报警处理”，正文内容正确。没有拼写错误或格式问题。然后按照函数的要求，把这些参数填入JSON对象中。\n\n最后，生成对应的tool_call结构，确保格式正确，没有遗漏任何必填字段。这样系统就能正确调用发送邮件的功能了。整个过程应该没问题，不需要额外的步骤或验证，用户的需求很直接。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b83c7d4c72d76ac3",
+            "function": {
+              "arguments": "{\"to\": \"ops@example.com\", \"subject\": \"报警处理\", \"body\": \"服务已恢复，请继续观察\"}",
+              "name": "send_email"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107792,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 246,
+    "prompt_tokens": 210,
+    "total_tokens": 456,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

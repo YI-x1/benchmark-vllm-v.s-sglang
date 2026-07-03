@@ -1,0 +1,62 @@
+{
+  "case": {
+    "case_id": "tc_subscription_cancel_003",
+    "category": "single_tool_call",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "帮用户 user_789 取消 trial_plus 订阅，原因是误开通。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "cancel_subscription",
+          "description": "Cancel a user's subscription.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "user_id": {
+                "type": "string"
+              },
+              "plan_id": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "immediate": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "user_id",
+              "plan_id",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "cancel_subscription",
+      "arguments": {
+        "user_id": "user_789",
+        "plan_id": "trial_plus",
+        "reason": "误开通",
+        "immediate": true
+      }
+    },
+    "semantic_match_fields": [
+      "reason"
+    ],
+    "notes": "Subscription cancellation."
+  }
+}

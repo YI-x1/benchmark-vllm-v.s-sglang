@@ -1,0 +1,64 @@
+{
+  "case": {
+    "case_id": "tc_weather_single_005",
+    "category": "single_tool_call",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "What's the weather in London on 2026-06-20? Use Fahrenheit."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather forecast for a city and date.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "celsius",
+                  "fahrenheit"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "date",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "get_weather",
+      "arguments": {
+        "city": "London",
+        "date": "2026-06-20",
+        "unit": "fahrenheit"
+      }
+    },
+    "semantic_match_fields": [
+      "city",
+      "date"
+    ],
+    "notes": "Weather single tool call."
+  }
+}

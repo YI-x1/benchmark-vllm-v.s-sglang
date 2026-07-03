@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-9cc433431c91c4e3",
+  "object": "chat.completion",
+  "created": 1783000679,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-8152946db480ba8c",
+            "type": "function",
+            "function": {
+              "name": "create_invoice",
+              "arguments": "{\"customer\": \"Globex\", \"currency\": \"USD\", \"items\": [{\"name\": \"consulting\", \"quantity\": 3, \"unit_price\": 120}, {\"name\": \"support\", \"quantity\": 2, \"unit_price\": 80}]}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 306,
+    "total_tokens": 367,
+    "completion_tokens": 61,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

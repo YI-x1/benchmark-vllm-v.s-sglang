@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_calendar_date_008",
+  "category": "date_format",
+  "should_call": true,
+  "predicted_tool": "create_calendar_event",
+  "predicted_args": {
+    "title": "架构评审",
+    "start_time": "下周一上午 10 点",
+    "duration_minutes": 60,
+    "timezone": "UTC"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 231,
+  "completion_tokens": 50,
+  "total_tokens": 281,
+  "output_tokens_per_second": 78.74271418093343,
+  "total_tokens_per_second": 442.5340536968459,
+  "elapsed_ms": 634.9793821573257,
+  "error": ""
+}

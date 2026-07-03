@@ -1,0 +1,8 @@
+{
+  "completed_tasks": {},
+  "failed_tasks": {
+    "configs/tasks/week4-task4b-tool-call-qwen25-14b-v2.json": "auto_task4_tool_call_eval_qwen25_14b_v2_20260620_120023",
+    "configs/tasks/week4-task4c-tool-call-qwq-32b-v2.json": "auto_task4_tool_call_eval_qwq_32b_v2_20260620_120232",
+    "configs/tasks/week4-task4d-tool-call-glm45-air-fp8-v2.json": "auto_task4_tool_call_eval_glm45_air_fp8_v2_20260620_115217"
+  }
+}

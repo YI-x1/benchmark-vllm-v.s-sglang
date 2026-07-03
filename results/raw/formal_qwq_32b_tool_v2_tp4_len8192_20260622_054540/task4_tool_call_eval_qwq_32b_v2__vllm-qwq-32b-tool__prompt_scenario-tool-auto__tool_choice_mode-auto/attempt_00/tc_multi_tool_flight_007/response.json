@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9203687c3a366a61",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants to search for flights from Tokyo to Seoul on July 1, 2026. Let me check the available functions. There's the search_flights function. The parameters required are origin_city, destination_city, date, and optionally time_window. The user didn't specify a time window, so I should set it to \"any\" by default. I need to make sure all required parameters are included. The cities are Tokyo and Seoul, date is 2026-07-01. So the function call should have those, and the time_window as \"any\". Let me structure the JSON accordingly.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9c864c6673c4a1ec",
+            "function": {
+              "arguments": "{\"origin_city\": \"Tokyo\", \"destination_city\": \"Seoul\", \"date\": \"2026-07-01\", \"time_window\": \"any\"}",
+              "name": "search_flights"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107401,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 471,
+    "total_tokens": 658,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

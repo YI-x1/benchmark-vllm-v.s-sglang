@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_multi_tool_flight_001",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_flights",
+  "predicted_args": {
+    "origin_city": "上海",
+    "destination_city": "深圳",
+    "date": "明天",
+    "time_window": "morning"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 462,
+  "completion_tokens": 29,
+  "total_tokens": 491,
+  "output_tokens_per_second": 65.59841967081891,
+  "total_tokens_per_second": 1110.6491054611063,
+  "elapsed_ms": 442.08382070064545,
+  "error": ""
+}

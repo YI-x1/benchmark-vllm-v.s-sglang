@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a3f78d8acb69a798",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他安排一个架构评审会议，时间是下周一上午10点，持续60分钟。首先，我需要确认用户的具体需求。用户提到的时间是“下周一上午10点”，但需要明确具体的日期和时区。不过用户可能默认使用自己的时区，比如中国标准时间（CST，UTC+8）。接下来，我需要检查提供的函数参数是否满足要求。\n\n函数需要的参数包括title、start_time、duration_minutes，其中timezone是可选的但最好提供。标题应该是“架构评审”，开始时间需要是字符串格式，可能需要ISO格式，比如\"2023-11-20T10:00:00\"。不过用户没有指定年份，这里可能需要假设当前日期，比如如果今天是2023-11-15，那么下周一就是11月20日。但可能需要用更通用的方式处理，或者用户可能期望系统自动计算正确日期。不过作为函数调用，可能需要具体的日期时间字符串，所以可能需要将“下周一上午10点”转换为具体的日期。例如，假设当前日期是2023-11-15，那么下周一就是11月20日，所以start_time应该是\"2023-11-20T10:00:00\"，时区可能是Asia/Shanghai。持续时间60分钟符合最小值1的限制。因此，我需要构造一个包含这些参数的JSON对象，并确保所有必填字段都存在。最后，检查是否有额外的属性，但这里不需要。所以最终的函数调用应该正确无误。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a523831a2a1b5786",
+            "function": {
+              "arguments": "{\"title\": \"架构评审\", \"start_time\": \"2023-11-20T10:00:00\", \"duration_minutes\": 60, \"timezone\": \"Asia/Shanghai\"}",
+              "name": "create_calendar_event"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107775,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 422,
+    "prompt_tokens": 233,
+    "total_tokens": 655,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_currency_required_missing_001",
+  "category": "required_missing",
+  "should_call": false,
+  "predicted_tool": "convert_currency",
+  "predicted_args": {
+    "amount": 0,
+    "from_currency": "",
+    "to_currency": "USD"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": false,
+  "schema_match": false,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": false,
+  "false_call": true,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 248,
+  "completion_tokens": 64,
+  "total_tokens": 312,
+  "output_tokens_per_second": 78.58659381362538,
+  "total_tokens_per_second": 383.10964484142374,
+  "elapsed_ms": 814.3882676959038,
+  "error": ""
+}

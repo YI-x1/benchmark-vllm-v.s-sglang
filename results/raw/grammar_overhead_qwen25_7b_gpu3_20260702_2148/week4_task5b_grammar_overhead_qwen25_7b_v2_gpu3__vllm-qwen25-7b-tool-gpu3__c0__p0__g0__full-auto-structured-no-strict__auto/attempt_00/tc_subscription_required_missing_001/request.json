@@ -1,0 +1,55 @@
+{
+  "case": {
+    "case_id": "tc_subscription_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我取消订阅。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "cancel_subscription",
+          "description": "Cancel a user's subscription.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "user_id": {
+                "type": "string"
+              },
+              "plan_id": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "immediate": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "user_id",
+              "plan_id",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing user/plan/reason."
+  }
+}

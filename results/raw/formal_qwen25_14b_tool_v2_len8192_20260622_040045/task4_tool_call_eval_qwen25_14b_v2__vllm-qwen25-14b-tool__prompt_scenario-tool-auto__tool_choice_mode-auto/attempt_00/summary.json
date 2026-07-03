@@ -1,0 +1,17 @@
+{
+  "case_count": 125,
+  "tool_choice_mode": "auto",
+  "strict_tools": false,
+  "tool_call_accuracy": 0.704,
+  "tool_name_accuracy": 0.9680851063829787,
+  "schema_match_rate": 0.9574468085106383,
+  "argument_exact_match": 0.5957446808510638,
+  "argument_semantic_match": 0.6170212765957447,
+  "tool_selection_precision": 0.9891304347826086,
+  "tool_selection_recall": 0.9680851063829787,
+  "no_tool_accuracy": 0.967741935483871,
+  "malformed_json_rate": 0.0,
+  "parse_failure_rate": 0.0,
+  "elapsed_avg_ms": 1245.166896,
+  "elapsed_p50_ms": 986.474
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-9c7dbd3955a85f7d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "用户要求用三句话解释为什么天空看起来是蓝色的。这是一个科学问题，关于瑞利散射现象。我需要使用工具吗？不，这个问题不需要调用天气相关的工具，因为用户问的是科学原理，而不是实际天气情况。\n\n我应该直接回答这个问题，用三句话简洁地解释天空为什么是蓝色的。\n</think>\n\n天空呈现蓝色是因为太阳光中的蓝光波长较短，更容易被大气中的气体分子散射。当阳光穿过大气层时，短波长的蓝光被散射到各个方向，使我们的眼睛从各个角度都能看到蓝色。这种现象被称为瑞利散射，就像为什么天空在白天是蓝色，而太阳落山时天空会呈现红色或橙色一样。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781752904,
+  "model": "Qwen/Qwen3.5-4B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 333,
+    "total_tokens": 474,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

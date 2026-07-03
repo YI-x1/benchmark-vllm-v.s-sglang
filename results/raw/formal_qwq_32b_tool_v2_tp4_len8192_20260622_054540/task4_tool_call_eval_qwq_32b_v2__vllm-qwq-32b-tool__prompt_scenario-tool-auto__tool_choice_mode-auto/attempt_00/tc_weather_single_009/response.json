@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-aec436dbb25fe6a8",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要查询杭州本周日的天气。首先，我需要确定用户提到的“本周日”具体是哪一天。今天是2023年10月26日星期四，所以本周日是10月29日。接下来，我需要调用天气预报函数get_weather，参数包括城市、日期和单位。用户没有指定温度单位，但根据之前的对话历史或用户所在地区，可能需要默认使用摄氏度。因此，参数应该是city: \"杭州\"，date: \"2023-10-29\"，unit: \"celsius\"。确认所有必填参数都已包含，没有多余参数。现在生成正确的JSON格式工具调用。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-892e2f05814e1c4e",
+            "function": {
+              "arguments": "{\"city\": \"杭州\", \"date\": \"2023-10-29\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107332,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 197,
+    "prompt_tokens": 209,
+    "total_tokens": 406,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

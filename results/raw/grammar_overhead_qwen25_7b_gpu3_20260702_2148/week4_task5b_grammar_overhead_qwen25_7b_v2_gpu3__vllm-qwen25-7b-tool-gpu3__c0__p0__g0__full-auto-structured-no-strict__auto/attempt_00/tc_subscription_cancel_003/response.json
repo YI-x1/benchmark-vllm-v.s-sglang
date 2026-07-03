@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-87e4743ae21fa4b5",
+  "object": "chat.completion",
+  "created": 1783000552,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9108fedd3e922cc8",
+            "type": "function",
+            "function": {
+              "name": "cancel_subscription",
+              "arguments": "{\"user_id\": \"user_789\", \"plan_id\": \"trial_plus\", \"reason\": \"误开通\", \"immediate\": false}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "tool_calls",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 221,
+    "total_tokens": 267,
+    "completion_tokens": 46,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

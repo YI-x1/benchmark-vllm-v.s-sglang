@@ -1,0 +1,63 @@
+{
+  "case": {
+    "case_id": "tc_calendar_date_004",
+    "category": "date_format",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "帮我在 2026-07-01 16:00 安排一个代码评审，时长 90 分钟。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_calendar_event",
+          "description": "Create a calendar event.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "start_time": {
+                "type": "string"
+              },
+              "duration_minutes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "timezone": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "start_time",
+              "duration_minutes"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_calendar_event",
+      "arguments": {
+        "title": "代码评审",
+        "start_time": "2026-07-01 16:00",
+        "duration_minutes": 90
+      }
+    },
+    "semantic_match_fields": [
+      "start_time"
+    ],
+    "notes": "Calendar date/time."
+  }
+}

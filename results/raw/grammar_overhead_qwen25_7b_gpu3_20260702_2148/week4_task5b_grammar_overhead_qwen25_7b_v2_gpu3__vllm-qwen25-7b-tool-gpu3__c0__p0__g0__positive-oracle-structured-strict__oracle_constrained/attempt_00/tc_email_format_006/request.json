@@ -1,0 +1,59 @@
+{
+  "case": {
+    "case_id": "tc_email_format_006",
+    "category": "format_sensitive",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给 team@example.com 发一封邮件，主题是发布通知，正文写“今晚十点进行版本发布”。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "send_email",
+          "description": "Send an email.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "to": {
+                "type": "string"
+              },
+              "subject": {
+                "type": "string"
+              },
+              "body": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "to",
+              "subject",
+              "body"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "send_email",
+      "arguments": {
+        "to": "team@example.com",
+        "subject": "发布通知",
+        "body": "今晚十点进行版本发布"
+      }
+    },
+    "semantic_match_fields": [
+      "body"
+    ],
+    "notes": "Email format."
+  }
+}

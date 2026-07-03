@@ -1,0 +1,276 @@
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299] 
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.20.0
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299]   █▄█▀ █     █     █     █  model   /nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:299] 
+(APIServer pid=406555) INFO 06-20 11:12:47 [utils.py:233] non-default args: {'model_tag': '/nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8', 'enable_auto_tool_choice': True, 'tool_call_parser': 'glm45', 'host': '0.0.0.0', 'model': '/nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8', 'trust_remote_code': True, 'max_model_len': 32768, 'served_model_name': ['zai-org/GLM-4.5-Air-FP8'], 'tensor_parallel_size': 4, 'gpu_memory_utilization': 0.8}
+(APIServer pid=406555) INFO 06-20 11:12:47 [model.py:555] Resolved architecture: Glm4MoeForCausalLM
+(APIServer pid=406555) INFO 06-20 11:12:47 [model.py:1680] Using max model len 32768
+(APIServer pid=406555) INFO 06-20 11:12:48 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=406555) INFO 06-20 11:12:48 [nixl_utils.py:32] NIXL is available
+(APIServer pid=406555) INFO 06-20 11:12:48 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=406555) INFO 06-20 11:12:48 [kernel.py:205] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'])
+INFO 06-20 11:13:00 [nixl_utils.py:32] NIXL is available
+(EngineCore pid=406755) INFO 06-20 11:13:00 [core.py:109] Initializing a V1 LLM engine (v0.20.0) with config: model='/nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8', speculative_config=None, tokenizer='/nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=4, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=compressed-tensors, quantization_config=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=zai-org/GLM-4.5-Air-FP8, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=406755) WARNING 06-20 11:13:00 [multiproc_executor.py:1029] Reducing Torch parallelism from 64 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+(EngineCore pid=406755) INFO 06-20 11:13:00 [multiproc_executor.py:139] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=0.0.0.0 (local), world_size=4, local_world_size=4
+INFO 06-20 11:13:08 [nixl_utils.py:32] NIXL is available
+INFO 06-20 11:13:11 [nixl_utils.py:32] NIXL is available
+INFO 06-20 11:13:11 [nixl_utils.py:32] NIXL is available
+(Worker pid=406953) INFO 06-20 11:13:13 [parallel_state.py:1402] world_size=4 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:54485 backend=nccl
+INFO 06-20 11:13:15 [nixl_utils.py:32] NIXL is available
+(Worker pid=406954) INFO 06-20 11:13:17 [parallel_state.py:1402] world_size=4 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:54485 backend=nccl
+(Worker pid=406955) INFO 06-20 11:13:17 [parallel_state.py:1402] world_size=4 rank=2 local_rank=2 distributed_init_method=tcp://127.0.0.1:54485 backend=nccl
+(Worker pid=406956) INFO 06-20 11:13:19 [parallel_state.py:1402] world_size=4 rank=3 local_rank=3 distributed_init_method=tcp://127.0.0.1:54485 backend=nccl
+(Worker pid=406953) INFO 06-20 11:13:20 [pynccl.py:111] vLLM is using nccl==2.28.9
+(Worker pid=406953) WARNING 06-20 11:13:27 [symm_mem.py:66] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=406955) WARNING 06-20 11:13:27 [symm_mem.py:66] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=406954) WARNING 06-20 11:13:27 [symm_mem.py:66] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=406956) WARNING 06-20 11:13:27 [symm_mem.py:66] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=406953) INFO 06-20 11:13:35 [parallel_state.py:1715] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(Worker_TP0 pid=406953) INFO 06-20 11:13:37 [gpu_model_runner.py:4777] Starting to load model /nfs100/xiaoyixiao/models/GLM-4.5-Air-FP8...
+(Worker_TP0 pid=406953) INFO 06-20 11:13:38 [cuda.py:368] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(Worker_TP0 pid=406953) INFO 06-20 11:13:38 [flash_attn.py:646] Using FlashAttention version 2
+(Worker_TP0 pid=406953) INFO 06-20 11:13:38 [fp8.py:394] Using MARLIN Fp8 MoE backend out of potential backends: ['AITER', 'FLASHINFER_TRTLLM', 'FLASHINFER_CUTLASS', 'DEEPGEMM', 'VLLM_CUTLASS', 'TRITON', 'MARLIN', 'BATCHED_DEEPGEMM', 'BATCHED_VLLM_CUTLASS', 'BATCHED_TRITON', 'XPU'].
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:874] Prefetching checkpoint files into page cache started (in background)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 10% (2/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 20% (3/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 30% (4/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 40% (5/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 50% (6/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:46 [weight_utils.py:851] Prefetching checkpoint files: 60% (8/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:47 [weight_utils.py:851] Prefetching checkpoint files: 70% (9/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:47 [weight_utils.py:851] Prefetching checkpoint files: 80% (10/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:47 [weight_utils.py:851] Prefetching checkpoint files: 90% (11/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:47 [weight_utils.py:851] Prefetching checkpoint files: 100% (12/12)
+(Worker_TP1 pid=406954) INFO 06-20 11:13:47 [weight_utils.py:869] Prefetching checkpoint files into page cache finished in 1.45s
+(Worker_TP2 pid=406955) INFO 06-20 11:13:48 [weight_utils.py:874] Prefetching checkpoint files into page cache started (in background)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:48 [weight_utils.py:904] Filesystem type for checkpoints: NFS. Checkpoint size: 104.83 GiB. Available RAM: 445.27 GiB.
+(Worker_TP0 pid=406953) INFO 06-20 11:13:48 [weight_utils.py:874] Prefetching checkpoint files into page cache started (in background)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:48 [weight_utils.py:874] Prefetching checkpoint files into page cache started (in background)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 10% (2/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 20% (3/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 30% (4/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 10% (2/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 40% (5/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 20% (3/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 50% (6/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 30% (4/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 40% (5/12)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 10% (2/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 20% (3/11)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 50% (6/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 60% (8/12)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 30% (4/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 40% (5/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 50% (6/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 60% (7/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 70% (8/11)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 60% (8/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:49 [weight_utils.py:851] Prefetching checkpoint files: 70% (9/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 80% (10/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 90% (11/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 100% (12/12)
+(Worker_TP2 pid=406955) INFO 06-20 11:13:50 [weight_utils.py:869] Prefetching checkpoint files into page cache finished in 1.90s
+(Worker_TP0 pid=406953) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 70% (9/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 80% (10/12)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 80% (9/11)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 90% (11/12)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 90% (10/11)
+(Worker_TP3 pid=406956) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 100% (11/11)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:50 [weight_utils.py:851] Prefetching checkpoint files: 100% (12/12)
+(Worker_TP0 pid=406953) INFO 06-20 11:13:50 [weight_utils.py:869] Prefetching checkpoint files into page cache finished in 1.94s
+(Worker_TP3 pid=406956) INFO 06-20 11:13:50 [weight_utils.py:869] Prefetching checkpoint files into page cache finished in 1.92s
+(Worker_TP0 pid=406953) INFO 06-20 11:14:04 [default_loader.py:384] Loading weights took 16.37 seconds
+(Worker_TP0 pid=406953) WARNING 06-20 11:14:04 [marlin_utils_fp8.py:97] Your GPU does not have native support for FP8 computation but FP8 quantization is being used. Weight-only FP8 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870] WorkerProc failed to start.
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870] Traceback (most recent call last):
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 837, in worker_main
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     worker = WorkerProc(*args, **kwargs)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 619, in __init__
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     self.worker.load_model()
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4793, in load_model
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     self.model = model_loader.load_model(
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 80, in load_model
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     process_weights_after_loading(model, model_config, target_device)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/utils.py", line 107, in process_weights_after_loading
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     quant_method.process_weights_after_loading(module)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py", line 913, in process_weights_after_loading
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     layer.scheme.process_weights_after_loading(layer)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py", line 141, in process_weights_after_loading
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     self.linear_kernel.process_weights_after_loading(layer)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/kernels/linear/scaled_mm/marlin.py", line 99, in process_weights_after_loading
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     prepare_fp8_layer_for_marlin(
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp8.py", line 127, in prepare_fp8_layer_for_marlin
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     marlin_qweight = ops.gptq_marlin_repack(
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]                      ^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/_custom_ops.py", line 1279, in gptq_marlin_repack
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     return torch.ops._C.gptq_marlin_repack(
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/torch/_ops.py", line 1269, in __call__
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]     return self._op(*args, **kwargs)
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP1 pid=406954) ERROR 06-20 11:14:05 [multiproc_executor.py:870] RuntimeError: size_n = 5472 is not divisible by tile_n_size = 64
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870] WorkerProc failed to start.
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870] Traceback (most recent call last):
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 837, in worker_main
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     worker = WorkerProc(*args, **kwargs)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 619, in __init__
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.worker.load_model()
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4793, in load_model
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model = model_loader.load_model(
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 80, in load_model
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     process_weights_after_loading(model, model_config, target_device)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/utils.py", line 107, in process_weights_after_loading
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     quant_method.process_weights_after_loading(module)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py", line 913, in process_weights_after_loading
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     layer.scheme.process_weights_after_loading(layer)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py", line 141, in process_weights_after_loading
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.linear_kernel.process_weights_after_loading(layer)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/kernels/linear/scaled_mm/marlin.py", line 99, in process_weights_after_loading
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     prepare_fp8_layer_for_marlin(
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp8.py", line 127, in prepare_fp8_layer_for_marlin
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     marlin_qweight = ops.gptq_marlin_repack(
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                      ^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/_custom_ops.py", line 1279, in gptq_marlin_repack
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return torch.ops._C.gptq_marlin_repack(
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/torch/_ops.py", line 1269, in __call__
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return self._op(*args, **kwargs)
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP2 pid=406955) ERROR 06-20 11:14:06 [multiproc_executor.py:870] RuntimeError: size_n = 5472 is not divisible by tile_n_size = 64
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870] WorkerProc failed to start.
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870] Traceback (most recent call last):
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 837, in worker_main
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     worker = WorkerProc(*args, **kwargs)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 619, in __init__
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.worker.load_model()
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4793, in load_model
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model = model_loader.load_model(
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 80, in load_model
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     process_weights_after_loading(model, model_config, target_device)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/utils.py", line 107, in process_weights_after_loading
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     quant_method.process_weights_after_loading(module)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py", line 913, in process_weights_after_loading
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     layer.scheme.process_weights_after_loading(layer)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py", line 141, in process_weights_after_loading
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.linear_kernel.process_weights_after_loading(layer)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/kernels/linear/scaled_mm/marlin.py", line 99, in process_weights_after_loading
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     prepare_fp8_layer_for_marlin(
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp8.py", line 127, in prepare_fp8_layer_for_marlin
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     marlin_qweight = ops.gptq_marlin_repack(
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                      ^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/_custom_ops.py", line 1279, in gptq_marlin_repack
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return torch.ops._C.gptq_marlin_repack(
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/torch/_ops.py", line 1269, in __call__
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return self._op(*args, **kwargs)
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP3 pid=406956) ERROR 06-20 11:14:06 [multiproc_executor.py:870] RuntimeError: size_n = 5472 is not divisible by tile_n_size = 64
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870] WorkerProc failed to start.
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870] Traceback (most recent call last):
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 837, in worker_main
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     worker = WorkerProc(*args, **kwargs)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 619, in __init__
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.worker.load_model()
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4793, in load_model
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.model = model_loader.load_model(
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return func(*args, **kwargs)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 80, in load_model
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     process_weights_after_loading(model, model_config, target_device)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/utils.py", line 107, in process_weights_after_loading
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     quant_method.process_weights_after_loading(module)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/compressed_tensors.py", line 913, in process_weights_after_loading
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     layer.scheme.process_weights_after_loading(layer)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/compressed_tensors/schemes/compressed_tensors_w8a16_fp8.py", line 141, in process_weights_after_loading
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     self.linear_kernel.process_weights_after_loading(layer)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/kernels/linear/scaled_mm/marlin.py", line 99, in process_weights_after_loading
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     prepare_fp8_layer_for_marlin(
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/layers/quantization/utils/marlin_utils_fp8.py", line 127, in prepare_fp8_layer_for_marlin
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     marlin_qweight = ops.gptq_marlin_repack(
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]                      ^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/vllm/_custom_ops.py", line 1279, in gptq_marlin_repack
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return torch.ops._C.gptq_marlin_repack(
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]   File "/usr/local/lib/python3.12/dist-packages/torch/_ops.py", line 1269, in __call__
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]     return self._op(*args, **kwargs)
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_TP0 pid=406953) ERROR 06-20 11:14:06 [multiproc_executor.py:870] RuntimeError: size_n = 5472 is not divisible by tile_n_size = 64
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136] EngineCore failed to start.
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136] Traceback (most recent call last):
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     super().__init__(
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 118, in __init__
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 107, in __init__
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     super().__init__(vllm_config)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     return func(*args, **kwargs)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     self._init_executor()
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 200, in _init_executor
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     self.workers = WorkerProc.wait_for_ready(unready_workers)
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py", line 747, in wait_for_ready
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136]     raise e from None
+(EngineCore pid=406755) ERROR 06-20 11:14:08 [core.py:1136] Exception: WorkerProc initialization failed due to an exception in a background process. See stack trace for root cause.

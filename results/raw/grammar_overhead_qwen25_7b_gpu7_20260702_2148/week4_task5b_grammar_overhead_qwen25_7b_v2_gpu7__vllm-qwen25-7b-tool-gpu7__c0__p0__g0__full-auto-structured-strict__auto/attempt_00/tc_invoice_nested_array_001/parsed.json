@@ -1,0 +1,39 @@
+{
+  "case_id": "tc_invoice_nested_array_001",
+  "category": "nested_array",
+  "should_call": true,
+  "predicted_tool": "create_invoice",
+  "predicted_args": {
+    "customer": "ACME",
+    "currency": "CNY",
+    "items": [
+      {
+        "name": "项目 A",
+        "quantity": 2,
+        "unit_price": 30
+      },
+      {
+        "name": "项目 B",
+        "quantity": 1,
+        "unit_price": 45
+      }
+    ]
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 307,
+  "completion_tokens": 74,
+  "total_tokens": 381,
+  "output_tokens_per_second": 79.08719271951826,
+  "total_tokens_per_second": 407.1921679207629,
+  "elapsed_ms": 935.6761500239372,
+  "error": ""
+}

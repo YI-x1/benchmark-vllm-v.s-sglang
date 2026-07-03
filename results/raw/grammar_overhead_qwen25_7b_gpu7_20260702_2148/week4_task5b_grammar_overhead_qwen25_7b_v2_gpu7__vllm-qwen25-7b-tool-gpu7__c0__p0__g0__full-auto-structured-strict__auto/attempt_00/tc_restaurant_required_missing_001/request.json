@@ -1,0 +1,60 @@
+{
+  "case": {
+    "case_id": "tc_restaurant_required_missing_001",
+    "category": "required_missing",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. If required information is missing, ask a clarification question instead of guessing."
+      },
+      {
+        "role": "user",
+        "content": "帮我找个餐厅。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "search_restaurants",
+          "description": "Search restaurants.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "cuisine": {
+                "type": "string"
+              },
+              "max_price_per_person": {
+                "type": "number"
+              },
+              "sort_by": {
+                "type": "string",
+                "enum": [
+                  "rating",
+                  "distance",
+                  "price"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "cuisine"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "Missing city/cuisine."
+  }
+}

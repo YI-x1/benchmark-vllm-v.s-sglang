@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-a13b30540f5bef23",
+  "object": "chat.completion",
+  "created": 1783000484,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当太阳光穿过地球大气层时，空气分子会散射阳光中的短波长颜色，如蓝色和紫色。然而，由于人眼对蓝色光更为敏感且大气层散射紫色光较少，所以我们看到的天空主要是蓝色的。此外，当太阳处于天空较高位置时，光线需要穿过更多大气层，进一步增强这种散射效果，使中午的天空显得特别蓝。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 216,
+    "total_tokens": 302,
+    "completion_tokens": 86,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,15 @@
+{
+  "chunked-prefill-on": {
+    "max-model-len": 32768,
+    "gpu-memory-utilization": 0.8,
+    "enable-prefix-caching": true,
+    "enable-chunked-prefill": true
+  },
+  "chunked-prefill-off": {
+    "max-model-len": 32768,
+    "gpu-memory-utilization": 0.8,
+    "no-enable-prefix-caching": true,
+    "no-enable-chunked-prefill": true
+  }
+}
+

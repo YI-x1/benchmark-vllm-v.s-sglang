@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9d6339be05faa164",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-bb192f6989dcd984",
+            "function": {
+              "arguments": "{\n  \"recipient\": {\n    \"name\": \"赵六\",\n    \"phone\": \"13600136000\"\n  },\n  \"address\": {\n    \"city\": \"深圳市\",\n    \"district\": \"南山区\",\n    \"street\": \"科技园科苑路1号\"\n  }\n}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782101317,
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 296,
+    "total_tokens": 365,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

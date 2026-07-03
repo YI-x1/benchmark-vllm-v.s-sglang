@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9405a2be10384550",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要帮用户user_123取消pro_plan订阅，原因是价格太高。首先，我需要确认可用的工具。看到有一个cancel_subscription函数，参数包括user_id、plan_id、reason和immediate。其中前三者是必填的。\n\n用户的信息里已经提供了user_id是user_123，plan_id是pro_plan，reason是价格太高。那immediate参数是否需要设置呢？用户没有明确说明是否需要立即取消，所以可能不需要，默认可能是false？不过根据函数定义，immediate不是必填项，所以可以忽略，或者假设用户希望按正常流程取消，不立即生效。\n\n接下来要构造函数调用。参数里必须包含user_id、plan_id和reason，所以这三个必须填上。用户给的reason是“价格太高”，直接翻译成中文还是英文？函数描述里reason的类型是字符串，应该直接使用用户提供的中文原话，即“价格太高”。\n\n所以最终的参数应该是：\nuser_id: \"user_123\"\nplan_id: \"pro_plan\"\nreason: \"价格太高\"\nimmediate: 不填或者设为false？不过根据required字段，immediate不是必须的，所以可以省略。因此，只需要包含前三个参数。\n\n确认一下函数定义中的required字段确实没有immediate，所以正确。因此，生成的tool_call应该包含这三个参数。现在将这些参数整理成JSON对象，放入tool_call标签中。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a6c9b4b7e55d4e39",
+            "function": {
+              "arguments": "{\"user_id\": \"user_123\", \"plan_id\": \"pro_plan\", \"reason\": \"价格太高\"}",
+              "name": "cancel_subscription"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107917,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 223,
+    "total_tokens": 568,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

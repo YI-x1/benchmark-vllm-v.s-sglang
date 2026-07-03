@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9eaf55a163cdc85e",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给hr@example.com发一封邮件，主题是面试反馈，正文写“候选人基础扎实”。我需要先确认用户的需求。首先，用户提供的邮箱地址正确吗？看起来没问题。主题明确是“面试反馈”，正文内容简短，但可能需要确认是否需要更多信息，比如候选人姓名或面试日期？不过用户没有提供，所以按照指示执行。\n\n接下来，我需要使用提供的send_email函数。检查函数参数，需要to、subject和body，这三个都是必须的。用户已经提供了所有必要的信息，所以可以直接调用。确保参数正确填入，没有拼写错误。比如，to是hr@example.com，subject是“面试反馈”，body是用户指定的中文内容。不需要额外添加内容，用户没有提到附件或其他细节，所以保持简单。最后，生成正确的JSON结构，确保格式正确，没有语法错误。这样工具调用就能正确执行发送邮件的操作了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-996ff0aae8acf154",
+            "function": {
+              "arguments": "{\"to\": \"hr@example.com\", \"subject\": \"面试反馈\", \"body\": \"候选人基础扎实\"}",
+              "name": "send_email"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107796,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 233,
+    "prompt_tokens": 207,
+    "total_tokens": 440,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

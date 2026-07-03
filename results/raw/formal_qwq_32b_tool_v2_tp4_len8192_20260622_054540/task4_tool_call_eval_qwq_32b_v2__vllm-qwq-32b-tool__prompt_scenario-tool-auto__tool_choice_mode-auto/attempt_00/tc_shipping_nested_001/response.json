@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-89c2faf759839735",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我给张三在北京市海淀区中关村大街27号创建一个收货地址，电话是13800138000。首先，我需要确认用户的需求是否明确。用户提供的地址信息包括城市、区、街道和门牌号，电话号码也已经给出。接下来，我需要检查提供的工具函数是否符合要求。\n\n查看工具中的create_shipping_address函数，它的参数需要recipient和address两个对象。recipient需要name和phone，而address需要city、district、street。用户提供的地址中的“中关村大街27号”应该拆分为street和可能的门牌号，但根据函数参数，street字段可能只需要街道名称，而门牌号可能需要放在street里还是单独处理？这里可能需要进一步分析。\n\n根据函数定义，address的street字段是字符串类型，所以应该将“中关村大街27号”整个作为street的值。city是北京市，district是海淀区。电话号码正确，符合要求。因此，参数应该正确构造。需要确保没有额外的属性，并且所有必填字段都存在。确认无误后，就可以构造JSON参数调用函数了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a0c9609ce78e3181",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"张三\", \"phone\": \"13800138000\"}, \"address\": {\"city\": \"北京市\", \"district\": \"海淀区\", \"street\": \"中关村大街27号\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107616,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 296,
+    "total_tokens": 607,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

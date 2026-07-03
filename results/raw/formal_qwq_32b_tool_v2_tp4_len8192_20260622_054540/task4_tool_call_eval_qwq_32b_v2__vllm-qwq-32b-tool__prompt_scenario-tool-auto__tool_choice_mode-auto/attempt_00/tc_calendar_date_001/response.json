@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-960b2bef2a1ea86d",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他安排一个项目评审会，时间是2026年6月20日10点，时长60分钟。首先，我需要确认用户提供的信息是否完整。用户提到了日期和时间，但没有说明时区。通常在这种情况下，可能需要假设用户的时区，但根据函数的要求，时区是可选参数，不过最好还是明确一下。不过用户可能没有提供，所以可能需要留空或者使用默认时区？不过函数参数里时区是可选的，所以可以暂时不填，但最好还是确认。不过根据工具的定义，时区不是必填项，所以可以继续。\n\n接下来，检查参数是否符合要求。标题是“项目评审会”，开始时间是“2026-06-20 10:00”，时长60分钟，符合最小1分钟的要求。所以这些参数都是足够的。因此，应该调用create_calendar_event函数，填入这些参数。时区如果没有的话，可能用户所在的时区需要默认，但根据问题描述，用户可能希望直接按给定的时间，所以可能不需要时区参数。因此，构造JSON参数即可。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a12fb5aa59245a8d",
+            "function": {
+              "arguments": "{\"title\": \"项目评审会\", \"start_time\": \"2026-06-20 10:00\", \"duration_minutes\": 60}",
+              "name": "create_calendar_event"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107717,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 243,
+    "total_tokens": 550,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

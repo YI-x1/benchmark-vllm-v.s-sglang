@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_weather_single_012",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "get_weather",
+  "predicted_args": {
+    "city": "Seattle",
+    "date": "tomorrow",
+    "unit": "fahrenheit"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 208,
+  "completion_tokens": 34,
+  "total_tokens": 242,
+  "output_tokens_per_second": 77.11495723573141,
+  "total_tokens_per_second": 548.8770485602059,
+  "elapsed_ms": 440.90019911527634,
+  "error": ""
+}

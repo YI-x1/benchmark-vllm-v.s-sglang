@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_email_format_006",
+  "category": "format_sensitive",
+  "should_call": true,
+  "predicted_tool": "send_email",
+  "predicted_args": {
+    "to": "team@example.com",
+    "subject": "发布通知",
+    "body": "今晚十点进行版本发布"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 208,
+  "completion_tokens": 40,
+  "total_tokens": 248,
+  "output_tokens_per_second": 78.68497257638363,
+  "total_tokens_per_second": 487.8468299735785,
+  "elapsed_ms": 508.3562806248665,
+  "error": ""
+}

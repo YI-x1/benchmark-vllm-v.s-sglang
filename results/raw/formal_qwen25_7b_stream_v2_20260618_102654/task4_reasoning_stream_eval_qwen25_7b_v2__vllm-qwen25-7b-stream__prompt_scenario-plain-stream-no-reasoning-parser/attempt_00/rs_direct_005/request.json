@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只回答 yes 或 no：水在标准大气压下 100 摄氏度会沸腾吗？"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 128,
+  "temperature": 0
+}

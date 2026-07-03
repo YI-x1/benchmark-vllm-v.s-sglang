@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_currency_single_007",
+  "category": "amount_format",
+  "should_call": true,
+  "predicted_tool": "convert_currency",
+  "predicted_args": {
+    "amount": 350,
+    "from_currency": "EUR",
+    "to_currency": "USD"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 245,
+  "completion_tokens": 36,
+  "total_tokens": 281,
+  "output_tokens_per_second": 78.43981184918812,
+  "total_tokens_per_second": 612.2663091561627,
+  "elapsed_ms": 458.95061641931534,
+  "error": ""
+}

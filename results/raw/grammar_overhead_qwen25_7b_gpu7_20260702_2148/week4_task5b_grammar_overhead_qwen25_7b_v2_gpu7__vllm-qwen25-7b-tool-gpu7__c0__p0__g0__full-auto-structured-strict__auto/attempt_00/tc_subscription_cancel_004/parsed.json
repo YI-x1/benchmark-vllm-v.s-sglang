@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_subscription_cancel_004",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "cancel_subscription",
+  "predicted_args": {
+    "user_id": "acct_001",
+    "plan_id": "enterprise",
+    "reason": "Contract has expired",
+    "immediate": false
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 224,
+  "completion_tokens": 46,
+  "total_tokens": 270,
+  "output_tokens_per_second": 78.85685144259652,
+  "total_tokens_per_second": 462.85543238045784,
+  "elapsed_ms": 583.3354890346527,
+  "error": ""
+}

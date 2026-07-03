@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b30ed72fa6f204bd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a13fc86fc9d89f4d",
+            "function": {
+              "arguments": "{\n  \"recipient\": {\n    \"name\": \"Alice\",\n    \"phone\": \"+1-415-555-0100\"\n  },\n  \"address\": {\n    \"city\": \"San Francisco\",\n    \"district\": \"SOMA\",\n    \"street\": \"1 Market St\"\n  }\n}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782108272,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 300,
+    "total_tokens": 370,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

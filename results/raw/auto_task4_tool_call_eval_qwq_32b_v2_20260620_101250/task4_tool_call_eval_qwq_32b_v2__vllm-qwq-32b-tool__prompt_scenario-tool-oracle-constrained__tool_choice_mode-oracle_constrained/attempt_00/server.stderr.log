@@ -1,0 +1,116 @@
+(EngineCore pid=387467) /usr/local/lib/python3.12/dist-packages/vllm/v1/executor/multiproc_executor.py:138: UserWarning: Failed to get the IP address, using 0.0.0.0 by default. The value can be set by the environment variable VLLM_HOST_IP or HOST_IP.
+(EngineCore pid=387467)   mq_connect_ip = get_ip()
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:   7% Completed | 1/14 [00:00<00:12,  1.06it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  14% Completed | 2/14 [00:01<00:11,  1.02it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  21% Completed | 3/14 [00:02<00:09,  1.13it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  29% Completed | 4/14 [00:03<00:08,  1.19it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  36% Completed | 5/14 [00:04<00:07,  1.20it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  43% Completed | 6/14 [00:05<00:06,  1.22it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  50% Completed | 7/14 [00:05<00:05,  1.24it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  57% Completed | 8/14 [00:06<00:04,  1.25it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  64% Completed | 9/14 [00:07<00:03,  1.26it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  71% Completed | 10/14 [00:08<00:03,  1.27it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  79% Completed | 11/14 [00:09<00:02,  1.27it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  86% Completed | 12/14 [00:09<00:01,  1.28it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards:  93% Completed | 13/14 [00:10<00:00,  1.29it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards: 100% Completed | 14/14 [00:10<00:00,  1.58it/s]
+(Worker_TP0 pid=387683) Loading safetensors checkpoint shards: 100% Completed | 14/14 [00:10<00:00,  1.29it/s]
+(Worker_TP0 pid=387683) 
+(EngineCore pid=387467) Process EngineCore:
+(EngineCore pid=387467) Traceback (most recent call last):
+(EngineCore pid=387467)   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=387467)     self.run()
+(EngineCore pid=387467)   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+(EngineCore pid=387467)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1140, in run_engine_core
+(EngineCore pid=387467)     raise e
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1110, in run_engine_core
+(EngineCore pid=387467)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=387467)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=387467)     return func(*args, **kwargs)
+(EngineCore pid=387467)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 876, in __init__
+(EngineCore pid=387467)     super().__init__(
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 128, in __init__
+(EngineCore pid=387467)     kv_cache_config = self._initialize_kv_caches(vllm_config)
+(EngineCore pid=387467)                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=387467)     return func(*args, **kwargs)
+(EngineCore pid=387467)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 261, in _initialize_kv_caches
+(EngineCore pid=387467)     kv_cache_configs = get_kv_cache_configs(
+(EngineCore pid=387467)                        ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_utils.py", line 1998, in get_kv_cache_configs
+(EngineCore pid=387467)     _check_enough_kv_cache_memory(
+(EngineCore pid=387467)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_utils.py", line 696, in _check_enough_kv_cache_memory
+(EngineCore pid=387467)     raise ValueError(
+(EngineCore pid=387467) ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+(APIServer pid=387255) Traceback (most recent call last):
+(APIServer pid=387255)   File "/usr/local/bin/vllm", line 10, in <module>
+(APIServer pid=387255)     sys.exit(main())
+(APIServer pid=387255)              ^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/main.py", line 92, in main
+(APIServer pid=387255)     args.dispatch_function(args)
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=387255)     uvloop.run(run_server(args))
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=387255)     return __asyncio.run(
+(APIServer pid=387255)            ^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+(APIServer pid=387255)     return runner.run(main)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=387255)     return self._loop.run_until_complete(task)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=387255)     return await main
+(APIServer pid=387255)            ^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=387255)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=387255)     async with build_async_engine_client(
+(APIServer pid=387255)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=387255)     return await anext(self.gen)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=387255)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=387255)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=387255)     return await anext(self.gen)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=387255)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=387255)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=387255)     return cls(
+(APIServer pid=387255)            ^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=387255)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=387255)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=387255)     return func(*args, **kwargs)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=387255)     return AsyncMPClient(*client_args)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=387255)     return func(*args, **kwargs)
+(APIServer pid=387255)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=387255)     super().__init__(
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=387255)     with launch_core_engines(
+(APIServer pid=387255)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=387255)   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=387255)     next(self.gen)
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1119, in launch_core_engines
+(APIServer pid=387255)     wait_for_engine_startup(
+(APIServer pid=387255)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1178, in wait_for_engine_startup
+(APIServer pid=387255)     raise RuntimeError(
+(APIServer pid=387255) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 2 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

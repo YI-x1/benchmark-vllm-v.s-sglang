@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-b2a28d3b14836f15",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants the weather for Paris next Monday in Celsius. Let me see. The function provided is get_weather, which requires city, date, and unit. The city is Paris, the date is next Monday. I need to figure out the exact date for next Monday. Wait, but the function might expect a specific date format. Hmm, maybe I should use the current date and calculate Monday. Let me check today's date. Today is October 30, 2023, so next Monday is November 6. So the date would be \"2023-11-06\". The unit is Celsius. So the parameters should be city: Paris, date: 2023-11-06, unit: celsius. I should structure the tool call with these values.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9224f393d481da0a",
+            "function": {
+              "arguments": "{\"city\": \"Paris\", \"date\": \"2023-11-06\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107328,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 211,
+    "total_tokens": 425,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

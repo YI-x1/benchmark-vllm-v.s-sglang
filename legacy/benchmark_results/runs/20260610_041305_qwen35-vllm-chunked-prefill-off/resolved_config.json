@@ -1,0 +1,81 @@
+{
+  "run": {
+    "name": "qwen35-vllm-chunked-prefill-off",
+    "output_dir": "/nfs100/xiaoyixiao/benchmark_results/runs",
+    "repeat_batches": 3,
+    "warmup_batches": 0,
+    "timeout_s": 600.0,
+    "mem_interval_s": 0.2,
+    "disable_thinking": true,
+    "temperature": 0.0,
+    "health_check": true,
+    "reset_prefix_cache": true,
+    "collect_server_metrics": false,
+    "request_headers": {},
+    "extra_body": {}
+  },
+  "models": [
+    {
+      "id": "qwen3.5-4b",
+      "served_name": "Qwen/Qwen3.5-4B",
+      "local_path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "tokenizer_path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "metadata": {
+        "family": "qwen",
+        "size": "4b",
+        "source": "modelscope/huggingface"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "vllm-chunked-prefill-off-gpu7",
+      "engine": "vllm",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "type": "openai_chat",
+      "gpu_ids": [
+        7
+      ],
+      "metadata": {
+        "experiment": "chunked_prefill",
+        "chunked_prefill_mode": "off",
+        "launch_hint": "vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B --served-model-name Qwen/Qwen3.5-4B --host 0.0.0.0 --port 8000 --trust-remote-code --max-model-len 32768 --gpu-memory-utilization 0.80 --no-enable-prefix-caching --no-enable-chunked-prefill",
+        "vllm_flags": {
+          "enable_prefix_caching": false,
+          "enable_chunked_prefill": false
+        }
+      }
+    }
+  ],
+  "matrix": {
+    "batch_sizes": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "prompt_lens": [
+      8192,
+      16384,
+      24576
+    ],
+    "gen_lens": [
+      64
+    ]
+  },
+  "prompt": {
+    "prefix": "请阅读下面的长上下文材料，然后用中文简洁回答最后的问题。\n\n材料：",
+    "unit": "长 prompt 的 prefill 阶段会占用大量注意力计算和 KV cache 写入资源。当多个长上下文请求并发到达时，调度器需要在首 token 延迟、吞吐、显存占用和请求公平性之间做权衡。",
+    "question": "\n\n问题：请用一句话总结长 prompt 对在线推理延迟的影响。",
+    "scenarios": [
+      {
+        "id": "unique-long-prefix",
+        "mode": "unique_prefix",
+        "shared_prefix_tokens": null,
+        "metadata": {
+          "description": "long prompts with request-specific prefixes"
+        }
+      }
+    ]
+  }
+}

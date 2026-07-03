@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-956c86c9b9349593",
+  "object": "chat.completion",
+  "created": 1783000492,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "天空看起来是蓝色的，因为太阳光进入地球大气层时，大气中的气体和微小颗粒会使短波长的蓝光散射到各个方向。我们朝向太阳看时，看到的是所有方向散射的蓝光，因此天空呈现蓝色。此外，日落时分天空变为红色或橙色，是因为此时阳光需要穿过更厚的大气层，蓝光继续被散射掉，而红光则更容易直接到达观察者的眼睛。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 212,
+    "total_tokens": 313,
+    "completion_tokens": 101,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

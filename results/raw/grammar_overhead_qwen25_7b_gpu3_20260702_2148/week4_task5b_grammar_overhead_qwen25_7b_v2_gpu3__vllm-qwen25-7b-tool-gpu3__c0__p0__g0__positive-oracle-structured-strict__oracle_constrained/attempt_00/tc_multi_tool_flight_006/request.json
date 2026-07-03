@@ -1,0 +1,145 @@
+{
+  "case": {
+    "case_id": "tc_multi_tool_flight_006",
+    "category": "multi_tool_candidate",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "查南京到厦门下周一上午航班。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather forecast for a city and date.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "celsius",
+                  "fahrenheit"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "date",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "search_flights",
+          "description": "Search flights between two cities.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "origin_city": {
+                "type": "string"
+              },
+              "destination_city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "time_window": {
+                "type": "string",
+                "enum": [
+                  "morning",
+                  "afternoon",
+                  "evening",
+                  "any"
+                ]
+              }
+            },
+            "required": [
+              "origin_city",
+              "destination_city",
+              "date"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "convert_currency",
+          "description": "Convert money from one currency to another.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "from_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              },
+              "to_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              }
+            },
+            "required": [
+              "amount",
+              "from_currency",
+              "to_currency"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "search_flights",
+      "arguments": {
+        "origin_city": "南京",
+        "destination_city": "厦门",
+        "date": "下周一",
+        "time_window": "morning"
+      }
+    },
+    "semantic_match_fields": [
+      "origin_city",
+      "destination_city",
+      "date"
+    ],
+    "notes": "Flight selection among multiple tools."
+  }
+}

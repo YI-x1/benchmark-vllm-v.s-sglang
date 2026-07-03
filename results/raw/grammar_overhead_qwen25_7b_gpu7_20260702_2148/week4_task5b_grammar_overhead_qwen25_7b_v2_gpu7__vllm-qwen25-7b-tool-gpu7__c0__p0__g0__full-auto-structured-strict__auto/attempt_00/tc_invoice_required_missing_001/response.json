@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-ad4d3ea1506542cb",
+  "object": "chat.completion",
+  "created": 1783000506,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了帮您创建发票，我需要一些具体信息，比如客户的名称、使用的货币类型以及发票上的项目详情（包括商品名称、数量和单价）。请您提供这些信息吧。如果有些信息暂时不清楚，也可以告诉我大概的情况，我会尽量帮助您。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 285,
+    "total_tokens": 341,
+    "completion_tokens": 56,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

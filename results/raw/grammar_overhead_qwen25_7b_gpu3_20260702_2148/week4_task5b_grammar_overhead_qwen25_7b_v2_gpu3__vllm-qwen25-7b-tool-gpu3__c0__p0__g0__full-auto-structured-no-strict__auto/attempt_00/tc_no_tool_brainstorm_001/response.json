@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-ad4126dfa90941d5",
+  "object": "chat.completion",
+  "created": 1783000495,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然，这里有一些团队周会的破冰问题供您参考：\n\n1. 最近有没有看过什么有趣的电影或书籍，可以和大家分享一下吗？\n2. 过去一周里，你最自豪的一件事是什么？\n3. 如果你可以和任何历史人物共进晚餐，你会选择谁，并且为什么？\n\n希望这些问题能帮助您的团队会议更加活跃和有趣！",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 219,
+    "total_tokens": 299,
+    "completion_tokens": 80,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

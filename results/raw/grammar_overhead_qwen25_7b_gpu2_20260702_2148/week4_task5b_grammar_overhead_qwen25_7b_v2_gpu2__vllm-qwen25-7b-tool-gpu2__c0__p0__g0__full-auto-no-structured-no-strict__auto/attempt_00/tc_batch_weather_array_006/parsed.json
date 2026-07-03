@@ -1,0 +1,32 @@
+{
+  "case_id": "tc_batch_weather_array_006",
+  "category": "array_argument",
+  "should_call": true,
+  "predicted_tool": "get_batch_weather",
+  "predicted_args": {
+    "cities": [
+      "Tokyo",
+      "Seoul",
+      "Osaka"
+    ],
+    "num_days": 3,
+    "unit": "celsius"
+  },
+  "tool_call_correct": true,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": true,
+  "argument_semantic_match": true,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 246,
+  "completion_tokens": 44,
+  "total_tokens": 290,
+  "output_tokens_per_second": 79.21330725823891,
+  "total_tokens_per_second": 522.0877069293019,
+  "elapsed_ms": 555.4622262716293,
+  "error": ""
+}

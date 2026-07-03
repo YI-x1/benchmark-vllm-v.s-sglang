@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "messages": [
+    {
+      "role": "user",
+      "content": "这段 Python 代码输出什么？\n\nx = []\nfor i in range(3):\n    x.append(lambda: i)\nprint([f() for f in x])"
+    }
+  ],
+  "stream": true,
+  "max_tokens": 1536,
+  "temperature": 0
+}

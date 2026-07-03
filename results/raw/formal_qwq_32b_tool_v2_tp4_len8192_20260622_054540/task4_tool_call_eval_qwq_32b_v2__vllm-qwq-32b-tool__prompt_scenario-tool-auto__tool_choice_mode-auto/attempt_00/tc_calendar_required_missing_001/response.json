@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-9972f59fc795f19b",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他安排一个会议，但提供的信息不够详细。我需要先确认必要的细节。首先，会议的标题或主题是什么？然后，开始时间是什么时候？用户可能有特定的时间要求，比如今天、明天或者某个具体时间。另外，会议需要持续多长时间？通常会议可能是30分钟、1小时等，但最好确认一下。还有时区的问题，用户所在的时区是哪个？比如是北京时间、纽约时间还是其他时区？这些信息都是创建日历事件所必需的参数。我应该用中文回复用户，询问这些缺失的信息，确保能准确调用函数来安排会议。需要保持问题清晰，逐一询问，或者一次性列出所有需要的信息，让用户能够方便地提供。比如可以问：“您能提供会议的标题、具体开始时间、持续时间和时区吗？”这样用户就能一次性补充所有必要的信息，避免多次来回。同时，要确保语气友好，让用户感觉被协助。现在需要检查是否还有其他可能的参数，但根据工具的定义，必须的参数是标题、开始时间和持续分钟，时区虽然是可选的，但最好确认，避免默认时区可能出错。所以应该询问所有必填项和时区。好的，现在应该生成一个询问这些信息的回复。\n</think>\n\n您能提供会议的标题、具体开始时间、持续时间和时区吗？例如：\"项目周会\"，\"2023-10-25 14:00\"，\"60分钟\"，\"Asia/Shanghai\"。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107557,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 329,
+    "prompt_tokens": 221,
+    "total_tokens": 550,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-8a70187780be73d9",
+  "object": "chat.completion",
+  "created": 1783000490,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "KV Cache，即Key-Value缓存，是一种简单且常用的数据缓存机制。在这种机制中，数据以键值对的形式存储和检索。\n\n具体来说，KV缓存的工作原理如下：\n1. **键（Key）**：用于唯一标识要存储或检索的数据。\n2. **值（Value）**：与键关联的实际数据。\n\n当需要访问某个数据时，系统会首先检查缓存中是否存在对应的键。如果存在，则直接返回与该键关联的值；如果不存在，则从其他数据源（如数据库、文件系统等）获取数据，并将其存储在缓存中，然后返回给请求方。这种方式可以显著提高数据访问速度，减少对外部数据源的访问次数，从而提升整体性能。\n\nKV缓存广泛应用于各种场景，包括但不限于网站加速、API调用缓存、数据库查询缓存等。常见的KV缓存实现有Redis、Memcached等。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 213,
+    "total_tokens": 410,
+    "completion_tokens": 197,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

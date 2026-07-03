@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-94e60c979a62fb56",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Okay, the user wants to convert 1200 USD to EUR. Let me check the available functions. There's a convert_currency function. The parameters needed are amount, from_currency, and to_currency. The amount here is 1200, from_currency is USD, and to_currency is EUR. All required parameters are present. I should structure the tool call with these values. Let me make sure the JSON is correctly formatted without any typos. Alright, that should do it.\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b1d5d2bf66ccc2b6",
+            "function": {
+              "arguments": "{\"amount\": 1200, \"from_currency\": \"USD\", \"to_currency\": \"EUR\"}",
+              "name": "convert_currency"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107447,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 246,
+    "total_tokens": 386,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

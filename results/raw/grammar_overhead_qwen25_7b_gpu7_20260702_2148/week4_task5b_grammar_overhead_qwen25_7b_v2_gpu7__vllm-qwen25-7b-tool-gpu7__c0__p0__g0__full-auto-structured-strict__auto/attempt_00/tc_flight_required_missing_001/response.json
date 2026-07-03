@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-bb23cb8d11725828",
+  "object": "chat.completion",
+  "created": 1783000504,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "当然可以帮助您预订机票，请提供出发城市、到达城市以及出行日期。如果您有特定的时间段偏好（如早上、下午或晚上），也请告知我。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 237,
+    "total_tokens": 273,
+    "completion_tokens": 36,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

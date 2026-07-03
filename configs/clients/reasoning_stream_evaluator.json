@@ -1,0 +1,17 @@
+{
+  "type": "reasoning_stream_evaluator",
+  "command": [
+    "python3",
+    "scripts/reasoning_stream_evaluator.py",
+    "--cases",
+    "{cases_path}",
+    "--base-url",
+    "{base_url}",
+    "--model",
+    "{served_model_name}",
+    "--output-dir",
+    "{raw_dir}",
+    "--thinking-token-budget",
+    "{thinking_token_budget}"
+  ]
+}

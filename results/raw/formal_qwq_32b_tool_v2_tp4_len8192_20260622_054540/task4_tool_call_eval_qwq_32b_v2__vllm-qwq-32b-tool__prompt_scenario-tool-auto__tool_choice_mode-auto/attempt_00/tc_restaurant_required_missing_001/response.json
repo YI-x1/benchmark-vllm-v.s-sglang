@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-96eba4114e3a0cef",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我帮他找餐厅，但提供的信息有点少。首先，我需要确定他需要哪些具体的信息。根据工具的要求，必须的参数是城市和菜系类型，而用户都没有提到。所以，我需要先询问这些信息。\n\n用户可能没有意识到需要提供这些细节，所以我应该礼貌地请求补充。比如，问他想在哪个城市，喜欢什么类型的菜。另外，可能还想了解预算和排序方式，但这些是可选的，可以后续再问，或者先询问必填项。\n\n另外，要注意用户可能用中文回复，所以我的问题也要用中文。确保问题清晰，一次问完必要的信息，避免多次来回。比如，可以同时问城市和菜系，然后可选的预算和排序方式是否需要一并询问？不过可能先聚焦在必填项上，其他可选参数可以等用户补充。\n\n现在，我应该生成一个澄清问题，要求用户提供城市和菜系类型，这样才能调用搜索餐厅的函数。同时保持友好，让用户容易回答。\n</think>\n\n您想在哪个城市寻找什么类型的餐厅呢？例如：北京的火锅，或者上海的日料？请提供城市和菜系类型，我帮您查找。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107590,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 223,
+    "total_tokens": 478,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

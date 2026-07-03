@@ -1,0 +1,26 @@
+{
+  "case_id": "tc_calculator_numbers_005",
+  "category": "number_format",
+  "should_call": true,
+  "predicted_tool": "calculate",
+  "predicted_args": {
+    "expression": "(999 + 1 - 250)"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 200,
+  "completion_tokens": 30,
+  "total_tokens": 230,
+  "output_tokens_per_second": 77.8078145751928,
+  "total_tokens_per_second": 596.5265784098113,
+  "elapsed_ms": 385.565385222435,
+  "error": ""
+}

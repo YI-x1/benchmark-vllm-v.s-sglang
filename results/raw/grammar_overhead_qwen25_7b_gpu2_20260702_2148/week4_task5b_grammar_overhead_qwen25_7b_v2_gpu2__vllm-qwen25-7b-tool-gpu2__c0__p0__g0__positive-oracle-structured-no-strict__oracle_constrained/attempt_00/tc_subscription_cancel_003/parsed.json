@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_subscription_cancel_003",
+  "category": "single_tool_call",
+  "should_call": true,
+  "predicted_tool": "cancel_subscription",
+  "predicted_args": {
+    "user_id": "user_789",
+    "plan_id": "trial_plus",
+    "reason": "误开通",
+    "immediate": false
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 221,
+  "completion_tokens": 33,
+  "total_tokens": 254,
+  "output_tokens_per_second": 76.05395838135159,
+  "total_tokens_per_second": 585.3850129958577,
+  "elapsed_ms": 433.90246480703354,
+  "error": ""
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chatcmpl-817e866db40335e6",
+  "object": "chat.completion",
+  "created": 1783000677,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-ba230d49d6842576",
+            "type": "function",
+            "function": {
+              "name": "track_order",
+              "arguments": "{\"order_id\": \"A100200300\"}"
+            }
+          }
+        ],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 181,
+    "total_tokens": 198,
+    "completion_tokens": 17,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

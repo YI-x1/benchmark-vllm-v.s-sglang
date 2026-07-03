@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-9ebbb8143f89498a",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "当然可以。以下是一个礼貌拒绝会议邀请的示例回复：\n\n---\n\n尊敬的[对方姓名]，\n\n您好！\n\n感谢您邀请我参加[会议名称]，我很荣幸能收到您的邀请。然而，经过仔细考虑后，我发现自己目前的日程安排已经非常紧张，无法参加此次会议。\n\n我希望我的缺席不会对会议产生任何影响，并且我将尽我所能提供支持和帮助，以确保会议能够顺利进行。\n\n再次感谢您的理解和支持。\n\n祝好，\n\n[你的名字]\n\n---\n\n请根据实际情况调整上述模板中的占位符（如[对方姓名]、[会议名称]、[你的名字]）以符合具体情境。如果你需要将其转化为电子邮件形式，我可以帮你发送。",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1781776314,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 195,
+    "total_tokens": 344,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

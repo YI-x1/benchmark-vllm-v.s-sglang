@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9b46e283fac39587",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户让我查询北京明天的天气，单位用摄氏度。首先，我需要确认用户的需求是否明确。用户提到“明天”，我需要确定具体是哪一天，不过通常“明天”指的是当前日期的下一天。现在假设今天是2023年10月5日，那么明天就是10月6日。不过可能需要考虑时区问题，但用户可能在中国，所以用北京时间即可。\n\n接下来，我需要调用提供的天气函数get_weather。根据函数的要求，参数需要包括city、date和unit。城市是北京，日期是明天，单位是摄氏度。检查参数是否齐全，这三个都是必填项。单位的枚举值包括celsius和fahrenheit，用户指定了摄氏度，所以选celsius。\n\n然后，我需要确保参数的格式正确。日期应该用字符串，比如\"2023-10-06\"这样的格式。可能需要将“明天”转换为具体的日期。不过用户直接说“明天”，可能需要先确定当前日期，但作为函数调用，可能需要用户提供具体日期。但根据问题描述，用户可能希望直接处理，所以可能需要假设当前日期，并计算明天的日期。不过这里可能需要更准确的处理，但根据工具的使用，可能用户已经处理好了，或者需要我生成正确的日期字符串。\n\n最后，构造JSON参数，填入北京、正确的日期和单位。确认没有额外的参数，符合函数定义的结构。这样就能正确调用函数获取天气数据了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a4a9049d81816aaf",
+            "function": {
+              "arguments": "{\"city\": \"北京\", \"date\": \"2023-10-06\", \"unit\": \"celsius\"}",
+              "name": "get_weather"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107288,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 369,
+    "prompt_tokens": 216,
+    "total_tokens": 585,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

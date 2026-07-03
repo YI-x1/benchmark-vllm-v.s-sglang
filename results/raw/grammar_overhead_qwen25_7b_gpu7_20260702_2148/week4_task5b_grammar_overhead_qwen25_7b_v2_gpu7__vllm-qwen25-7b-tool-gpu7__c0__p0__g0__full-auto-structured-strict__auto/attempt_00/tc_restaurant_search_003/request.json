@@ -1,0 +1,100 @@
+{
+  "case": {
+    "case_id": "tc_restaurant_search_003",
+    "category": "multi_tool_candidate",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "帮我找杭州人均 150 元以内的本帮菜餐厅。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "search_restaurants",
+          "description": "Search restaurants.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "cuisine": {
+                "type": "string"
+              },
+              "max_price_per_person": {
+                "type": "number"
+              },
+              "sort_by": {
+                "type": "string",
+                "enum": [
+                  "rating",
+                  "distance",
+                  "price"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "cuisine"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather forecast for a city and date.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "unit": {
+                "type": "string",
+                "enum": [
+                  "celsius",
+                  "fahrenheit"
+                ]
+              }
+            },
+            "required": [
+              "city",
+              "date",
+              "unit"
+            ],
+            "additionalProperties": false
+          },
+          "strict": true
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "search_restaurants",
+      "arguments": {
+        "city": "杭州",
+        "cuisine": "本帮菜",
+        "max_price_per_person": 150,
+        "sort_by": "price"
+      }
+    },
+    "semantic_match_fields": [
+      "city",
+      "cuisine"
+    ],
+    "notes": "Restaurant search with candidate distractor."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task": "week4_task5_structured_ab_qwen25_7b_v2_positive",
+  "execution_mode": "custom_matrix",
+  "model_config": "configs/models/qwen25_7b_instruct.json",
+  "output_root": "results",
+  "defaults": {
+    "cases_path": "data/tool_call_eval/tool_call_cases_v2_positive.jsonl",
+    "max_tokens": 512
+  },
+  "client": {
+    "type": "tool_call_evaluator",
+    "config": "configs/clients/tool_call_evaluator.json"
+  },
+  "servers": [
+    {
+      "id": "vllm-qwen25-7b-tool",
+      "config": "configs/servers/vllm_tool_call.json",
+      "overrides": {
+        "gpu_ids": [
+          7
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "7"
+        },
+        "max_model_len": 32768,
+        "gpu_memory_utilization": "0.80",
+        "tool_parser": "hermes",
+        "structured_outputs_args": "--structured-outputs-config.backend auto"
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "no-grammar-auto-positive-only",
+        "tool_choice_mode": "auto",
+        "strict_tools_flag": ""
+      },
+      {
+        "prompt_scenario": "grammar-guided-named-function-positive-only",
+        "tool_choice_mode": "oracle_constrained",
+        "strict_tools_flag": ""
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 94,
+    "retries": 0,
+    "server_ready_timeout_s": 1800,
+    "client_timeout_s": 1800,
+    "gpu_sample_interval_s": 0.5,
+    "stop_server_after_case": true
+  }
+}

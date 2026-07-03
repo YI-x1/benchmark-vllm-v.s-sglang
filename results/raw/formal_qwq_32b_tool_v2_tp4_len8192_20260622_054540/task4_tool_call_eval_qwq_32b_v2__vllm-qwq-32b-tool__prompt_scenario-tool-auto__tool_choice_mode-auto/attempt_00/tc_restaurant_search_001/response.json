@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-a7991352afd2dfb0",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要找上海人均200元以内的川菜餐厅。首先，我需要确定用户的需求。他们明确提到了上海和川菜，还有价格限制。接下来，我应该检查可用的工具。提供的函数里有search_restaurants，这个正好适用。\n\n看一下这个函数的参数，必须的有city和cuisine，用户已经提供了这两个信息：上海和川菜。然后max_price_per_person是可选的，但用户明确说了200元以内，所以需要填上。另外，sort_by参数可以选rating、distance或price，用户可能希望按价格排序，但不确定，可能默认按评分排序更好，或者用户没特别说明的话，可能需要按价格？不过参数里可以指定，所以这里应该填上max_price_per_person:200，并且可能sort_by设为price，或者不指定排序？不过函数参数里sort_by不是必填，所以可能用户没有特别要求排序方式的话，可以留空，但最好按默认处理。不过根据函数定义，参数里sort_by是可选的，所以可能不需要必须填。不过用户可能希望价格优先，所以或许应该设置sort_by为price？或者可能系统默认已经按某种排序？这里可能需要按用户需求来，用户主要关注价格，所以可能排序按价格，但不确定。不过用户没有明确说要排序方式，所以可能不需要指定sort_by参数。只需要填入必要的参数和max_price_per_person。\n\n所以最终的参数应该是：city: \"上海\", cuisine: \"川菜\", max_price_per_person:200。这样调用search_restaurants函数应该可以得到结果。确认参数是否正确，没有遗漏。是的，这样应该满足用户的需求了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-95b435930f57c42b",
+            "function": {
+              "arguments": "{\"city\": \"上海\", \"cuisine\": \"川菜\", \"max_price_per_person\": 200}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107874,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 407,
+    "prompt_tokens": 326,
+    "total_tokens": 733,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

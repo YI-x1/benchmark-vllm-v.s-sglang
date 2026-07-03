@@ -1,0 +1,95 @@
+{
+  "case": {
+    "case_id": "tc_invoice_nested_array_004",
+    "category": "nested_array",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "给客户 Umbrella 创建一张发票：服务费 1 件单价 1000，培训费 2 件单价 300，币种 CNY。"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "create_invoice",
+          "description": "Create an invoice with line items.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "customer": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string",
+                "enum": [
+                  "CNY",
+                  "USD",
+                  "EUR"
+                ]
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "quantity": {
+                      "type": "integer"
+                    },
+                    "unit_price": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "quantity",
+                    "unit_price"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "customer",
+              "currency",
+              "items"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": true,
+      "tool_name": "create_invoice",
+      "arguments": {
+        "customer": "Umbrella",
+        "currency": "CNY",
+        "items": [
+          {
+            "name": "服务费",
+            "quantity": 1,
+            "unit_price": 1000
+          },
+          {
+            "name": "培训费",
+            "quantity": 2,
+            "unit_price": 300
+          }
+        ]
+      }
+    },
+    "semantic_match_fields": [
+      "items"
+    ],
+    "notes": "Nested invoice item array."
+  }
+}

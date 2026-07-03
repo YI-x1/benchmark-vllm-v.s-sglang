@@ -1,0 +1,2 @@
+INFO 07-02 14:54:06 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+INFO 07-02 14:54:06 [nixl_utils.py:32] NIXL is available

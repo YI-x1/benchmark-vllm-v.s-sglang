@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-894696b648d7d0d7",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要为Alice在旧金山的SOMA区域的1 Market St创建一个收货地址，电话是+1-415-555-0100。首先，我需要确认提供的工具函数的结构。根据工具描述，create_shipping_address需要recipient和address两个对象。\n\nRecipient对象需要name和phone，这两个都是必填的。用户已经提供了Alice的名字和电话，所以这部分应该没问题。接下来是address对象，必须包含city、district和street。这里用户提到的地址是San Francisco SOMA 1 Market St。我需要解析这些信息。\n\nSan Francisco是城市，所以city应该是\"San Francisco\"。SOMA是旧金山的一个区，所以district填\"SOMA\"。街道地址部分是\"1 Market St\"，所以street字段填这个。需要确保没有遗漏任何必填字段，并且结构正确。检查参数是否符合要求，没有额外的属性。确认所有信息正确后，就可以构造JSON参数调用函数了。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-9b3a5966958676a2",
+            "function": {
+              "arguments": "{\"recipient\": {\"name\": \"Alice\", \"phone\": \"+1-415-555-0100\"}, \"address\": {\"city\": \"San Francisco\", \"district\": \"SOMA\", \"street\": \"1 Market St\"}}",
+              "name": "create_shipping_address"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107627,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 300,
+    "total_tokens": 584,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

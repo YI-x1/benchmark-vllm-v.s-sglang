@@ -1,0 +1,54 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant. Use tools only when needed."
+    },
+    {
+      "role": "user",
+      "content": "帮我在 下周一上午 10 点 安排一个架构评审，时长 60 分钟。"
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "create_calendar_event",
+        "description": "Create a calendar event.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "start_time": {
+              "type": "string"
+            },
+            "duration_minutes": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "timezone": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title",
+            "start_time",
+            "duration_minutes"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": {
+    "type": "function",
+    "function": {
+      "name": "create_calendar_event"
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 512
+}

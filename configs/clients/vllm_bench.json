@@ -1,0 +1,62 @@
+{
+  "serve": {
+    "type": "vllm_bench_serve",
+    "command": [
+      "vllm",
+      "bench",
+      "serve",
+      "--backend",
+      "openai-chat",
+      "--base-url",
+      "{server_root_url}",
+      "--endpoint",
+      "/v1/chat/completions",
+      "--model",
+      "{served_model_name}",
+      "--dataset-name",
+      "random",
+      "--random-input-len",
+      "{random_input_len}",
+      "--random-output-len",
+      "{gen_len}",
+      "--random-prefix-len",
+      "{shared_prefix_len}",
+      "--num-prompts",
+      "{benchmark_requests}",
+      "--max-concurrency",
+      "{concurrency}",
+      "--save-result",
+      "--save-detailed",
+      "--result-dir",
+      "{raw_dir}",
+      "--result-filename",
+      "client.json"
+    ]
+  },
+  "sweep_serve": {
+    "type": "vllm_bench_sweep_serve",
+    "description": "Use when the local vLLM sweep config owns server startup. The Matrix Runner records metadata and delegates the sweep command.",
+    "command": [
+      "vllm",
+      "bench",
+      "sweep",
+      "serve",
+      "--serve-cmd",
+      "\"{sweep_serve_cmd}\"",
+      "--bench-cmd",
+      "\"{sweep_bench_cmd}\"",
+      "--serve-params",
+      "{sweep_serve_params}",
+      "--bench-params",
+      "{sweep_bench_params}",
+      "--output-dir",
+      "{raw_dir}/vllm_sweep",
+      "--experiment-name",
+      "{case_id}",
+      "--num-runs",
+      "{sweep_num_runs}",
+      "--server-ready-timeout",
+      "{server_ready_timeout_s}"
+    ]
+  }
+}

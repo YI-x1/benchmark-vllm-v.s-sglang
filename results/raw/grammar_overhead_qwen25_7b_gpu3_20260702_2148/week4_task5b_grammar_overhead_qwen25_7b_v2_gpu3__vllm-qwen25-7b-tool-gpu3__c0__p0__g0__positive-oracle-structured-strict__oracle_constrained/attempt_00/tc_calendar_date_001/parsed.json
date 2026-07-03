@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_calendar_date_001",
+  "category": "date_format",
+  "should_call": true,
+  "predicted_tool": "create_calendar_event",
+  "predicted_args": {
+    "title": "项目评审会",
+    "start_time": "2026-06-20T10:00:00",
+    "duration_minutes": 60,
+    "timezone": "Asia/Shanghai"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 245,
+  "completion_tokens": 50,
+  "total_tokens": 295,
+  "output_tokens_per_second": 72.17554542717106,
+  "total_tokens_per_second": 425.83571802030923,
+  "elapsed_ms": 692.7554160356522,
+  "error": ""
+}

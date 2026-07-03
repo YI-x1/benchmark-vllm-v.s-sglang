@@ -1,0 +1,20 @@
+{
+  "type": "tool_call_evaluator",
+  "command": [
+    "python3",
+    "scripts/tool_call_evaluator.py",
+    "--cases",
+    "{cases_path}",
+    "--base-url",
+    "{base_url}",
+    "--model",
+    "{served_model_name}",
+    "--tool-choice-mode",
+    "{tool_choice_mode}",
+    "--max-tokens",
+    "{max_tokens}",
+    "--output-dir",
+    "{raw_dir}",
+    "{strict_tools_flag}"
+  ]
+}

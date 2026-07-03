@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-bca87db7e776ec71",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，我现在需要帮用户取消订阅。首先，用户提供的信息是用户ID为user_789，订阅计划是trial_plus，取消的原因是误开通。我需要调用cancel_subscription这个函数。\n\n首先，检查函数的参数要求。函数需要user_id、plan_id和reason这三个必填参数，还有一个可选的immediate。用户已经提供了前三个参数，但没有提到是否需要立即取消，所以可能不需要设置immediate，或者默认是false？\n\n接下来，确认参数的类型是否正确。user_id是字符串，这里user_789符合。plan_id也是字符串，trial_plus没问题。reason是误开通，作为字符串也没问题。所以参数都符合要求。\n\n然后，是否需要处理immediate参数？用户没有特别说明要立即取消，可能只需要按正常流程处理，所以可以忽略这个参数，或者设为false。根据函数定义，additionalProperties是false，所以不能添加额外参数，因此不包含immediate是正确的。\n\n最后，确保没有遗漏任何必填项。user_id、plan_id、reason都有，所以可以构造正确的JSON对象调用函数。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b8b9bd0ebab5f146",
+            "function": {
+              "arguments": "{\"user_id\": \"user_789\", \"plan_id\": \"trial_plus\", \"reason\": \"误开通\"}",
+              "name": "cancel_subscription"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107928,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 277,
+    "prompt_tokens": 223,
+    "total_tokens": 500,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

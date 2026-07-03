@@ -1,0 +1,17 @@
+{
+  "case_count": 12,
+  "policy_success_rate": 1.0,
+  "parse_success_rate": 1.0,
+  "malformed_think_tag_rate": 0.0,
+  "missing_think_open_rate": 0.0,
+  "missing_think_close_rate": 0.0,
+  "interleaved_answer_before_think_close_rate": 0.0,
+  "parser_state_error_rate": 0.0,
+  "length_finish_rate": 0.08333333333333333,
+  "unexpected_think_rate": 0.25,
+  "first_token_avg_ms": 121.34525000000001,
+  "first_think_token_avg_ms": 121.34525000000001,
+  "think_end_avg_ms": 269.90024999999997,
+  "final_answer_start_avg_ms": 269.90024999999997,
+  "total_latency_avg_ms": 1376.6085833333334
+}

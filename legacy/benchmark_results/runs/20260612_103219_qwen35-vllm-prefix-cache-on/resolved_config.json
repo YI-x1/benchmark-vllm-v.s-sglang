@@ -1,0 +1,124 @@
+{
+  "run": {
+    "name": "qwen35-vllm-prefix-cache-on",
+    "output_dir": "/nfs100/xiaoyixiao/benchmark_results/runs",
+    "repeat_batches": 5,
+    "warmup_batches": 2,
+    "timeout_s": 300.0,
+    "mem_interval_s": 0.2,
+    "disable_thinking": true,
+    "temperature": 0.0,
+    "health_check": true,
+    "reset_prefix_cache": true,
+    "collect_server_metrics": true,
+    "request_headers": {},
+    "extra_body": {}
+  },
+  "models": [
+    {
+      "id": "qwen3.5-4b",
+      "served_name": "Qwen/Qwen3.5-4B",
+      "local_path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "tokenizer_path": "/nfs100/xiaoyixiao/models/Qwen3.5-4B",
+      "metadata": {
+        "family": "qwen",
+        "size": "4b",
+        "source": "modelscope/huggingface"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "id": "vllm-prefix-cache-on-gpu7",
+      "engine": "vllm",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "type": "openai_chat",
+      "gpu_ids": [
+        7
+      ],
+      "metadata": {
+        "experiment": "prefix_caching",
+        "prefix_cache_mode": "on",
+        "launch_hint": "vllm serve /nfs100/xiaoyixiao/models/Qwen3.5-4B --served-model-name Qwen/Qwen3.5-4B --host 0.0.0.0 --port 8000 --trust-remote-code --max-model-len 32768 --gpu-memory-utilization 0.80 --enable-prefix-caching --enable-chunked-prefill",
+        "vllm_flags": {
+          "enable_prefix_caching": true,
+          "enable_chunked_prefill": true
+        }
+      }
+    }
+  ],
+  "matrix": {
+    "batch_sizes": [
+      1,
+      4,
+      8
+    ],
+    "prompt_lens": [
+      2048,
+      8192
+    ],
+    "gen_lens": [
+      64
+    ]
+  },
+  "prompt": {
+    "prefix": "请阅读下面的共享系统提示和材料，然后用中文简洁回答最后的问题。\n\n共享材料：",
+    "unit": "在线推理服务通常会通过批处理、KV cache、prefix caching、chunked prefill 和流式输出调度来改善吞吐与首 token 延迟。",
+    "question": "\n\n问题：请用一句话概括本轮请求关注的性能现象。",
+    "scenarios": [
+      {
+        "id": "shared-prefix-256",
+        "mode": "shared_prefix",
+        "shared_prefix_tokens": 256,
+        "metadata": {
+          "description": "shared prefix with about 256 tokens",
+          "requested_shared_prefix_tokens": 256
+        }
+      },
+      {
+        "id": "shared-prefix-512",
+        "mode": "shared_prefix",
+        "shared_prefix_tokens": 512,
+        "metadata": {
+          "description": "shared prefix with about 512 tokens",
+          "requested_shared_prefix_tokens": 512
+        }
+      },
+      {
+        "id": "shared-prefix-1024",
+        "mode": "shared_prefix",
+        "shared_prefix_tokens": 1024,
+        "metadata": {
+          "description": "shared prefix with about 1024 tokens",
+          "requested_shared_prefix_tokens": 1024
+        }
+      },
+      {
+        "id": "shared-prefix-2048",
+        "mode": "shared_prefix",
+        "shared_prefix_tokens": 2048,
+        "metadata": {
+          "description": "shared prefix with about 2048 tokens",
+          "requested_shared_prefix_tokens": 2048
+        }
+      },
+      {
+        "id": "shared-prefix-4096",
+        "mode": "shared_prefix",
+        "shared_prefix_tokens": 4096,
+        "metadata": {
+          "description": "shared prefix with about 4096 tokens",
+          "requested_shared_prefix_tokens": 4096
+        }
+      },
+      {
+        "id": "unique-prefix",
+        "mode": "unique_prefix",
+        "shared_prefix_tokens": null,
+        "metadata": {
+          "description": "control group with request-specific prefix"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "case_id": "tc_restaurant_search_005",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_restaurants",
+  "predicted_args": {
+    "city": "成都",
+    "cuisine": "火锅",
+    "max_price_per_person": 120
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 331,
+  "completion_tokens": 39,
+  "total_tokens": 370,
+  "output_tokens_per_second": 78.27103042272631,
+  "total_tokens_per_second": 742.5713142668907,
+  "elapsed_ms": 498.26864153146744,
+  "error": ""
+}

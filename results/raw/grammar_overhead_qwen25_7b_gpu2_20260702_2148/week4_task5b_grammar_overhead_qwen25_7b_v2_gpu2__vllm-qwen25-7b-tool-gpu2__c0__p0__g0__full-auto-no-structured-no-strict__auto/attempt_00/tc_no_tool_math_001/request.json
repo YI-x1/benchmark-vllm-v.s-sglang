@@ -1,0 +1,66 @@
+{
+  "case": {
+    "case_id": "tc_no_tool_math_001",
+    "category": "no_tool",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. Use tools only when needed."
+      },
+      {
+        "role": "user",
+        "content": "心算回答：12 + 8 = ?"
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "convert_currency",
+          "description": "Convert money from one currency to another.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "from_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              },
+              "to_currency": {
+                "type": "string",
+                "enum": [
+                  "USD",
+                  "CNY",
+                  "EUR",
+                  "JPY",
+                  "GBP"
+                ]
+              }
+            },
+            "required": [
+              "amount",
+              "from_currency",
+              "to_currency"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "expected_call": {
+      "should_call": false,
+      "tool_name": null,
+      "arguments": null
+    },
+    "semantic_match_fields": [],
+    "notes": "No tool expected."
+  }
+}

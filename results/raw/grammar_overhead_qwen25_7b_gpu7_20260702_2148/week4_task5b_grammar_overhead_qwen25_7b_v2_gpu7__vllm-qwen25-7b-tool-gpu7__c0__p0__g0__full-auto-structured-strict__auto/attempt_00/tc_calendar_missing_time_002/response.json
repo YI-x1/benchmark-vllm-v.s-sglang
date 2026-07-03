@@ -1,0 +1,36 @@
+{
+  "id": "chatcmpl-bb5b604ed1293c49",
+  "object": "chat.completion",
+  "created": 1783000508,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "为了更好地帮助您安排这个会议，请提供一些详细信息，比如会议的标题、开始时间、预计持续的分钟数以及时区。如果这些信息暂时无法提供，我将根据一般情况给出建议。\n需要我如何继续呢？请告知具体的细节。",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 225,
+    "total_tokens": 282,
+    "completion_tokens": 57,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

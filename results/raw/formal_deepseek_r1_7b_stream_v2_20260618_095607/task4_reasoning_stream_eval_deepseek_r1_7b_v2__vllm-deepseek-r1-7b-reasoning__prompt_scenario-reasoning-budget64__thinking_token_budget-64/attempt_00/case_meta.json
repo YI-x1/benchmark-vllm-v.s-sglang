@@ -1,0 +1,92 @@
+{
+  "run_id": "formal_deepseek_r1_7b_stream_v2_20260618_095607",
+  "case_id": "task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64",
+  "task": "task4_reasoning_stream_eval_deepseek_r1_7b_v2",
+  "attempt": 0,
+  "status": "success",
+  "timestamp": "2026-06-18T09:56:08+00:00",
+  "engine": "vllm",
+  "server_id": "vllm-deepseek-r1-7b-reasoning",
+  "model": "DeepSeek-R1-Distill-Qwen-7B",
+  "served_model_name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "concurrency": 0,
+  "prompt_len": 0,
+  "gen_len": 0,
+  "prompt_scenario": "reasoning-budget64",
+  "shared_prefix_len": null,
+  "chunked_prefill": null,
+  "case_params": {
+    "prompt_scenario": "reasoning-budget64",
+    "thinking_token_budget": 64
+  },
+  "server_command": [
+    "vllm",
+    "serve",
+    "/nfs100/xiaoyixiao/models/DeepSeek-R1-Distill-Qwen-7B",
+    "--served-model-name",
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--trust-remote-code",
+    "--max-model-len",
+    "32768",
+    "--gpu-memory-utilization",
+    "0.80",
+    "--reasoning-parser",
+    "deepseek_r1"
+  ],
+  "client_command": [
+    "python3",
+    "scripts/reasoning_stream_evaluator.py",
+    "--cases",
+    "data/reasoning_stream_eval/reasoning_stream_cases_v2.jsonl",
+    "--base-url",
+    "http://127.0.0.1:8000/v1",
+    "--model",
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "--output-dir",
+    "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00",
+    "--thinking-token-budget",
+    "64"
+  ],
+  "server_env_overrides": {
+    "CUDA_VISIBLE_DEVICES": "7",
+    "HF_HOME": "/nfs100/xiaoyixiao/.cache/huggingface",
+    "NO_PROXY": "127.0.0.1,localhost",
+    "no_proxy": "127.0.0.1,localhost"
+  },
+  "base_url": "http://127.0.0.1:8000/v1",
+  "ready_url": "http://127.0.0.1:8000/v1/models",
+  "raw_dir": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00",
+  "server_log_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/server.stdout.log",
+  "server_stderr_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/server.stderr.log",
+  "client_stdout_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/client.stdout.log",
+  "client_stderr_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/client.stderr.log",
+  "client_result_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/client.json",
+  "gpu_metrics_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_deepseek_r1_7b_stream_v2_20260618_095607/task4_reasoning_stream_eval_deepseek_r1_7b_v2__vllm-deepseek-r1-7b-reasoning__prompt_scenario-reasoning-budget64__thinking_token_budget-64/attempt_00/gpu.csv",
+  "git_commit": "unknown",
+  "hardware_info": {
+    "hostname": "n30195-14",
+    "platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nvidia_smi": "0, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n1, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n2, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n3, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n4, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n5, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n6, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n7, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06"
+  },
+  "server_pid": 248055,
+  "client_returncode": 0,
+  "wall_time_s": 221.882015,
+  "gpu_summary": {
+    "7": {
+      "memory_start_mib": 32733,
+      "memory_peak_mib": 32733,
+      "memory_end_mib": 32733,
+      "utilization_avg_pct": 91.12765957446808,
+      "utilization_p95_pct": 100,
+      "sample_count": 47
+    }
+  },
+  "server_returncode": 0,
+  "ended_at": "2026-06-18T09:59:54+00:00"
+}

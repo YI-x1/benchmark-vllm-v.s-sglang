@@ -1,0 +1,29 @@
+{
+  "case_id": "tc_multi_tool_flight_012",
+  "category": "multi_tool_candidate",
+  "should_call": true,
+  "predicted_tool": "search_flights",
+  "predicted_args": {
+    "origin_city": "LA",
+    "destination_city": "Seattle",
+    "date": "tomorrow",
+    "time_window": "morning"
+  },
+  "tool_call_correct": false,
+  "tool_name_correct": true,
+  "schema_match": true,
+  "argument_exact_match": false,
+  "argument_semantic_match": false,
+  "call_timing_correct": true,
+  "false_call": false,
+  "missed_call": false,
+  "malformed_json": false,
+  "parse_failure": false,
+  "prompt_tokens": 458,
+  "completion_tokens": 44,
+  "total_tokens": 502,
+  "output_tokens_per_second": 78.59727808890636,
+  "total_tokens_per_second": 896.7234909234317,
+  "elapsed_ms": 559.8158240318298,
+  "error": ""
+}

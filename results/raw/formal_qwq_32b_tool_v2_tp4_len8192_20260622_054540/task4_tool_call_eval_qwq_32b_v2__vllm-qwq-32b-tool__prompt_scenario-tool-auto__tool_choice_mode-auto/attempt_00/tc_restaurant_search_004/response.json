@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-bc6b0dc425fda6fa",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "好的，用户需要找深圳人均180元以内的粤菜餐厅。首先，我需要确定用户的需求。他们明确提到了粤菜，所以cuisine参数应该是“粤菜”。城市是深圳，没问题。价格方面，用户说“人均180元以内”，所以max_price_per_person应该是180。接下来，是否需要排序呢？用户没有特别说明按什么排，但通常可能默认按评分排序，不过根据函数参数，sort_by是可选的，所以可能可以留空，或者选rating。不过函数参数里的sort_by有枚举选项，包括rating、distance、price。这里用户关注价格，但已经有限制了价格，可能排序按rating更好。不过是否需要指定呢？可能最好还是填上，比如按rating排序，这样结果更相关。\n\n检查参数是否必填：city和cuisine是必须的，其他可选。所以必须的参数都满足了。现在构造函数调用，使用search_restaurants，参数包括city: \"深圳\", cuisine: \"粤菜\", max_price_per_person: 180，sort_by可能设为\"rating\"。不过用户没有明确说要排序，但函数允许的话可以加上。或者可能用户只需要列出符合条件的，不排序也可以。但为了结果更优，可能加上sort_by: \"rating\"更好。这样返回的结果会更靠前的是高评分的餐厅，符合一般需求。\n\n确认参数类型是否正确：max_price_per_person是数字，180没问题。城市和菜系都是字符串。所以最终的函数调用应该是正确的。\n</think>\n\n",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-bb37ed1d4c55e701",
+            "function": {
+              "arguments": "{\"city\": \"深圳\", \"cuisine\": \"粤菜\", \"max_price_per_person\": 180, \"sort_by\": \"rating\"}",
+              "name": "search_restaurants"
+            },
+            "type": "function"
+          }
+        ],
+        "reasoning": null
+      },
+      "stop_reason": null,
+      "token_ids": null
+    }
+  ],
+  "created": 1782107891,
+  "model": "Qwen/QwQ-32B",
+  "object": "chat.completion",
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 385,
+    "prompt_tokens": 326,
+    "total_tokens": 711,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "kv_transfer_params": null
+}

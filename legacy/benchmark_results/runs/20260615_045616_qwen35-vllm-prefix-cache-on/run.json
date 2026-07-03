@@ -1,0 +1,22 @@
+{
+  "run_id": "20260615_045616_qwen35-vllm-prefix-cache-on",
+  "name": "qwen35-vllm-prefix-cache-on",
+  "started_at": "2026-06-15T04:56:20+00:00",
+  "status": "dry_run",
+  "total_cases": 35,
+  "environment": {
+    "captured_at": "2026-06-15T04:56:16+00:00",
+    "hostname": "n30195-14",
+    "platform": "Linux-5.15.0-124-generic-x86_64-with-glibc2.35",
+    "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+    "executable": "/usr/bin/python3",
+    "nvidia_smi": "0, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n1, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n2, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n3, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n4, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n5, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n6, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06\n7, NVIDIA A100-SXM4-40GB, 40960 MiB, 535.183.06",
+    "torch": {
+      "version": "2.11.0+cu130",
+      "cuda_available": true,
+      "cuda_device_count": 8,
+      "cuda_version": "13.0"
+    }
+  },
+  "ended_at": "2026-06-15T04:56:20+00:00"
+}
