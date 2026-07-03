@@ -1,0 +1,17 @@
+{
+  "run_id": "formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235",
+  "task": "week5_opencompass_arc_hellaswag_gen_chat",
+  "status": "imported",
+  "imported_at": "2026-07-03T08:28:32+00:00",
+  "imported_from": "week5_eval_toolchain",
+  "model": "Qwen2.5-7B-Instruct",
+  "model_path": "/nfs100/xiaoyixiao/models/Qwen2.5-7B-Instruct",
+  "total_cases": 2,
+  "source_paths": [
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/opencompass_qwen25_7b_arc_hellaswag_ppl_20260701_085321_gen_chat_sitecustomize/20260701_092235/results/qwen2.5-7b-instruct-local-hf-chat-gen/ARC-e.json",
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/opencompass_qwen25_7b_arc_hellaswag_ppl_20260701_085321_gen_chat_sitecustomize/20260701_092235/predictions/qwen2.5-7b-instruct-local-hf-chat-gen/ARC-e.json",
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/opencompass_qwen25_7b_arc_hellaswag_ppl_20260701_085321_gen_chat_sitecustomize/20260701_092235/results/qwen2.5-7b-instruct-local-hf-chat-gen/hellaswag.json",
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/opencompass_qwen25_7b_arc_hellaswag_ppl_20260701_085321_gen_chat_sitecustomize/20260701_092235/predictions/qwen2.5-7b-instruct-local-hf-chat-gen/hellaswag.json"
+  ],
+  "notes": "Imported benchmark data only; Week5 reports and prose summaries were intentionally not migrated."
+}

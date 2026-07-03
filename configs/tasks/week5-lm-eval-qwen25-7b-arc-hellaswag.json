@@ -1,0 +1,51 @@
+{
+  "task": "week5_lm_eval_arc_hellaswag_0shot_chat",
+  "description": "Week5 imported capability benchmark: Qwen2.5-7B-Instruct on arc_easy and hellaswag with lm-eval HF backend, 0-shot, chat template enabled.",
+  "execution_mode": "local_hf_client",
+  "model_config": "configs/models/qwen25_7b_instruct.json",
+  "output_root": "results",
+  "defaults": {
+    "tasks": "arc_easy,hellaswag",
+    "num_fewshot": 0,
+    "batch_size": "auto",
+    "dtype": "auto",
+    "apply_chat_template_arg": "--apply_chat_template",
+    "limit_arg": ""
+  },
+  "client": {
+    "type": "lm_eval",
+    "config": "configs/clients/lm_eval.json"
+  },
+  "servers": [
+    {
+      "id": "local-hf",
+      "config": "configs/servers/local_hf.json",
+      "overrides": {
+        "gpu_ids": [
+          1
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "1"
+        }
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "arc_easy_hellaswag"
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 12418,
+    "client_timeout_s": 14400,
+    "gpu_sample_interval_s": 1.0,
+    "stop_server_after_case": true
+  },
+  "imported_result": {
+    "run_id": "formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918",
+    "summary_jsonl": "results/summary/formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918.jsonl",
+    "summary_csv": "results/summary/formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918.csv"
+  }
+}

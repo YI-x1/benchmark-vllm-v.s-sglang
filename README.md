@@ -92,20 +92,33 @@ python3 scripts/normalize_results.py results/raw/<run_id>
 | week4 | task6b: Qwen2.5-7B plain stream 对照 | `configs/tasks/week4-task6b-reasoning-stream-qwen25-7b-v2.json` |
 | week4 | task6c: QwQ-32B reasoning stream | `configs/tasks/week4-task6c-reasoning-stream-qwq-32b-v2.json` |
 | week4 | task6d: GLM-4.5-Air-FP8 reasoning stream | `configs/tasks/week4-task6d-reasoning-stream-glm45-air-fp8-v2.json` |
+| week5 | lm-eval: Qwen2.5-7B arc_easy/hellaswag 能力评测 | `configs/tasks/week5-lm-eval-qwen25-7b-arc-hellaswag.json` |
+| week5 | OpenCompass: Qwen2.5-7B ARC-e/hellaswag 生成式对照 | `configs/tasks/week5-opencompass-qwen25-7b-arc-hellaswag-gen-chat.json` |
+| week5 | vLLM: Qwen2.5-7B random completions serving 基线 | `configs/tasks/week5-vllm-serve-random-qwen25-7b.json` |
 
-## 5. Clients 和 Servers
+## 5. 已导入 Benchmark 数据
+
+已从 `week5_eval_toolchain` 迁入一组正式 Benchmark 数据，只迁移原始结果和归一化汇总，不迁移调研报告或报告草稿。导入数据仍按正式 run 命名，统一放在 `results/raw/` 和 `results/summary/`。
+
+| Benchmark | run_id | 说明 |
+| --- | --- | --- |
+| lm-eval 能力评测 | `formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918` | `Qwen2.5-7B-Instruct`，`arc_easy` / `hellaswag`，0-shot，chat template；配置入口为 `configs/tasks/week5-lm-eval-qwen25-7b-arc-hellaswag.json` |
+| OpenCompass 生成式对照 | `formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235` | `Qwen2.5-7B-Instruct`，`ARC-e` / `hellaswag`，generation chat 模式；配置入口为 `configs/tasks/week5-opencompass-qwen25-7b-arc-hellaswag-gen-chat.json` |
+| vLLM serving 性能基线 | `formal_qwen25_7b_vllm_serve_random_c16_20260702_033210` | `vllm bench serve`，`/v1/completions`，随机输入输出 workload，`concurrency=16`；配置入口为 `configs/tasks/week5-vllm-serve-random-qwen25-7b.json` |
+
+## 6. Clients 和 Servers
 
 `servers` 指被测推理服务的启动方式，例如普通 vLLM、tool-call vLLM、reasoning-stream vLLM、SGLang。它决定模型如何被 serve 起来、端口是什么、GPU 怎么绑、要不要带 parser 参数。
 
 `clients` 指压测或评测服务的请求端，例如 GuideLLM、`vllm bench serve`、`tool_call_evaluator.py`、`reasoning_stream_evaluator.py`。它决定怎么向服务发请求、发多少请求、如何评分和输出 `client.json`。
 
-## 6. 三个 vLLM Server 模板
+## 7. 三个 vLLM Server 模板
 
 - `configs/servers/vllm.json`：通用 serving 性能模板，用于 week1-3。它只关心基础启动、prefix cache、chunked prefill 等性能参数。
 - `configs/servers/vllm_tool_call.json`：工具调用模板，用于 week4 tool calling。它会按任务注入 `--enable-auto-tool-choice --tool-call-parser <parser>`，也支持 structured outputs 参数。
 - `configs/servers/vllm_reasoning_stream.json`：推理流解析模板，用于 week4 reasoning stream。它会按任务注入 `--reasoning-parser <parser>`，用于解析 `delta.reasoning` 或 `<think>` 类输出。
 
-## 7. 结果和日志规范
+## 8. 结果和日志规范
 
 ```text
 results/raw/<run_id>/<case_id>/attempt_00/
@@ -127,7 +140,7 @@ results/summary/
 
 新的正式结果不要写进 `legacy/benchmark_results/`、`reports/` 或 `docs/`。
 
-## 8. 历史结果
+## 9. 历史结果
 
 历史结果只用于追溯：
 
@@ -138,13 +151,13 @@ results/archive/README.md
 
 历史 legacy 结果不再追加。新跑的正式任务统一进 `results/raw/`、`results/logs/`、`results/summary/`。
 
-## 9. `auto_run_ready_models_state.json`
+## 10. `auto_run_ready_models_state.json`
 
 `results/auto_run_ready_models_state.json` 是 `scripts/auto_run_ready_models.py` 的状态文件。它记录自动轮询任务哪些已经完成、哪些失败以及对应 run_id，避免自动 runner 反复跑同一个任务。
 
 它不是 benchmark 结果本身，只是自动调度器的 checkpoint。正式结果仍以 `results/raw/<run_id>/` 和 `results/summary/<run_id>.csv/jsonl` 为准。
 
-## 10. 推荐工作流
+## 11. 推荐工作流
 
 1. 先 `--dry-run` 看 case 数和 case_id。
 2. 确认 GPU 空闲、模型权重存在、端口没有被占用。

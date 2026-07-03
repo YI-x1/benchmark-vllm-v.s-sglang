@@ -1,0 +1,46 @@
+{
+  "task": "week5_opencompass_arc_hellaswag_gen_chat",
+  "description": "Week5 imported OpenCompass generation-mode capability benchmark for Qwen2.5-7B-Instruct on ARC-e and hellaswag.",
+  "execution_mode": "external_opencompass",
+  "model_config": "configs/models/qwen25_7b_instruct.json",
+  "output_root": "results",
+  "defaults": {
+    "opencompass_config": "configs/opencompass/week5_qwen25_7b_arc_hellaswag_gen_chat.py"
+  },
+  "client": {
+    "type": "opencompass",
+    "config": "configs/clients/opencompass.json"
+  },
+  "servers": [
+    {
+      "id": "local-hf-opencompass",
+      "config": "configs/servers/local_hf.json",
+      "overrides": {
+        "gpu_ids": [
+          1
+        ],
+        "env": {
+          "CUDA_VISIBLE_DEVICES": "1"
+        }
+      }
+    }
+  ],
+  "matrix": {
+    "cases": [
+      {
+        "prompt_scenario": "arc_e_hellaswag_gen_chat"
+      }
+    ]
+  },
+  "run": {
+    "benchmark_requests": 12418,
+    "client_timeout_s": 14400,
+    "gpu_sample_interval_s": 1.0,
+    "stop_server_after_case": true
+  },
+  "imported_result": {
+    "run_id": "formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235",
+    "summary_jsonl": "results/summary/formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235.jsonl",
+    "summary_csv": "results/summary/formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235.csv"
+  }
+}

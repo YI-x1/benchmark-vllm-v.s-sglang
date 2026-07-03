@@ -1,0 +1,14 @@
+{
+  "run_id": "formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918",
+  "task": "week5_lm_eval_arc_hellaswag_0shot_chat",
+  "status": "imported",
+  "imported_at": "2026-07-03T08:28:32+00:00",
+  "imported_from": "week5_eval_toolchain",
+  "model": "Qwen2.5-7B-Instruct",
+  "model_path": "/nfs100/xiaoyixiao/models/Qwen2.5-7B-Instruct",
+  "total_cases": 2,
+  "source_paths": [
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/qwen25_7b_arc_easy_hellaswag_20260630_162918/formal_arc_easy_hellaswag_0shot_chat_template/__nfs100__xiaoyixiao__models__Qwen2.5-7B-Instruct/results_2026-06-30T16-41-42.852758.json"
+  ],
+  "notes": "Imported benchmark data only; Week5 reports and prose summaries were intentionally not migrated."
+}

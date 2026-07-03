@@ -1,0 +1,22 @@
+{
+  "type": "lm_eval",
+  "description": "lm-evaluation-harness HF/offline capability benchmark client. It loads the model locally and does not require a serving endpoint.",
+  "command": [
+    "/nfs100/xiaoyixiao/.venvs/lm-eval/bin/lm-eval",
+    "run",
+    "--model",
+    "hf",
+    "--model_args",
+    "pretrained={model_path},dtype={dtype}",
+    "--tasks",
+    "{tasks}",
+    "--num_fewshot",
+    "{num_fewshot}",
+    "--batch_size",
+    "{batch_size}",
+    "{apply_chat_template_arg}",
+    "{limit_arg}",
+    "--output_path",
+    "{raw_dir}/lm_eval_output"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235",
+  "case_id": "week5_opencompass_arc_hellaswag_gen_chat__hf_chat_gen__arc_e",
+  "task": "week5_opencompass_arc_hellaswag_gen_chat",
+  "status": "success",
+  "benchmark_type": "capability",
+  "evaluator": "OpenCompass",
+  "context": {
+    "model": "Qwen2.5-7B-Instruct",
+    "model_path": "/nfs100/xiaoyixiao/models/Qwen2.5-7B-Instruct",
+    "dataset": "ARC-e",
+    "mode": "generation_chat"
+  },
+  "client_json_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235/week5_opencompass_arc_hellaswag_gen_chat__hf_chat_gen__arc_e/attempt_00/client.json",
+  "prediction_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_qwen25_7b_opencompass_arc_hellaswag_gen_chat_20260701_092235/week5_opencompass_arc_hellaswag_gen_chat__hf_chat_gen__arc_e/attempt_00/predictions.json",
+  "source_path": "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/opencompass_qwen25_7b_arc_hellaswag_ppl_20260701_085321_gen_chat_sitecustomize/20260701_092235/results/qwen2.5-7b-instruct-local-hf-chat-gen/ARC-e.json"
+}

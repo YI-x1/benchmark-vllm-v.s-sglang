@@ -1,0 +1,20 @@
+{
+  "run_id": "formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918",
+  "case_id": "week5_lm_eval_arc_hellaswag_0shot_chat__hf__arc_easy_hellaswag",
+  "task": "week5_lm_eval_arc_hellaswag_0shot_chat",
+  "status": "success",
+  "benchmark_type": "capability",
+  "evaluator": "lm-eval-harness",
+  "context": {
+    "model": "Qwen2.5-7B-Instruct",
+    "model_path": "/nfs100/xiaoyixiao/models/Qwen2.5-7B-Instruct",
+    "datasets": [
+      "arc_easy",
+      "hellaswag"
+    ],
+    "num_fewshot": 0,
+    "apply_chat_template": true
+  },
+  "client_json_path": "/nfs100/xiaoyixiao/benchmark-vllm-v.s-sglang/results/raw/formal_qwen25_7b_lm_eval_arc_hellaswag_0shot_chat_20260630_162918/week5_lm_eval_arc_hellaswag_0shot_chat__hf__arc_easy_hellaswag/attempt_00/client.json",
+  "source_path": "/nfs100/xiaoyixiao/week5_eval_toolchain/eval_runs/results/qwen25_7b_arc_easy_hellaswag_20260630_162918/formal_arc_easy_hellaswag_0shot_chat_template/__nfs100__xiaoyixiao__models__Qwen2.5-7B-Instruct/results_2026-06-30T16-41-42.852758.json"
+}

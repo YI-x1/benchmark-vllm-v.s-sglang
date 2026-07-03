@@ -27,6 +27,7 @@
     "{max_model_len}",
     "--gpu-memory-utilization",
     "{gpu_memory_utilization}",
+    "{tensor_parallel_args}",
     "{eager_flag}",
     "{prefix_caching_flag}",
     "{chunked_prefill_flag}"

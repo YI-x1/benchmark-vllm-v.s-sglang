@@ -1,0 +1,16 @@
+{
+  "run_id": "formal_qwen25_7b_vllm_serve_random_c16_20260702_033210",
+  "task": "week5_vllm_serve_random_baseline",
+  "status": "imported",
+  "imported_at": "2026-07-03T08:28:32+00:00",
+  "imported_from": "week5_eval_toolchain",
+  "model": "Qwen2.5-7B-Instruct",
+  "model_path": "/nfs100/xiaoyixiao/models/Qwen2.5-7B-Instruct",
+  "total_cases": 3,
+  "source_paths": [
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/perf_runs/results/vllm_qwen25_7b_serve_bench_20260702_033210/short_in_short_out_20260702_033909.json",
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/perf_runs/results/vllm_qwen25_7b_serve_bench_20260702_033210/long_in_short_out_20260702_033958.json",
+    "/nfs100/xiaoyixiao/week5_eval_toolchain/perf_runs/results/vllm_qwen25_7b_serve_bench_20260702_033210/long_in_long_out_20260702_034041.json"
+  ],
+  "notes": "Imported benchmark data only; Week5 reports and prose summaries were intentionally not migrated."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "opencompass",
+  "description": "OpenCompass external capability benchmark client. The referenced Python config owns model and dataset definitions.",
+  "command": [
+    "/nfs100/xiaoyixiao/.venvs/opencompass/bin/opencompass",
+    "{opencompass_config}",
+    "-w",
+    "{raw_dir}/opencompass_work_dir"
+  ]
+}
